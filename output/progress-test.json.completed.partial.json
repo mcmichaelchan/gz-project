@@ -1,0 +1,530 @@
+{
+  "generatedAt": "2026-03-19T15:54:12.263Z",
+  "updatedAt": "2026-03-19T15:54:16.548Z",
+  "input": "https://www.notion.so/mcmichael/e28897adc5254439b7a0a4a74eadbb64?v=1d38624ea2314635953d4c1479c62233",
+  "resolvedId": "e28897ad-c525-4439-b7a0-a4a74eadbb64",
+  "limit": 5,
+  "targetType": "database",
+  "database": {
+    "id": "e28897ad-c525-4439-b7a0-a4a74eadbb64",
+    "title": "前端知识点梳理",
+    "url": "https://www.notion.so/e28897adc5254439b7a0a4a74eadbb64"
+  },
+  "dataSources": [
+    {
+      "id": "dac76df8-8c23-44a8-b273-998ae72099ee",
+      "name": "前端知识点梳理",
+      "url": "https://www.notion.so/e28897adc5254439b7a0a4a74eadbb64",
+      "pageCount": 5,
+      "pagesWithCode": 1,
+      "stats": {
+        "blockTypes": {
+          "heading_2": 4,
+          "bulleted_list_item": 6,
+          "paragraph": 2,
+          "synced_block": 1,
+          "code": 1,
+          "numbered_list_item": 3
+        },
+        "codeLanguages": {
+          "javascript": 1
+        }
+      },
+      "pages": [
+        {
+          "id": "003422a2-4fd9-4261-9299-295ad3e00d56",
+          "url": "https://www.notion.so/redux-003422a24fd942619299295ad3e00d56",
+          "title": "简单介绍一下redux",
+          "properties": {
+            "知识重要程度": {
+              "id": "%3AHG_",
+              "name": "知识重要程度",
+              "type": "select",
+              "value": "2-normal"
+            },
+            "状态": {
+              "id": "%3BloF",
+              "name": "状态",
+              "type": "select",
+              "value": null
+            },
+            "关联题目": {
+              "id": "B%5ECU",
+              "name": "关联题目",
+              "type": "relation",
+              "value": []
+            },
+            "最后修改时间": {
+              "id": "DVz%3B",
+              "name": "最后修改时间",
+              "type": "last_edited_time",
+              "value": "2022-09-13T07:26:00.000Z"
+            },
+            "知识类型": {
+              "id": "T%3FrN",
+              "name": "知识类型",
+              "type": "select",
+              "value": "记忆"
+            },
+            "知识难度": {
+              "id": "XF~%3E",
+              "name": "知识难度",
+              "type": "select",
+              "value": "easy"
+            },
+            "模块": {
+              "id": "wmHE",
+              "name": "模块",
+              "type": "select",
+              "value": "react"
+            },
+            "Name": {
+              "id": "title",
+              "name": "Name",
+              "type": "title",
+              "value": "简单介绍一下redux"
+            }
+          },
+          "markdown": "## flux思想\n\n- MVVM的问题在与很多框架允许view直接修改model\n\n- flux希望数据与逻辑永远单项流动：view→action→dispatcher→store→view\n\n## 什么是redux\n\n- 遵循flux思想的，状态只读、单一数据源、状态修改通过纯函数（reducer）的状态管理库。",
+          "blocks": [
+            {
+              "id": "bbc1b85a-c936-41b2-ab1e-6f9f69682adf",
+              "type": "heading_2",
+              "text": "flux思想",
+              "markdownText": "flux思想",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "ae63d0f6-f9fa-4f70-8b69-2eca23b3cf73",
+              "type": "bulleted_list_item",
+              "text": "MVVM的问题在与很多框架允许view直接修改model",
+              "markdownText": "MVVM的问题在与很多框架允许view直接修改model",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "deabb623-5d06-4c35-a8be-51a87472b84f",
+              "type": "bulleted_list_item",
+              "text": "flux希望数据与逻辑永远单项流动：view→action→dispatcher→store→view",
+              "markdownText": "flux希望数据与逻辑永远单项流动：view→action→dispatcher→store→view",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "1e3d8b1e-dff4-464f-bd2d-2e13aac39c56",
+              "type": "heading_2",
+              "text": "什么是redux",
+              "markdownText": "什么是redux",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "a7487e70-e44d-4bd5-8fd3-84e26828762f",
+              "type": "bulleted_list_item",
+              "text": "遵循flux思想的，状态只读、单一数据源、状态修改通过纯函数（reducer）的状态管理库。",
+              "markdownText": "遵循flux思想的，状态只读、单一数据源、状态修改通过纯函数（reducer）的状态管理库。",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "015411bb-7002-4a1f-a13b-a52174b284bd",
+          "url": "https://www.notion.so/img-srcset-015411bb70024a1fa13ba52174b284bd",
+          "title": "img的srcset属性的作⽤",
+          "properties": {
+            "知识重要程度": {
+              "id": "%3AHG_",
+              "name": "知识重要程度",
+              "type": "select",
+              "value": "1-nice to have"
+            },
+            "状态": {
+              "id": "%3BloF",
+              "name": "状态",
+              "type": "select",
+              "value": null
+            },
+            "关联题目": {
+              "id": "B%5ECU",
+              "name": "关联题目",
+              "type": "relation",
+              "value": []
+            },
+            "最后修改时间": {
+              "id": "DVz%3B",
+              "name": "最后修改时间",
+              "type": "last_edited_time",
+              "value": "2022-12-29T07:39:00.000Z"
+            },
+            "知识类型": {
+              "id": "T%3FrN",
+              "name": "知识类型",
+              "type": "select",
+              "value": "记忆"
+            },
+            "知识难度": {
+              "id": "XF~%3E",
+              "name": "知识难度",
+              "type": "select",
+              "value": "easy"
+            },
+            "模块": {
+              "id": "wmHE",
+              "name": "模块",
+              "type": "select",
+              "value": "html"
+            },
+            "Name": {
+              "id": "title",
+              "name": "Name",
+              "type": "title",
+              "value": "img的srcset属性的作⽤"
+            }
+          },
+          "markdown": "- 用于自动加载不同质量的图片",
+          "blocks": [
+            {
+              "id": "9f08c33a-36cd-45f4-b074-018d75bcd6b5",
+              "type": "bulleted_list_item",
+              "text": "用于自动加载不同质量的图片",
+              "markdownText": "用于自动加载不同质量的图片",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "03520672-c78c-45e5-89a6-10fa0a3af121",
+          "url": "https://www.notion.so/bind-03520672c78c45e589a610fa0a3af121",
+          "title": "手写偏函数：相当于bind的部分功能",
+          "properties": {
+            "知识重要程度": {
+              "id": "%3AHG_",
+              "name": "知识重要程度",
+              "type": "select",
+              "value": "1-nice to have"
+            },
+            "状态": {
+              "id": "%3BloF",
+              "name": "状态",
+              "type": "select",
+              "value": null
+            },
+            "关联题目": {
+              "id": "B%5ECU",
+              "name": "关联题目",
+              "type": "relation",
+              "value": []
+            },
+            "最后修改时间": {
+              "id": "DVz%3B",
+              "name": "最后修改时间",
+              "type": "last_edited_time",
+              "value": "2022-07-21T06:47:00.000Z"
+            },
+            "知识类型": {
+              "id": "T%3FrN",
+              "name": "知识类型",
+              "type": "select",
+              "value": "编程"
+            },
+            "知识难度": {
+              "id": "XF~%3E",
+              "name": "知识难度",
+              "type": "select",
+              "value": "medium"
+            },
+            "模块": {
+              "id": "wmHE",
+              "name": "模块",
+              "type": "select",
+              "value": "JS"
+            },
+            "Name": {
+              "id": "title",
+              "name": "Name",
+              "type": "title",
+              "value": "手写偏函数：相当于bind的部分功能"
+            }
+          },
+          "markdown": "略",
+          "blocks": [
+            {
+              "id": "1be4f9e8-b1d2-4c4d-8e98-b07a22b60a86",
+              "type": "paragraph",
+              "text": "略",
+              "markdownText": "略",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "03fddb7b-3ce0-47b3-b4e3-87cc904a5165",
+          "url": "https://www.notion.so/Stream-a-js-b-js-03fddb7b3ce047b3b4e387cc904a5165",
+          "title": "用Stream从a.js复制内容到b.js",
+          "properties": {
+            "知识重要程度": {
+              "id": "%3AHG_",
+              "name": "知识重要程度",
+              "type": "select",
+              "value": "2-normal"
+            },
+            "状态": {
+              "id": "%3BloF",
+              "name": "状态",
+              "type": "select",
+              "value": null
+            },
+            "关联题目": {
+              "id": "B%5ECU",
+              "name": "关联题目",
+              "type": "relation",
+              "value": []
+            },
+            "最后修改时间": {
+              "id": "DVz%3B",
+              "name": "最后修改时间",
+              "type": "last_edited_time",
+              "value": "2022-11-07T07:57:00.000Z"
+            },
+            "知识类型": {
+              "id": "T%3FrN",
+              "name": "知识类型",
+              "type": "select",
+              "value": "编程"
+            },
+            "知识难度": {
+              "id": "XF~%3E",
+              "name": "知识难度",
+              "type": "select",
+              "value": "easy"
+            },
+            "模块": {
+              "id": "wmHE",
+              "name": "模块",
+              "type": "select",
+              "value": "node"
+            },
+            "Name": {
+              "id": "title",
+              "name": "Name",
+              "type": "title",
+              "value": "用Stream从a.js复制内容到b.js"
+            }
+          },
+          "markdown": "```javascript\nconst fs = require('fs');\nconst readable = fs.createReadStream('./test1.txt');\nconst writeable = fs.createWriteStream('./test2.txt');\n\nreadable.pipe(writeable);\n// pipe的第一个参数destination：是一个可写流对象，也就是一个数据写入的目标对象，例如，上面我们创建的 writeable 就是一个可写流对象\n```",
+          "blocks": [
+            {
+              "id": "042a0338-60e2-4645-a1a5-9f8c1d5a6868",
+              "type": "synced_block",
+              "text": "",
+              "markdownText": "",
+              "hasChildren": true,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": "407061cf-19b1-4fa1-bedd-1d26e693459e",
+              "children": [
+                {
+                  "id": "abceaad7-a024-41ed-b40c-f490d1d38fa1",
+                  "type": "code",
+                  "text": "const fs = require('fs');\nconst readable = fs.createReadStream('./test1.txt');\nconst writeable = fs.createWriteStream('./test2.txt');\n\nreadable.pipe(writeable);\n// pipe的第一个参数destination：是一个可写流对象，也就是一个数据写入的目标对象，例如，上面我们创建的 writeable 就是一个可写流对象",
+                  "markdownText": "const fs = require('fs');\nconst readable = fs.createReadStream('./test1.txt');\nconst writeable = fs.createWriteStream('./test2.txt');\n\nreadable.pipe(writeable);\n// pipe的第一个参数destination：是一个可写流对象，也就是一个数据写入的目标对象，例如，上面我们创建的 writeable 就是一个可写流对象",
+                  "hasChildren": false,
+                  "language": "javascript",
+                  "url": null,
+                  "syncedFromBlockId": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "041f8876-922c-490d-9d12-bea8cfa361b6",
+          "url": "https://www.notion.so/DOM-041f8876922c490d9d12bea8cfa361b6",
+          "title": "DOM事件的分类与三个阶段",
+          "properties": {
+            "知识重要程度": {
+              "id": "%3AHG_",
+              "name": "知识重要程度",
+              "type": "select",
+              "value": "2-normal"
+            },
+            "状态": {
+              "id": "%3BloF",
+              "name": "状态",
+              "type": "select",
+              "value": null
+            },
+            "关联题目": {
+              "id": "B%5ECU",
+              "name": "关联题目",
+              "type": "relation",
+              "value": [
+                "254267fd-d049-4514-8c04-ea0195d4a78f"
+              ]
+            },
+            "最后修改时间": {
+              "id": "DVz%3B",
+              "name": "最后修改时间",
+              "type": "last_edited_time",
+              "value": "2022-07-07T07:40:00.000Z"
+            },
+            "知识类型": {
+              "id": "T%3FrN",
+              "name": "知识类型",
+              "type": "select",
+              "value": "记忆"
+            },
+            "知识难度": {
+              "id": "XF~%3E",
+              "name": "知识难度",
+              "type": "select",
+              "value": "easy"
+            },
+            "模块": {
+              "id": "wmHE",
+              "name": "模块",
+              "type": "select",
+              "value": "JS"
+            },
+            "Name": {
+              "id": "title",
+              "name": "Name",
+              "type": "title",
+              "value": "DOM事件的分类与三个阶段"
+            }
+          },
+          "markdown": "## 分类\n\n- DOM0：on的写法，是DOM的一个attribute\n\n- DOM2: 使用了更正式的写法（addEventListener / removeEventListener)\n\n## 三个阶段\n\n1. 捕获阶段（Capturing phase）—— 事件（从 Window）向下走近元素。\n\n1. 目标阶段（Target phase）—— 事件到达目标元素。\n\n1. 冒泡阶段（Bubbling phase）—— 事件从元素上开始冒泡。",
+          "blocks": [
+            {
+              "id": "7622a361-01fa-4c36-8494-b01c31cab059",
+              "type": "heading_2",
+              "text": "分类",
+              "markdownText": "分类",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "4316fdcf-59d4-4152-b836-e6fcbd0a47ca",
+              "type": "bulleted_list_item",
+              "text": "DOM0：on的写法，是DOM的一个attribute",
+              "markdownText": "DOM0：on的写法，是DOM的一个attribute",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "9a987d69-bc5b-4403-9e11-7e6f0d51d634",
+              "type": "bulleted_list_item",
+              "text": "DOM2: 使用了更正式的写法（addEventListener / removeEventListener)",
+              "markdownText": "DOM2: 使用了更正式的写法（addEventListener / removeEventListener)",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "e83f05ad-72fb-4940-aba6-7bd6a7a991c9",
+              "type": "heading_2",
+              "text": "三个阶段",
+              "markdownText": "三个阶段",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "0a33c8dc-1fe3-4575-bf01-e1a646e14837",
+              "type": "numbered_list_item",
+              "text": "捕获阶段（Capturing phase）—— 事件（从 Window）向下走近元素。",
+              "markdownText": "捕获阶段（Capturing phase）—— 事件（从 Window）向下走近元素。",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "0a23e985-b6f0-4435-ab12-e06bf102d114",
+              "type": "numbered_list_item",
+              "text": "目标阶段（Target phase）—— 事件到达目标元素。",
+              "markdownText": "目标阶段（Target phase）—— 事件到达目标元素。",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "5c7fac59-6cdd-4e75-90af-b03d44ca6023",
+              "type": "numbered_list_item",
+              "text": "冒泡阶段（Bubbling phase）—— 事件从元素上开始冒泡。",
+              "markdownText": "冒泡阶段（Bubbling phase）—— 事件从元素上开始冒泡。",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "06660bee-1953-45e3-b6c5-6f3fa7c3e7f4",
+              "type": "paragraph",
+              "text": "",
+              "markdownText": "",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "progress": {
+    "startedAt": "2026-03-19T15:54:12.264Z",
+    "updatedAt": "2026-03-19T15:54:16.548Z",
+    "status": "completed",
+    "totalDataSources": 1,
+    "processedDataSources": 1,
+    "currentDataSourceName": null,
+    "totalPagesInCurrentDataSource": 0,
+    "processedPagesInCurrentDataSource": 0,
+    "totalPagesOverall": 5,
+    "processedPagesOverall": 5,
+    "lastPageTitle": "DOM事件的分类与三个阶段"
+  }
+}

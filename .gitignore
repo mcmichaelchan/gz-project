@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.pnpm-store/
+.DS_Store
+
+.env
+.env.*
+!.env.example
+
+# Upstream repositories kept as separate checkouts.
+anki-connect/
+notion-sdk-js/

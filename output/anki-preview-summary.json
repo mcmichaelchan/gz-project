@@ -1,0 +1,56 @@
+[
+  {
+    "noteId": 1773936947491,
+    "title": "简单介绍一下redux",
+    "markdownLength": 159,
+    "knowledgeType": "记忆",
+    "module": "react",
+    "hasCode": false,
+    "url": "https://www.notion.so/redux-003422a24fd942619299295ad3e00d56"
+  },
+  {
+    "noteId": 1773936947493,
+    "title": "手写Omit",
+    "markdownLength": 64,
+    "knowledgeType": "编程",
+    "module": "ts",
+    "hasCode": true,
+    "url": "https://www.notion.so/Omit-04fc04c997c44049af03006169790a98"
+  },
+  {
+    "noteId": 1773936947495,
+    "title": "手写apply",
+    "markdownLength": 318,
+    "knowledgeType": "编程",
+    "module": "JS",
+    "hasCode": true,
+    "url": "https://www.notion.so/apply-04c2d735377e4040ab64469eff35d2f8"
+  },
+  {
+    "noteId": 1773936947497,
+    "title": "执行上下文",
+    "markdownLength": 1159,
+    "knowledgeType": "记忆",
+    "module": "JS",
+    "hasCode": true,
+    "url": "https://www.notion.so/1456f47d659b4fecb27ea8069f5f29ae"
+  },
+  {
+    "noteId": 1773936947498,
+    "title": "如何优化webpack配置提升页面性能",
+    "markdownLength": 3210,
+    "knowledgeType": "记忆",
+    "module": "webpack",
+    "hasCode": true,
+    "url": "https://www.notion.so/webpack-054c0ea39468488e9a1a99dd3a0c0509"
+  },
+  {
+    "noteId": 1773936947500,
+    "title": "什么是process.nextTick()；与setTimeout(0)的区别",
+    "markdownLength": 590,
+    "knowledgeType": "记忆",
+    "module": "node",
+    "hasCode": true,
+    "url": "https://www.notion.so/process-nextTick-setTimeout-0-08d5bbb3edc548e0847ce6a2cb586b60"
+  }
+]

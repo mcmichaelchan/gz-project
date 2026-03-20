@@ -1,0 +1,1324 @@
+{
+  "generatedAt": "2026-03-19T15:44:35.513Z",
+  "input": "https://www.notion.so/mcmichael/e28897adc5254439b7a0a4a74eadbb64?v=1d38624ea2314635953d4c1479c62233",
+  "resolvedId": "e28897ad-c525-4439-b7a0-a4a74eadbb64",
+  "limit": 10,
+  "targetType": "database",
+  "database": {
+    "id": "e28897ad-c525-4439-b7a0-a4a74eadbb64",
+    "title": "前端知识点梳理",
+    "url": "https://www.notion.so/e28897adc5254439b7a0a4a74eadbb64"
+  },
+  "dataSources": [
+    {
+      "id": "dac76df8-8c23-44a8-b273-998ae72099ee",
+      "name": "前端知识点梳理",
+      "url": "https://www.notion.so/e28897adc5254439b7a0a4a74eadbb64",
+      "pageCount": 10,
+      "pagesWithCode": 5,
+      "stats": {
+        "blockTypes": {
+          "heading_2": 5,
+          "bulleted_list_item": 11,
+          "paragraph": 2,
+          "synced_block": 3,
+          "code": 11,
+          "numbered_list_item": 6,
+          "toggle": 16,
+          "callout": 1,
+          "bookmark": 2,
+          "table": 1,
+          "table_row": 4
+        },
+        "codeLanguages": {
+          "javascript": 3,
+          "typescript": 8
+        }
+      },
+      "pages": [
+        {
+          "id": "003422a2-4fd9-4261-9299-295ad3e00d56",
+          "url": "https://www.notion.so/redux-003422a24fd942619299295ad3e00d56",
+          "title": "简单介绍一下redux",
+          "properties": {
+            "知识重要程度": {
+              "id": "%3AHG_",
+              "name": "知识重要程度",
+              "type": "select",
+              "value": "2-normal"
+            },
+            "状态": {
+              "id": "%3BloF",
+              "name": "状态",
+              "type": "select",
+              "value": null
+            },
+            "关联题目": {
+              "id": "B%5ECU",
+              "name": "关联题目",
+              "type": "relation",
+              "value": []
+            },
+            "最后修改时间": {
+              "id": "DVz%3B",
+              "name": "最后修改时间",
+              "type": "last_edited_time",
+              "value": "2022-09-13T07:26:00.000Z"
+            },
+            "知识类型": {
+              "id": "T%3FrN",
+              "name": "知识类型",
+              "type": "select",
+              "value": "记忆"
+            },
+            "知识难度": {
+              "id": "XF~%3E",
+              "name": "知识难度",
+              "type": "select",
+              "value": "easy"
+            },
+            "模块": {
+              "id": "wmHE",
+              "name": "模块",
+              "type": "select",
+              "value": "react"
+            },
+            "Name": {
+              "id": "title",
+              "name": "Name",
+              "type": "title",
+              "value": "简单介绍一下redux"
+            }
+          },
+          "markdown": "## flux思想\n\n- MVVM的问题在与很多框架允许view直接修改model\n\n- flux希望数据与逻辑永远单项流动：view→action→dispatcher→store→view\n\n## 什么是redux\n\n- 遵循flux思想的，状态只读、单一数据源、状态修改通过纯函数（reducer）的状态管理库。",
+          "blocks": [
+            {
+              "id": "bbc1b85a-c936-41b2-ab1e-6f9f69682adf",
+              "type": "heading_2",
+              "text": "flux思想",
+              "markdownText": "flux思想",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "ae63d0f6-f9fa-4f70-8b69-2eca23b3cf73",
+              "type": "bulleted_list_item",
+              "text": "MVVM的问题在与很多框架允许view直接修改model",
+              "markdownText": "MVVM的问题在与很多框架允许view直接修改model",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "deabb623-5d06-4c35-a8be-51a87472b84f",
+              "type": "bulleted_list_item",
+              "text": "flux希望数据与逻辑永远单项流动：view→action→dispatcher→store→view",
+              "markdownText": "flux希望数据与逻辑永远单项流动：view→action→dispatcher→store→view",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "1e3d8b1e-dff4-464f-bd2d-2e13aac39c56",
+              "type": "heading_2",
+              "text": "什么是redux",
+              "markdownText": "什么是redux",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "a7487e70-e44d-4bd5-8fd3-84e26828762f",
+              "type": "bulleted_list_item",
+              "text": "遵循flux思想的，状态只读、单一数据源、状态修改通过纯函数（reducer）的状态管理库。",
+              "markdownText": "遵循flux思想的，状态只读、单一数据源、状态修改通过纯函数（reducer）的状态管理库。",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "015411bb-7002-4a1f-a13b-a52174b284bd",
+          "url": "https://www.notion.so/img-srcset-015411bb70024a1fa13ba52174b284bd",
+          "title": "img的srcset属性的作⽤",
+          "properties": {
+            "知识重要程度": {
+              "id": "%3AHG_",
+              "name": "知识重要程度",
+              "type": "select",
+              "value": "1-nice to have"
+            },
+            "状态": {
+              "id": "%3BloF",
+              "name": "状态",
+              "type": "select",
+              "value": null
+            },
+            "关联题目": {
+              "id": "B%5ECU",
+              "name": "关联题目",
+              "type": "relation",
+              "value": []
+            },
+            "最后修改时间": {
+              "id": "DVz%3B",
+              "name": "最后修改时间",
+              "type": "last_edited_time",
+              "value": "2022-12-29T07:39:00.000Z"
+            },
+            "知识类型": {
+              "id": "T%3FrN",
+              "name": "知识类型",
+              "type": "select",
+              "value": "记忆"
+            },
+            "知识难度": {
+              "id": "XF~%3E",
+              "name": "知识难度",
+              "type": "select",
+              "value": "easy"
+            },
+            "模块": {
+              "id": "wmHE",
+              "name": "模块",
+              "type": "select",
+              "value": "html"
+            },
+            "Name": {
+              "id": "title",
+              "name": "Name",
+              "type": "title",
+              "value": "img的srcset属性的作⽤"
+            }
+          },
+          "markdown": "- 用于自动加载不同质量的图片",
+          "blocks": [
+            {
+              "id": "9f08c33a-36cd-45f4-b074-018d75bcd6b5",
+              "type": "bulleted_list_item",
+              "text": "用于自动加载不同质量的图片",
+              "markdownText": "用于自动加载不同质量的图片",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "03520672-c78c-45e5-89a6-10fa0a3af121",
+          "url": "https://www.notion.so/bind-03520672c78c45e589a610fa0a3af121",
+          "title": "手写偏函数：相当于bind的部分功能",
+          "properties": {
+            "知识重要程度": {
+              "id": "%3AHG_",
+              "name": "知识重要程度",
+              "type": "select",
+              "value": "1-nice to have"
+            },
+            "状态": {
+              "id": "%3BloF",
+              "name": "状态",
+              "type": "select",
+              "value": null
+            },
+            "关联题目": {
+              "id": "B%5ECU",
+              "name": "关联题目",
+              "type": "relation",
+              "value": []
+            },
+            "最后修改时间": {
+              "id": "DVz%3B",
+              "name": "最后修改时间",
+              "type": "last_edited_time",
+              "value": "2022-07-21T06:47:00.000Z"
+            },
+            "知识类型": {
+              "id": "T%3FrN",
+              "name": "知识类型",
+              "type": "select",
+              "value": "编程"
+            },
+            "知识难度": {
+              "id": "XF~%3E",
+              "name": "知识难度",
+              "type": "select",
+              "value": "medium"
+            },
+            "模块": {
+              "id": "wmHE",
+              "name": "模块",
+              "type": "select",
+              "value": "JS"
+            },
+            "Name": {
+              "id": "title",
+              "name": "Name",
+              "type": "title",
+              "value": "手写偏函数：相当于bind的部分功能"
+            }
+          },
+          "markdown": "略",
+          "blocks": [
+            {
+              "id": "1be4f9e8-b1d2-4c4d-8e98-b07a22b60a86",
+              "type": "paragraph",
+              "text": "略",
+              "markdownText": "略",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "03fddb7b-3ce0-47b3-b4e3-87cc904a5165",
+          "url": "https://www.notion.so/Stream-a-js-b-js-03fddb7b3ce047b3b4e387cc904a5165",
+          "title": "用Stream从a.js复制内容到b.js",
+          "properties": {
+            "知识重要程度": {
+              "id": "%3AHG_",
+              "name": "知识重要程度",
+              "type": "select",
+              "value": "2-normal"
+            },
+            "状态": {
+              "id": "%3BloF",
+              "name": "状态",
+              "type": "select",
+              "value": null
+            },
+            "关联题目": {
+              "id": "B%5ECU",
+              "name": "关联题目",
+              "type": "relation",
+              "value": []
+            },
+            "最后修改时间": {
+              "id": "DVz%3B",
+              "name": "最后修改时间",
+              "type": "last_edited_time",
+              "value": "2022-11-07T07:57:00.000Z"
+            },
+            "知识类型": {
+              "id": "T%3FrN",
+              "name": "知识类型",
+              "type": "select",
+              "value": "编程"
+            },
+            "知识难度": {
+              "id": "XF~%3E",
+              "name": "知识难度",
+              "type": "select",
+              "value": "easy"
+            },
+            "模块": {
+              "id": "wmHE",
+              "name": "模块",
+              "type": "select",
+              "value": "node"
+            },
+            "Name": {
+              "id": "title",
+              "name": "Name",
+              "type": "title",
+              "value": "用Stream从a.js复制内容到b.js"
+            }
+          },
+          "markdown": "```javascript\nconst fs = require('fs');\nconst readable = fs.createReadStream('./test1.txt');\nconst writeable = fs.createWriteStream('./test2.txt');\n\nreadable.pipe(writeable);\n// pipe的第一个参数destination：是一个可写流对象，也就是一个数据写入的目标对象，例如，上面我们创建的 writeable 就是一个可写流对象\n```",
+          "blocks": [
+            {
+              "id": "042a0338-60e2-4645-a1a5-9f8c1d5a6868",
+              "type": "synced_block",
+              "text": "",
+              "markdownText": "",
+              "hasChildren": true,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": "407061cf-19b1-4fa1-bedd-1d26e693459e",
+              "children": [
+                {
+                  "id": "abceaad7-a024-41ed-b40c-f490d1d38fa1",
+                  "type": "code",
+                  "text": "const fs = require('fs');\nconst readable = fs.createReadStream('./test1.txt');\nconst writeable = fs.createWriteStream('./test2.txt');\n\nreadable.pipe(writeable);\n// pipe的第一个参数destination：是一个可写流对象，也就是一个数据写入的目标对象，例如，上面我们创建的 writeable 就是一个可写流对象",
+                  "markdownText": "const fs = require('fs');\nconst readable = fs.createReadStream('./test1.txt');\nconst writeable = fs.createWriteStream('./test2.txt');\n\nreadable.pipe(writeable);\n// pipe的第一个参数destination：是一个可写流对象，也就是一个数据写入的目标对象，例如，上面我们创建的 writeable 就是一个可写流对象",
+                  "hasChildren": false,
+                  "language": "javascript",
+                  "url": null,
+                  "syncedFromBlockId": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "041f8876-922c-490d-9d12-bea8cfa361b6",
+          "url": "https://www.notion.so/DOM-041f8876922c490d9d12bea8cfa361b6",
+          "title": "DOM事件的分类与三个阶段",
+          "properties": {
+            "知识重要程度": {
+              "id": "%3AHG_",
+              "name": "知识重要程度",
+              "type": "select",
+              "value": "2-normal"
+            },
+            "状态": {
+              "id": "%3BloF",
+              "name": "状态",
+              "type": "select",
+              "value": null
+            },
+            "关联题目": {
+              "id": "B%5ECU",
+              "name": "关联题目",
+              "type": "relation",
+              "value": [
+                "254267fd-d049-4514-8c04-ea0195d4a78f"
+              ]
+            },
+            "最后修改时间": {
+              "id": "DVz%3B",
+              "name": "最后修改时间",
+              "type": "last_edited_time",
+              "value": "2022-07-07T07:40:00.000Z"
+            },
+            "知识类型": {
+              "id": "T%3FrN",
+              "name": "知识类型",
+              "type": "select",
+              "value": "记忆"
+            },
+            "知识难度": {
+              "id": "XF~%3E",
+              "name": "知识难度",
+              "type": "select",
+              "value": "easy"
+            },
+            "模块": {
+              "id": "wmHE",
+              "name": "模块",
+              "type": "select",
+              "value": "JS"
+            },
+            "Name": {
+              "id": "title",
+              "name": "Name",
+              "type": "title",
+              "value": "DOM事件的分类与三个阶段"
+            }
+          },
+          "markdown": "## 分类\n\n- DOM0：on的写法，是DOM的一个attribute\n\n- DOM2: 使用了更正式的写法（addEventListener / removeEventListener)\n\n## 三个阶段\n\n1. 捕获阶段（Capturing phase）—— 事件（从 Window）向下走近元素。\n\n1. 目标阶段（Target phase）—— 事件到达目标元素。\n\n1. 冒泡阶段（Bubbling phase）—— 事件从元素上开始冒泡。",
+          "blocks": [
+            {
+              "id": "7622a361-01fa-4c36-8494-b01c31cab059",
+              "type": "heading_2",
+              "text": "分类",
+              "markdownText": "分类",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "4316fdcf-59d4-4152-b836-e6fcbd0a47ca",
+              "type": "bulleted_list_item",
+              "text": "DOM0：on的写法，是DOM的一个attribute",
+              "markdownText": "DOM0：on的写法，是DOM的一个attribute",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "9a987d69-bc5b-4403-9e11-7e6f0d51d634",
+              "type": "bulleted_list_item",
+              "text": "DOM2: 使用了更正式的写法（addEventListener / removeEventListener)",
+              "markdownText": "DOM2: 使用了更正式的写法（addEventListener / removeEventListener)",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "e83f05ad-72fb-4940-aba6-7bd6a7a991c9",
+              "type": "heading_2",
+              "text": "三个阶段",
+              "markdownText": "三个阶段",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "0a33c8dc-1fe3-4575-bf01-e1a646e14837",
+              "type": "numbered_list_item",
+              "text": "捕获阶段（Capturing phase）—— 事件（从 Window）向下走近元素。",
+              "markdownText": "捕获阶段（Capturing phase）—— 事件（从 Window）向下走近元素。",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "0a23e985-b6f0-4435-ab12-e06bf102d114",
+              "type": "numbered_list_item",
+              "text": "目标阶段（Target phase）—— 事件到达目标元素。",
+              "markdownText": "目标阶段（Target phase）—— 事件到达目标元素。",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "5c7fac59-6cdd-4e75-90af-b03d44ca6023",
+              "type": "numbered_list_item",
+              "text": "冒泡阶段（Bubbling phase）—— 事件从元素上开始冒泡。",
+              "markdownText": "冒泡阶段（Bubbling phase）—— 事件从元素上开始冒泡。",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "06660bee-1953-45e3-b6c5-6f3fa7c3e7f4",
+              "type": "paragraph",
+              "text": "",
+              "markdownText": "",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "04c2d735-377e-4040-ab64-469eff35d2f8",
+          "url": "https://www.notion.so/apply-04c2d735377e4040ab64469eff35d2f8",
+          "title": "手写apply",
+          "properties": {
+            "知识重要程度": {
+              "id": "%3AHG_",
+              "name": "知识重要程度",
+              "type": "select",
+              "value": "3-important"
+            },
+            "状态": {
+              "id": "%3BloF",
+              "name": "状态",
+              "type": "select",
+              "value": null
+            },
+            "关联题目": {
+              "id": "B%5ECU",
+              "name": "关联题目",
+              "type": "relation",
+              "value": []
+            },
+            "最后修改时间": {
+              "id": "DVz%3B",
+              "name": "最后修改时间",
+              "type": "last_edited_time",
+              "value": "2022-07-14T07:56:00.000Z"
+            },
+            "知识类型": {
+              "id": "T%3FrN",
+              "name": "知识类型",
+              "type": "select",
+              "value": "编程"
+            },
+            "知识难度": {
+              "id": "XF~%3E",
+              "name": "知识难度",
+              "type": "select",
+              "value": "medium"
+            },
+            "模块": {
+              "id": "wmHE",
+              "name": "模块",
+              "type": "select",
+              "value": "JS"
+            },
+            "Name": {
+              "id": "title",
+              "name": "Name",
+              "type": "title",
+              "value": "手写apply"
+            }
+          },
+          "markdown": "## 简要的三个步骤\n\n1. 函数设置为ctx的属性\n\n1. 执行函数\n\n1. 从ctx中删除函数\n\n```javascript\nFunction.prototype.apply2 = function(ctx, args) {\n\tconst context = ctx || window\n\tconst argumentsOfFunc = Array.isArray(args) || []\n\tcontext.fn = this\n\t\n\tconst result = eval(`context.fn(${argumentsOfFunc})`);\n\n\tdelete context['fn']\n\treturn result;\n}\n```",
+          "blocks": [
+            {
+              "id": "ec1c5e51-074f-4afb-94b1-335696a74045",
+              "type": "heading_2",
+              "text": "简要的三个步骤",
+              "markdownText": "简要的三个步骤",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "61ae7c1a-b266-4415-b373-cf4e892be2e9",
+              "type": "numbered_list_item",
+              "text": "函数设置为ctx的属性",
+              "markdownText": "函数设置为ctx的属性",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "798bd8b8-2902-4676-bfaa-52ddda6513e8",
+              "type": "numbered_list_item",
+              "text": "执行函数",
+              "markdownText": "执行函数",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "41331947-974b-48de-8e97-e3e1aa1caf6e",
+              "type": "numbered_list_item",
+              "text": "从ctx中删除函数",
+              "markdownText": "从ctx中删除函数",
+              "hasChildren": false,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            },
+            {
+              "id": "ea22b71a-abc6-4d14-ac2d-f102ec57f02a",
+              "type": "code",
+              "text": "Function.prototype.apply2 = function(ctx, args) {\n\tconst context = ctx || window\n\tconst argumentsOfFunc = Array.isArray(args) || []\n\tcontext.fn = this\n\t\n\tconst result = eval(`context.fn(${argumentsOfFunc})`);\n\n\tdelete context['fn']\n\treturn result;\n}",
+              "markdownText": "Function.prototype.apply2 = function(ctx, args) {\n\tconst context = ctx || window\n\tconst argumentsOfFunc = Array.isArray(args) || []\n\tcontext.fn = this\n\t\n\tconst result = eval(`context.fn(${argumentsOfFunc})`);\n\n\tdelete context['fn']\n\treturn result;\n}",
+              "hasChildren": false,
+              "language": "javascript",
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "04fc04c9-97c4-4049-af03-006169790a98",
+          "url": "https://www.notion.so/Omit-04fc04c997c44049af03006169790a98",
+          "title": "手写Omit",
+          "properties": {
+            "知识重要程度": {
+              "id": "%3AHG_",
+              "name": "知识重要程度",
+              "type": "select",
+              "value": "2-normal"
+            },
+            "状态": {
+              "id": "%3BloF",
+              "name": "状态",
+              "type": "select",
+              "value": null
+            },
+            "关联题目": {
+              "id": "B%5ECU",
+              "name": "关联题目",
+              "type": "relation",
+              "value": []
+            },
+            "最后修改时间": {
+              "id": "DVz%3B",
+              "name": "最后修改时间",
+              "type": "last_edited_time",
+              "value": "2022-10-12T07:13:00.000Z"
+            },
+            "知识类型": {
+              "id": "T%3FrN",
+              "name": "知识类型",
+              "type": "select",
+              "value": "编程"
+            },
+            "知识难度": {
+              "id": "XF~%3E",
+              "name": "知识难度",
+              "type": "select",
+              "value": "medium"
+            },
+            "模块": {
+              "id": "wmHE",
+              "name": "模块",
+              "type": "select",
+              "value": "ts"
+            },
+            "Name": {
+              "id": "title",
+              "name": "Name",
+              "type": "title",
+              "value": "手写Omit"
+            }
+          },
+          "markdown": "```typescript\ntype Omit<T, K> = Pick<T, Exclude<keyof T, K>>\n```",
+          "blocks": [
+            {
+              "id": "fa23655c-b8ef-42d9-adae-240e718f299b",
+              "type": "code",
+              "text": "type Omit<T, K> = Pick<T, Exclude<keyof T, K>>",
+              "markdownText": "type Omit<T, K> = Pick<T, Exclude<keyof T, K>>",
+              "hasChildren": false,
+              "language": "typescript",
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "054c0ea3-9468-488e-9a1a-99dd3a0c0509",
+          "url": "https://www.notion.so/webpack-054c0ea39468488e9a1a99dd3a0c0509",
+          "title": "如何优化webpack配置提升页面性能",
+          "properties": {
+            "知识重要程度": {
+              "id": "%3AHG_",
+              "name": "知识重要程度",
+              "type": "select",
+              "value": "3-important"
+            },
+            "状态": {
+              "id": "%3BloF",
+              "name": "状态",
+              "type": "select",
+              "value": null
+            },
+            "关联题目": {
+              "id": "B%5ECU",
+              "name": "关联题目",
+              "type": "relation",
+              "value": []
+            },
+            "最后修改时间": {
+              "id": "DVz%3B",
+              "name": "最后修改时间",
+              "type": "last_edited_time",
+              "value": "2023-01-10T07:58:00.000Z"
+            },
+            "知识类型": {
+              "id": "T%3FrN",
+              "name": "知识类型",
+              "type": "select",
+              "value": "记忆"
+            },
+            "知识难度": {
+              "id": "XF~%3E",
+              "name": "知识难度",
+              "type": "select",
+              "value": "medium"
+            },
+            "模块": {
+              "id": "wmHE",
+              "name": "模块",
+              "type": "select",
+              "value": "webpack"
+            },
+            "Name": {
+              "id": "title",
+              "name": "Name",
+              "type": "title",
+              "value": "如何优化webpack配置提升页面性能"
+            }
+          },
+          "markdown": "<details>\n<summary>代码</summary>\n\n<details>\n<summary>代码压缩：webpack4默认在production阶段会压缩JS代码，可以考虑使用插件压缩CSS和HTML（不过效果可能没有那么明显）</summary>\n\n</details>\n\n<details>\n<summary>分离代码文件：因此当我们考虑更好地利用缓存来加速静态资源访问时，会尝试把一些公共资源**单独分离开来，利用缓存加速，以避免重复的加载**。除了公共的 CSS 文件或者图片资源等，当我们的 JS 代码文件过大的时候，也可以用代码文件拆分的办法来进行优化。</summary>\n\n<details>\n<summary>optimization.splitchunks[[官网参考](https://webpack.js.org/plugins/split-chunks-plugin/)]</summary>\n\n<details>\n<summary>默认分块策略</summary>\n\n- New chunk can be shared OR modules are from the `node_modules` folder\n\n          - New chunk would be bigger than 20kb (before min+gz)\n\n          - Maximum number of parallel requests when loading chunks on demand would be lower or equal to 30\n\n          - Maximum number of parallel requests at initial page load would be lower or equal to 30\n\n</details>\n\n<details>\n<summary>第三方库分块</summary>\n\n```javascript\noptimization: {\n  splitChunks: {\n    cacheGroups: {\n      vendor: {\n        test: /react|angluar|lodash/, // 直接使用 test 来做路径匹配\n        chunks: \"initial\",\n        name: \"vendor\",\n        enforce: true,\n      },\n    },\n  },\n},\n```\n\n</details>\n\n</details>\n\n</details>\n\n<details>\n<summary>按需加载代码模块: `import()`</summary>\n\n> 使用babel需要安装 `@babel/plugin-syntax-dynamic-import` 插件处理该语法\n\n```typescript\n// webpackChunkName: \"lodash\" 可以用于指定 chunk 的名称，在输出文件时有用\nimport(/* webpackChunkName: \"lodash\" */ 'lodash').then((_) => {\n\tconsole.log(_.lash([1, 2, 3])) // 打印 3\n})\n```\n\n```typescript\nmodule.exports = {\n  entry: {\n    main: './src/app.js',\n  },\n  output: {\n    // `chunkFilename` provides a template for naming code-split bundles\n    chunkFilename: '[name].bundle.js',\n  }\n};\n```\n\n[https://reactjs.org/docs/code-splitting.html#code-splitting](https://reactjs.org/docs/code-splitting.html#code-splitting)\n\n[https://reactrouter.com/web/guides/code-splitting](https://reactrouter.com/web/guides/code-splitting)\n\n</details>\n\n<details>\n<summary>tree shaking：依赖ES2015的静态结构特性，可以移除JS上下文中未引用的代码。</summary>\n\n<details>\n<summary>在 webpack 中，只有启动了 JS 代码压缩功能（即使用 uglify）时，会做 Tree shaking 的优化。</summary>\n\n</details>\n\n<details>\n<summary>如果你在项目中使用了 Babel 的话，要把 Babel 解析模块语法的功能关掉，在 .babelrc 配置中增加`\"modules\": false `这个配置。这样可以把 `import/export `的这一部分模块语法交由 webpack 处理，否则没法使用 Tree shaking 的优化。</summary>\n\n```typescript\n{ \"presets\": [[\"env\", { \"modules\": false }]] }\n```\n\n</details>\n\n<details>\n<summary>为什么有时会失败？[[知乎解析](https://zhuanlan.zhihu.com/p/32831172)]</summary>\n\n<details>\n<summary>因为函数有副作用</summary>\n\n```typescript\nfunction go (url) {\n  window.location.href = url\n}\n```\n\n</details>\n\n<details>\n<summary>babel处理ES6的类会使用_createClass方法，里面会产生副作用。如果要强制使用tree shaking，需要把babel模式设置为loose</summary>\n\n```typescript\n// .babelrc\n{\n  \"presets\": [[\"env\", { \"loose\": true }]]\n}\n```\n\n</details>\n\n</details>\n\n<details>\n<summary>`sideEffects`:当某个模块的 package.json 文件中有了这个声明之后，webpack 会认为这个模块没有任何副作用，只是单纯用来对外暴露模块使用，那么在打包的时候就会做一些额外的处理。</summary>\n\n<details>\n<summary>最终 webpack 不会把 lodash-es 所有的代码内容打包进来，只是打包了你用到的那两个方法，这便是sideEffffects 的作用。</summary>\n\n```typescript\nimport { forEach, includes } from 'lodash-es' \n\n// => babel转化后\nimport { default as forEach } from 'lodash-es/forEach' \nimport { default as includes } from 'lodash-es/includes'\n```\n\n</details>\n\n</details>\n\n</details>\n\n</details>",
+          "blocks": [
+            {
+              "id": "8f584621-39a8-4eb6-a8f4-c10dc8c37ddc",
+              "type": "synced_block",
+              "text": "",
+              "markdownText": "",
+              "hasChildren": true,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": "91bed302-d541-4598-9afd-54f23ce33bd0",
+              "children": [
+                {
+                  "id": "c8a2fe70-a833-4ce1-bbd5-7a09f5718e7d",
+                  "type": "toggle",
+                  "text": "代码",
+                  "markdownText": "代码",
+                  "hasChildren": true,
+                  "language": null,
+                  "url": null,
+                  "syncedFromBlockId": null,
+                  "children": [
+                    {
+                      "id": "1eacc632-de6e-4e14-8ee4-0ef2e88330e4",
+                      "type": "toggle",
+                      "text": "代码压缩：webpack4默认在production阶段会压缩JS代码，可以考虑使用插件压缩CSS和HTML（不过效果可能没有那么明显）",
+                      "markdownText": "代码压缩：webpack4默认在production阶段会压缩JS代码，可以考虑使用插件压缩CSS和HTML（不过效果可能没有那么明显）",
+                      "hasChildren": false,
+                      "language": null,
+                      "url": null,
+                      "syncedFromBlockId": null,
+                      "children": []
+                    },
+                    {
+                      "id": "61235d19-8eb1-4c10-8195-98e0a93dca9b",
+                      "type": "toggle",
+                      "text": "分离代码文件：因此当我们考虑更好地利用缓存来加速静态资源访问时，会尝试把一些公共资源单独分离开来，利用缓存加速，以避免重复的加载。除了公共的 CSS 文件或者图片资源等，当我们的 JS 代码文件过大的时候，也可以用代码文件拆分的办法来进行优化。",
+                      "markdownText": "分离代码文件：因此当我们考虑更好地利用缓存来加速静态资源访问时，会尝试把一些公共资源**单独分离开来，利用缓存加速，以避免重复的加载**。除了公共的 CSS 文件或者图片资源等，当我们的 JS 代码文件过大的时候，也可以用代码文件拆分的办法来进行优化。",
+                      "hasChildren": true,
+                      "language": null,
+                      "url": null,
+                      "syncedFromBlockId": null,
+                      "children": [
+                        {
+                          "id": "8a69ced4-f57a-4aed-9cad-7137227cd7c8",
+                          "type": "toggle",
+                          "text": "optimization.splitchunks[官网参考]",
+                          "markdownText": "optimization.splitchunks[[官网参考](https://webpack.js.org/plugins/split-chunks-plugin/)]",
+                          "hasChildren": true,
+                          "language": null,
+                          "url": null,
+                          "syncedFromBlockId": null,
+                          "children": [
+                            {
+                              "id": "498640f6-ac24-43b7-95f1-7352f211d6c6",
+                              "type": "toggle",
+                              "text": "默认分块策略",
+                              "markdownText": "默认分块策略",
+                              "hasChildren": true,
+                              "language": null,
+                              "url": null,
+                              "syncedFromBlockId": null,
+                              "children": [
+                                {
+                                  "id": "3a67d082-e7d5-42b5-a38c-164c08d5a054",
+                                  "type": "bulleted_list_item",
+                                  "text": "New chunk can be shared OR modules are from the node_modules folder",
+                                  "markdownText": "New chunk can be shared OR modules are from the `node_modules` folder",
+                                  "hasChildren": false,
+                                  "language": null,
+                                  "url": null,
+                                  "syncedFromBlockId": null,
+                                  "children": []
+                                },
+                                {
+                                  "id": "acf04d34-7666-49f7-b719-1971691d8e8a",
+                                  "type": "bulleted_list_item",
+                                  "text": "New chunk would be bigger than 20kb (before min+gz)",
+                                  "markdownText": "New chunk would be bigger than 20kb (before min+gz)",
+                                  "hasChildren": false,
+                                  "language": null,
+                                  "url": null,
+                                  "syncedFromBlockId": null,
+                                  "children": []
+                                },
+                                {
+                                  "id": "47aba0e4-f082-4991-88c0-87f02af215a0",
+                                  "type": "bulleted_list_item",
+                                  "text": "Maximum number of parallel requests when loading chunks on demand would be lower or equal to 30",
+                                  "markdownText": "Maximum number of parallel requests when loading chunks on demand would be lower or equal to 30",
+                                  "hasChildren": false,
+                                  "language": null,
+                                  "url": null,
+                                  "syncedFromBlockId": null,
+                                  "children": []
+                                },
+                                {
+                                  "id": "2989d5a2-31fe-4e8f-a6d5-6d3d6a87552c",
+                                  "type": "bulleted_list_item",
+                                  "text": "Maximum number of parallel requests at initial page load would be lower or equal to 30",
+                                  "markdownText": "Maximum number of parallel requests at initial page load would be lower or equal to 30",
+                                  "hasChildren": false,
+                                  "language": null,
+                                  "url": null,
+                                  "syncedFromBlockId": null,
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "id": "0b5b0fb5-b27e-4d73-be8d-88d7147ee26c",
+                              "type": "toggle",
+                              "text": "第三方库分块",
+                              "markdownText": "第三方库分块",
+                              "hasChildren": true,
+                              "language": null,
+                              "url": null,
+                              "syncedFromBlockId": null,
+                              "children": [
+                                {
+                                  "id": "28dc80ba-09f4-4fff-974c-6c9e18376069",
+                                  "type": "code",
+                                  "text": "optimization: {\n  splitChunks: {\n    cacheGroups: {\n      vendor: {\n        test: /react|angluar|lodash/, // 直接使用 test 来做路径匹配\n        chunks: \"initial\",\n        name: \"vendor\",\n        enforce: true,\n      },\n    },\n  },\n},",
+                                  "markdownText": "optimization: {\n  splitChunks: {\n    cacheGroups: {\n      vendor: {\n        test: /react|angluar|lodash/, // 直接使用 test 来做路径匹配\n        chunks: \"initial\",\n        name: \"vendor\",\n        enforce: true,\n      },\n    },\n  },\n},",
+                                  "hasChildren": false,
+                                  "language": "javascript",
+                                  "url": null,
+                                  "syncedFromBlockId": null,
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "e2428207-1d77-4dff-ac21-877720647b39",
+                      "type": "toggle",
+                      "text": "按需加载代码模块: import()",
+                      "markdownText": "按需加载代码模块: `import()`",
+                      "hasChildren": true,
+                      "language": null,
+                      "url": null,
+                      "syncedFromBlockId": null,
+                      "children": [
+                        {
+                          "id": "7a2a07d1-0f06-43c7-80a8-779f6c40806a",
+                          "type": "callout",
+                          "text": "使用babel需要安装 @babel/plugin-syntax-dynamic-import 插件处理该语法",
+                          "markdownText": "使用babel需要安装 `@babel/plugin-syntax-dynamic-import` 插件处理该语法",
+                          "hasChildren": false,
+                          "language": null,
+                          "url": null,
+                          "syncedFromBlockId": null,
+                          "children": []
+                        },
+                        {
+                          "id": "329289b2-67e0-4995-8ff4-28b7b9d00445",
+                          "type": "code",
+                          "text": "// webpackChunkName: \"lodash\" 可以用于指定 chunk 的名称，在输出文件时有用\nimport(/* webpackChunkName: \"lodash\" */ 'lodash').then((_) => {\n\tconsole.log(_.lash([1, 2, 3])) // 打印 3\n})",
+                          "markdownText": "// webpackChunkName: \"lodash\" 可以用于指定 chunk 的名称，在输出文件时有用\nimport(/* webpackChunkName: \"lodash\" */ 'lodash').then((_) => {\n\tconsole.log(_.lash([1, 2, 3])) // 打印 3\n})",
+                          "hasChildren": false,
+                          "language": "typescript",
+                          "url": null,
+                          "syncedFromBlockId": null,
+                          "children": []
+                        },
+                        {
+                          "id": "702a3f74-b904-434e-b807-50796a57f625",
+                          "type": "code",
+                          "text": "module.exports = {\n  entry: {\n    main: './src/app.js',\n  },\n  output: {\n    // `chunkFilename` provides a template for naming code-split bundles\n    chunkFilename: '[name].bundle.js',\n  }\n};",
+                          "markdownText": "module.exports = {\n  entry: {\n    main: './src/app.js',\n  },\n  output: {\n    // `chunkFilename` provides a template for naming code-split bundles\n    chunkFilename: '[name].bundle.js',\n  }\n};",
+                          "hasChildren": false,
+                          "language": "typescript",
+                          "url": null,
+                          "syncedFromBlockId": null,
+                          "children": []
+                        },
+                        {
+                          "id": "3a4e6f59-9f0f-42b3-9946-cecb4c21d81b",
+                          "type": "bookmark",
+                          "text": "",
+                          "markdownText": "",
+                          "hasChildren": false,
+                          "language": null,
+                          "url": "https://reactjs.org/docs/code-splitting.html#code-splitting",
+                          "syncedFromBlockId": null,
+                          "children": []
+                        },
+                        {
+                          "id": "9935031e-1bc3-49c2-846f-4e7b8280d34a",
+                          "type": "bookmark",
+                          "text": "",
+                          "markdownText": "",
+                          "hasChildren": false,
+                          "language": null,
+                          "url": "https://reactrouter.com/web/guides/code-splitting",
+                          "syncedFromBlockId": null,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "2a4d8f12-32f4-4f30-b247-29d992e61300",
+                      "type": "toggle",
+                      "text": "tree shaking：依赖ES2015的静态结构特性，可以移除JS上下文中未引用的代码。",
+                      "markdownText": "tree shaking：依赖ES2015的静态结构特性，可以移除JS上下文中未引用的代码。",
+                      "hasChildren": true,
+                      "language": null,
+                      "url": null,
+                      "syncedFromBlockId": null,
+                      "children": [
+                        {
+                          "id": "533d6862-0a56-4822-8037-02df48bc6e01",
+                          "type": "toggle",
+                          "text": "在 webpack 中，只有启动了 JS 代码压缩功能（即使用 uglify）时，会做 Tree shaking 的优化。",
+                          "markdownText": "在 webpack 中，只有启动了 JS 代码压缩功能（即使用 uglify）时，会做 Tree shaking 的优化。",
+                          "hasChildren": false,
+                          "language": null,
+                          "url": null,
+                          "syncedFromBlockId": null,
+                          "children": []
+                        },
+                        {
+                          "id": "030e7101-2d5b-4eaa-a431-5bef418b1701",
+                          "type": "toggle",
+                          "text": "如果你在项目中使用了 Babel 的话，要把 Babel 解析模块语法的功能关掉，在 .babelrc 配置中增加\"modules\": false 这个配置。这样可以把 import/export 的这一部分模块语法交由 webpack 处理，否则没法使用 Tree shaking 的优化。",
+                          "markdownText": "如果你在项目中使用了 Babel 的话，要把 Babel 解析模块语法的功能关掉，在 .babelrc 配置中增加`\"modules\": false `这个配置。这样可以把 `import/export `的这一部分模块语法交由 webpack 处理，否则没法使用 Tree shaking 的优化。",
+                          "hasChildren": true,
+                          "language": null,
+                          "url": null,
+                          "syncedFromBlockId": null,
+                          "children": [
+                            {
+                              "id": "5ba0e9b3-6b2d-4bf9-a33f-cadb2202c81a",
+                              "type": "code",
+                              "text": "{ \"presets\": [[\"env\", { \"modules\": false }]] }",
+                              "markdownText": "{ \"presets\": [[\"env\", { \"modules\": false }]] }",
+                              "hasChildren": false,
+                              "language": "typescript",
+                              "url": null,
+                              "syncedFromBlockId": null,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "75f6d940-a635-4012-86fa-eeaba056691e",
+                          "type": "toggle",
+                          "text": "为什么有时会失败？[知乎解析]",
+                          "markdownText": "为什么有时会失败？[[知乎解析](https://zhuanlan.zhihu.com/p/32831172)]",
+                          "hasChildren": true,
+                          "language": null,
+                          "url": null,
+                          "syncedFromBlockId": null,
+                          "children": [
+                            {
+                              "id": "36f3d5ec-860b-4f8c-879d-89d1efef8bfb",
+                              "type": "toggle",
+                              "text": "因为函数有副作用",
+                              "markdownText": "因为函数有副作用",
+                              "hasChildren": true,
+                              "language": null,
+                              "url": null,
+                              "syncedFromBlockId": null,
+                              "children": [
+                                {
+                                  "id": "a6a208d0-2013-4f51-8aa1-afd5b7853ce4",
+                                  "type": "code",
+                                  "text": "function go (url) {\n  window.location.href = url\n}",
+                                  "markdownText": "function go (url) {\n  window.location.href = url\n}",
+                                  "hasChildren": false,
+                                  "language": "typescript",
+                                  "url": null,
+                                  "syncedFromBlockId": null,
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "id": "b8c7b54e-477b-494c-baac-ea34387b09b0",
+                              "type": "toggle",
+                              "text": "babel处理ES6的类会使用_createClass方法，里面会产生副作用。如果要强制使用tree shaking，需要把babel模式设置为loose",
+                              "markdownText": "babel处理ES6的类会使用_createClass方法，里面会产生副作用。如果要强制使用tree shaking，需要把babel模式设置为loose",
+                              "hasChildren": true,
+                              "language": null,
+                              "url": null,
+                              "syncedFromBlockId": null,
+                              "children": [
+                                {
+                                  "id": "69f7ff3e-1fd0-4818-8fc3-07a46660bdd2",
+                                  "type": "code",
+                                  "text": "// .babelrc\n{\n  \"presets\": [[\"env\", { \"loose\": true }]]\n}",
+                                  "markdownText": "// .babelrc\n{\n  \"presets\": [[\"env\", { \"loose\": true }]]\n}",
+                                  "hasChildren": false,
+                                  "language": "typescript",
+                                  "url": null,
+                                  "syncedFromBlockId": null,
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "40259a45-9790-40b8-a1c5-d43d12d2ceee",
+                          "type": "toggle",
+                          "text": "sideEffects:当某个模块的 package.json 文件中有了这个声明之后，webpack 会认为这个模块没有任何副作用，只是单纯用来对外暴露模块使用，那么在打包的时候就会做一些额外的处理。",
+                          "markdownText": "`sideEffects`:当某个模块的 package.json 文件中有了这个声明之后，webpack 会认为这个模块没有任何副作用，只是单纯用来对外暴露模块使用，那么在打包的时候就会做一些额外的处理。",
+                          "hasChildren": true,
+                          "language": null,
+                          "url": null,
+                          "syncedFromBlockId": null,
+                          "children": [
+                            {
+                              "id": "214a888a-20cf-4759-bc75-e26a66c89117",
+                              "type": "toggle",
+                              "text": "最终 webpack 不会把 lodash-es 所有的代码内容打包进来，只是打包了你用到的那两个方法，这便是sideEffffects 的作用。",
+                              "markdownText": "最终 webpack 不会把 lodash-es 所有的代码内容打包进来，只是打包了你用到的那两个方法，这便是sideEffffects 的作用。",
+                              "hasChildren": true,
+                              "language": null,
+                              "url": null,
+                              "syncedFromBlockId": null,
+                              "children": [
+                                {
+                                  "id": "a8ea5937-5d52-4b12-a879-10165f4bd46a",
+                                  "type": "code",
+                                  "text": "import { forEach, includes } from 'lodash-es' \n\n// => babel转化后\nimport { default as forEach } from 'lodash-es/forEach' \nimport { default as includes } from 'lodash-es/includes'",
+                                  "markdownText": "import { forEach, includes } from 'lodash-es' \n\n// => babel转化后\nimport { default as forEach } from 'lodash-es/forEach' \nimport { default as includes } from 'lodash-es/includes'",
+                                  "hasChildren": false,
+                                  "language": "typescript",
+                                  "url": null,
+                                  "syncedFromBlockId": null,
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "05d7a10d-3f00-483a-90c3-155c225e08a6",
+          "url": "https://www.notion.so/merge-05d7a10d3f00483a90c3155c225e08a6",
+          "title": "手写merge类型",
+          "properties": {
+            "知识重要程度": {
+              "id": "%3AHG_",
+              "name": "知识重要程度",
+              "type": "select",
+              "value": "2-normal"
+            },
+            "状态": {
+              "id": "%3BloF",
+              "name": "状态",
+              "type": "select",
+              "value": null
+            },
+            "关联题目": {
+              "id": "B%5ECU",
+              "name": "关联题目",
+              "type": "relation",
+              "value": []
+            },
+            "最后修改时间": {
+              "id": "DVz%3B",
+              "name": "最后修改时间",
+              "type": "last_edited_time",
+              "value": "2022-10-12T07:49:00.000Z"
+            },
+            "知识类型": {
+              "id": "T%3FrN",
+              "name": "知识类型",
+              "type": "select",
+              "value": "编程"
+            },
+            "知识难度": {
+              "id": "XF~%3E",
+              "name": "知识难度",
+              "type": "select",
+              "value": "medium"
+            },
+            "模块": {
+              "id": "wmHE",
+              "name": "模块",
+              "type": "select",
+              "value": "ts"
+            },
+            "Name": {
+              "id": "title",
+              "name": "Name",
+              "type": "title",
+              "value": "手写merge类型"
+            }
+          },
+          "markdown": "```typescript\n// 去除掉never之类的类型\ntype Compute<A extends any> =     \n\tA extends Function? \n\tA     \n\t: { [K in keyof A]: A[K] };\n\n\ntype Merge<O1 extends object, O2 extends object> =     \n\tCompute<O1 & Omit<O2, keyof O1>>\n```",
+          "blocks": [
+            {
+              "id": "625a3477-146e-42ed-b8b2-0c187ec2d870",
+              "type": "code",
+              "text": "// 去除掉never之类的类型\ntype Compute<A extends any> =     \n\tA extends Function? \n\tA     \n\t: { [K in keyof A]: A[K] };\n\n\ntype Merge<O1 extends object, O2 extends object> =     \n\tCompute<O1 & Omit<O2, keyof O1>>",
+              "markdownText": "// 去除掉never之类的类型\ntype Compute<A extends any> =     \n\tA extends Function? \n\tA     \n\t: { [K in keyof A]: A[K] };\n\n\ntype Merge<O1 extends object, O2 extends object> =     \n\tCompute<O1 & Omit<O2, keyof O1>>",
+              "hasChildren": false,
+              "language": "typescript",
+              "url": null,
+              "syncedFromBlockId": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "05f594e8-abc1-4446-899e-290f56874cd7",
+          "url": "https://www.notion.so/05f594e8abc14446899e290f56874cd7",
+          "title": "不同设备的换行符",
+          "properties": {
+            "知识重要程度": {
+              "id": "%3AHG_",
+              "name": "知识重要程度",
+              "type": "select",
+              "value": "1-nice to have"
+            },
+            "状态": {
+              "id": "%3BloF",
+              "name": "状态",
+              "type": "select",
+              "value": null
+            },
+            "关联题目": {
+              "id": "B%5ECU",
+              "name": "关联题目",
+              "type": "relation",
+              "value": []
+            },
+            "最后修改时间": {
+              "id": "DVz%3B",
+              "name": "最后修改时间",
+              "type": "last_edited_time",
+              "value": "2022-11-10T06:39:00.000Z"
+            },
+            "知识类型": {
+              "id": "T%3FrN",
+              "name": "知识类型",
+              "type": "select",
+              "value": "记忆"
+            },
+            "知识难度": {
+              "id": "XF~%3E",
+              "name": "知识难度",
+              "type": "select",
+              "value": "easy"
+            },
+            "模块": {
+              "id": "wmHE",
+              "name": "模块",
+              "type": "select",
+              "value": "node"
+            },
+            "Name": {
+              "id": "title",
+              "name": "Name",
+              "type": "title",
+              "value": "不同设备的换行符"
+            }
+          },
+          "markdown": "<details>\n<summary>不同设备的EOL</summary>\n\n- 通常由 line feed (LF, `\\n`) 和 carriage return (CR, `\\r`) 组成\n\n</details>",
+          "blocks": [
+            {
+              "id": "a4c09b05-76b4-410a-a020-8684f8d34096",
+              "type": "synced_block",
+              "text": "",
+              "markdownText": "",
+              "hasChildren": true,
+              "language": null,
+              "url": null,
+              "syncedFromBlockId": "c07e39ee-db94-4bbd-90f1-e25cd164d55d",
+              "children": [
+                {
+                  "id": "7ac3e947-ad49-4579-b067-656aca6dc56e",
+                  "type": "toggle",
+                  "text": "不同设备的EOL",
+                  "markdownText": "不同设备的EOL",
+                  "hasChildren": true,
+                  "language": null,
+                  "url": null,
+                  "syncedFromBlockId": null,
+                  "children": [
+                    {
+                      "id": "9095fd06-e04f-432f-9885-6e584485325b",
+                      "type": "bulleted_list_item",
+                      "text": "通常由 line feed (LF, \\n) 和 carriage return (CR, \\r) 组成",
+                      "markdownText": "通常由 line feed (LF, `\\n`) 和 carriage return (CR, `\\r`) 组成",
+                      "hasChildren": false,
+                      "language": null,
+                      "url": null,
+                      "syncedFromBlockId": null,
+                      "children": []
+                    },
+                    {
+                      "id": "450ac44f-43b2-4e6e-8d64-a5f9d0a9bb5f",
+                      "type": "table",
+                      "text": "",
+                      "markdownText": "",
+                      "hasChildren": true,
+                      "language": null,
+                      "url": null,
+                      "syncedFromBlockId": null,
+                      "children": [
+                        {
+                          "id": "dfde0c68-9c96-4e05-91b6-bedccca2b7df",
+                          "type": "table_row",
+                          "text": "",
+                          "markdownText": "",
+                          "hasChildren": false,
+                          "language": null,
+                          "url": null,
+                          "syncedFromBlockId": null,
+                          "children": []
+                        },
+                        {
+                          "id": "a06ad351-dd0f-42fc-bdb9-1cfa7e842c58",
+                          "type": "table_row",
+                          "text": "",
+                          "markdownText": "",
+                          "hasChildren": false,
+                          "language": null,
+                          "url": null,
+                          "syncedFromBlockId": null,
+                          "children": []
+                        },
+                        {
+                          "id": "7ceaa630-3d81-4c54-b0f3-280214710983",
+                          "type": "table_row",
+                          "text": "",
+                          "markdownText": "",
+                          "hasChildren": false,
+                          "language": null,
+                          "url": null,
+                          "syncedFromBlockId": null,
+                          "children": []
+                        },
+                        {
+                          "id": "53510ac3-5c30-477a-bbc1-849ea74c974b",
+                          "type": "table_row",
+                          "text": "",
+                          "markdownText": "",
+                          "hasChildren": false,
+                          "language": null,
+                          "url": null,
+                          "syncedFromBlockId": null,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
