@@ -8,11 +8,12 @@ The intended final flow is:
 
 1. Pull Notion data locally.
 2. Preserve the original body as Markdown.
-3. Render Markdown to HTML for Anki display.
-4. Handle code blocks with static syntax highlighting.
-5. Preview a small sample in Anki first.
-6. Decide splitting rules for long entries.
-7. Only then do a staged full import.
+3. Split and normalize long entries into local Markdown cards.
+4. Track migration progress with a todo list.
+5. Curate or rewrite weak cards in a curated override layer.
+6. Render Markdown to HTML for Anki display.
+7. Handle code blocks with static syntax highlighting.
+8. Import the full reviewed set into a staging deck.
 
 ## Current State
 
@@ -21,8 +22,13 @@ The intended final flow is:
   - `notion-sdk-js/`
   - `anki-connect/`
 - Full Notion export is complete.
-- A preview-only Anki import path is working.
-- Static code highlighting is working in the preview cards without relying on desktop-only add-on execution at review time.
+- Card generation from Notion export is working.
+- Migration todo generation is working.
+- A staging-only Anki import path is working.
+- Static code highlighting is working in the knowledge cards without relying on desktop-only add-on execution at review time.
+- `Preview` import path has been removed to avoid confusion; the only active review deck is `Frontend::Staging`.
+- P0 supplementation is complete.
+- P1 supplementation has been added in monitoring/stability, SSR/hydration/caching, and auth/permission topics.
 
 ## Important Files
 
@@ -31,17 +37,27 @@ The intended final flow is:
   - Expands nested blocks and synced blocks.
   - Preserves Markdown.
   - Writes export JSON files.
-- `src/import-anki-preview.ts`
-  - Creates the preview deck and preview note type in Anki.
-  - Selects representative sample notes.
+- `src/migrate-notion-cards.ts`
+  - Converts Notion export pages into local Markdown card files under `cards/`.
+  - Splits long entries into multiple cards when needed.
+  - Preserves metadata for later curation/import.
+- `src/generate-migration-todo.ts`
+  - Generates a readable todo list from the migration manifest.
+- `src/import-anki-staging.ts`
+  - Imports `cards/` plus `cards-curated/` into the staging deck.
+  - Merges overrides by `card_id`.
   - Converts Markdown to HTML.
   - Applies static syntax highlighting to code blocks with `highlight.js`.
 - `output/notion-full.json`
   - Full exported Notion data.
-- `output/notion-sample.json`
-  - Early sample export.
-- `output/anki-preview-summary.json`
-  - Summary of the currently imported preview notes.
+- `cards/`
+  - Generated base card files from the Notion export.
+- `cards-curated/`
+  - Manually improved cards and new supplemental cards.
+- `MIGRATION_TODO.md`
+  - Trackable migration progress report.
+- `output/anki-staging-summary.json`
+  - Summary of the currently imported staging notes.
 - `TODO.md`
   - Short task checklist.
 
@@ -71,29 +87,43 @@ Rough implications:
 - Long entries should likely be split by `##` headings, toggle groups, or other structural boundaries.
 - Empty entries should probably be skipped or added to a cleanup list.
 
-## Anki Preview Status
+## Migration Status
 
-Preview deck:
+- Source pages: `330`
+- Completed: `330`
+- Pending: `0`
+- Skipped: `6`
 
-- Deck: `Frontend::Preview`
-- Note type: `FE Note Preview`
+Current generated base cards:
 
-Current preview import contains 6 representative notes:
+- Generated cards: `481`
+- Pages with warnings: `60`
 
-- `简单介绍一下redux`
-- `手写Omit`
-- `手写apply`
-- `执行上下文`
-- `如何优化webpack配置提升页面性能`
-- `什么是process.nextTick()；与setTimeout(0)的区别`
+Current staging import:
 
-These were chosen to cover:
+- Deck: `Frontend::Staging`
+- Note type: `FE Knowledge Card`
+- Imported cards: `537`
+- Curated cards in import: `75`
 
-- short memory note
-- short code note
-- medium code note
-- medium-long memory note with toggles/code
-- clearly too-long memory note
+Recent P1 additions:
+
+- `工程化`
+  - monitoring architecture
+  - RUM vs Lighthouse
+  - source map based incident tracing
+  - gray release / feature flag / A-B test
+  - cache layering
+  - static asset rollback
+  - release-time white screen incident handling
+- `react`
+  - why SSR can still white-screen
+  - streaming SSR with Suspense
+  - why HTML can be visible before hydration makes it interactive
+- `网络/浏览器`
+  - access token vs refresh token
+  - refresh storm handling
+  - RBAC / ABAC and frontend permission boundaries
 
 ## Code Highlighting Decision
 
@@ -155,10 +185,28 @@ Pull Notion data:
 pnpm pull:notion -- 'https://www.notion.so/mcmichael/e28897adc5254439b7a0a4a74eadbb64?v=1d38624ea2314635953d4c1479c62233' --out output/notion-full.json
 ```
 
-Import the preview notes into Anki:
+Generate local cards:
 
 ```bash
-pnpm preview:anki
+pnpm migrate:cards
+```
+
+Generate migration todo:
+
+```bash
+pnpm migrate:todo
+```
+
+Import the staging notes into Anki:
+
+```bash
+pnpm staging:anki
+```
+
+Dry-run the staging import:
+
+```bash
+pnpm staging:anki -- --dry-run
 ```
 
 ## Environment Notes
@@ -169,19 +217,54 @@ pnpm preview:anki
 - If moving to another computer:
   - copy or recreate `.env.local`
   - ensure Anki + AnkiConnect are installed and running
-  - sync Anki separately if you want the preview cards on another device
+  - sync Anki separately if you want the staging cards on another device
+
+## Review Audio Notes
+
+The next planned step is generating review audio from the cleaned card corpus.
+
+Recommended input source:
+
+1. Treat `output/anki-staging-summary.json` as the index of the active review set.
+2. Read card content from local Markdown, not from raw Notion export and not from Anki HTML.
+3. Prefer `cards-curated/` content when a curated card exists; it already contains cleaner titles, rewritten answers, split cards, and supplemental knowledge.
+4. Fall back to `cards/` only when no curated override exists.
+
+Why Markdown should be the audio source:
+
+- Markdown body is cleaner than raw Notion toggle structure.
+- It avoids reading Anki HTML/CSS noise.
+- Curated cards already reflect improved wording for spoken review.
+
+Suggested audio generation rules:
+
+- Use `card_title` as the spoken question.
+- Flatten headings and bullets into natural spoken Chinese.
+- Do not read YAML frontmatter.
+- For code-heavy cards, summarize the concept instead of reading code line by line.
+- Keep one audio segment per card, or batch 10-20 cards per module.
+- Prioritize modules in this order for audio:
+  1. `性能优化`
+  2. `工程化`
+  3. `react`
+  4. `网络/浏览器`
+  5. `测试`
+  6. `ts`
+
+Suggested first audio batch:
+
+- White screen / first screen / monitoring / cache layering / SSR-hydration related cards.
+- These are high-frequency interview topics and are better suited to spoken repetition than purely code-writing cards.
 
 ## Recommended Next Steps
 
-1. Review the 6 preview cards in `Frontend::Preview`.
-2. Decide which of them feel acceptable as single cards and which feel too long.
-3. Define splitting rules for long notes.
-4. Add a dry-run generator for the full Anki payload before any real full import.
-5. Keep the final full import in a non-default deck first.
+1. Review `Frontend::Staging` by module and keep curating weak cards.
+2. Generate the first review-audio batch from the staging Markdown source.
+3. Decide whether to keep a separate final deck or promote staging directly.
+4. Clean up the skipped placeholder pages if the source Notion content gets filled later.
 
 ## Open Questions
 
-- What exact threshold makes a note feel too long in practice?
-- Should long notes be split by heading, by toggle, or by concept chunk?
-- Should programming notes use the same note type as memory notes?
-- Should empty or placeholder notes be skipped automatically or tracked in a separate todo list?
+- Which modules should be turned into audio first after the recommended first batch?
+- Which staging cards still feel too long or too vague during review?
+- Should staging eventually become the permanent review deck, or should there be a separate release deck?

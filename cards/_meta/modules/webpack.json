@@ -1,0 +1,876 @@
+{
+  "generatedAt": "2026-03-20T09:00:10.075Z",
+  "inputPath": "output/notion-full.json",
+  "module": "webpack",
+  "moduleSlug": "webpack",
+  "sourceCount": 21,
+  "migratedCount": 21,
+  "skippedCount": 0,
+  "cardCount": 56,
+  "pages": [
+    {
+      "sourcePageId": "f336511f-5c91-44d0-8b22-ebc2eb909776",
+      "sourceTitle": "简述webpack的运行流程",
+      "sourceUrl": "https://www.notion.so/webpack-f336511f5c9144d08b22ebc2eb909776",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "medium",
+      "lastEditedAt": "2023-01-10T07:51:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 3,
+      "splitReasons": [
+        "single_toggle_wrapper > toggle_sections"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/webpack/简述webpack的运行流程--f336511f",
+      "cards": [
+        {
+          "cardId": "f336511f-5c91-44d0-8b22-ebc2eb909776#01",
+          "cardTitle": "简述webpack的运行流程 / webpack运行流程 / 初始化",
+          "relativePath": "cards/webpack/简述webpack的运行流程--f336511f/01.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "f336511f-5c91-44d0-8b22-ebc2eb909776#02",
+          "cardTitle": "简述webpack的运行流程 / webpack运行流程 / 编译",
+          "relativePath": "cards/webpack/简述webpack的运行流程--f336511f/02.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "f336511f-5c91-44d0-8b22-ebc2eb909776#03",
+          "cardTitle": "简述webpack的运行流程 / webpack运行流程 / 输出",
+          "relativePath": "cards/webpack/简述webpack的运行流程--f336511f/03.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "3d71e66c-9665-43d9-9328-0c6068a2cb2f",
+      "sourceTitle": "简述webpack是如何解析模块路径的",
+      "sourceUrl": "https://www.notion.so/webpack-3d71e66c966543d993280c6068a2cb2f",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-01-10T07:07:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/webpack/简述webpack是如何解析模块路径的--3d71e66c",
+      "cards": [
+        {
+          "cardId": "3d71e66c-9665-43d9-9328-0c6068a2cb2f#01",
+          "cardTitle": "简述webpack是如何解析模块路径的",
+          "relativePath": "cards/webpack/简述webpack是如何解析模块路径的--3d71e66c/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "fd9a1afc-df60-439a-821b-c29eb11f3754",
+      "sourceTitle": "如何通过优化配置提升构建速度",
+      "sourceUrl": "https://www.notion.so/fd9a1afcdf60439a821bc29eb11f3754",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-01-10T07:56:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 10,
+      "splitReasons": [
+        "single_toggle_wrapper > toggle_sections",
+        "single_toggle_wrapper > toggle_sections > toggle_sections > toggle_sections > toggle_sections",
+        "single_toggle_wrapper > toggle_sections > toggle_sections > toggle_sections",
+        "single_toggle_wrapper > toggle_sections > toggle_sections"
+      ],
+      "warnings": [
+        "expiring_image_assets"
+      ],
+      "relativePageDir": "cards/webpack/如何通过优化配置提升构建速度--fd9a1afc",
+      "cards": [
+        {
+          "cardId": "fd9a1afc-df60-439a-821b-c29eb11f3754#01",
+          "cardTitle": "如何通过优化配置提升构建速度 / 核心是让webpack少干点活 / **减少resolve的解析**",
+          "relativePath": "cards/webpack/如何通过优化配置提升构建速度--fd9a1afc/01.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "fd9a1afc-df60-439a-821b-c29eb11f3754#02",
+          "cardTitle": "如何通过优化配置提升构建速度 / 核心是让webpack少干点活 / **把loader引用的文件范围缩小**",
+          "relativePath": "cards/webpack/如何通过优化配置提升构建速度--fd9a1afc/02.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "fd9a1afc-df60-439a-821b-c29eb11f3754#03",
+          "cardTitle": "如何通过优化配置提升构建速度 / 核心是让webpack少干点活 / **减少plugin的耗损**",
+          "relativePath": "cards/webpack/如何通过优化配置提升构建速度--fd9a1afc/03.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "fd9a1afc-df60-439a-821b-c29eb11f3754#04",
+          "cardTitle": "如何通过优化配置提升构建速度 / 核心是让webpack少干点活 / **换种方式处理图片**",
+          "relativePath": "cards/webpack/如何通过优化配置提升构建速度--fd9a1afc/04.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "fd9a1afc-df60-439a-821b-c29eb11f3754#05",
+          "cardTitle": "如何通过优化配置提升构建速度 / 核心是让webpack少干点活 / 缓存构建 / 使用 DLLPlugin / 使用流程 / 创建提前编译dll的配置",
+          "relativePath": "cards/webpack/如何通过优化配置提升构建速度--fd9a1afc/05.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "fd9a1afc-df60-439a-821b-c29eb11f3754#06",
+          "cardTitle": "如何通过优化配置提升构建速度 / 核心是让webpack少干点活 / 缓存构建 / 使用 DLLPlugin / 使用流程 / 提前编译",
+          "relativePath": "cards/webpack/如何通过优化配置提升构建速度--fd9a1afc/06.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "fd9a1afc-df60-439a-821b-c29eb11f3754#07",
+          "cardTitle": "如何通过优化配置提升构建速度 / 核心是让webpack少干点活 / 缓存构建 / 使用 DLLPlugin / 使用流程 / 修改原本的webpack配置",
+          "relativePath": "cards/webpack/如何通过优化配置提升构建速度--fd9a1afc/07.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "fd9a1afc-df60-439a-821b-c29eb11f3754#08",
+          "cardTitle": "如何通过优化配置提升构建速度 / 核心是让webpack少干点活 / 缓存构建 / 使用 DLLPlugin / 局限性",
+          "relativePath": "cards/webpack/如何通过优化配置提升构建速度--fd9a1afc/08.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "fd9a1afc-df60-439a-821b-c29eb11f3754#09",
+          "cardTitle": "如何通过优化配置提升构建速度 / 核心是让webpack少干点活 / 缓存构建 / hard-source",
+          "relativePath": "cards/webpack/如何通过优化配置提升构建速度--fd9a1afc/09.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "fd9a1afc-df60-439a-821b-c29eb11f3754#10",
+          "cardTitle": "如何通过优化配置提升构建速度 / 核心是让webpack少干点活 / 缓存构建 / nx",
+          "relativePath": "cards/webpack/如何通过优化配置提升构建速度--fd9a1afc/10.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        }
+      ]
+    },
+    {
+      "sourcePageId": "054c0ea3-9468-488e-9a1a-99dd3a0c0509",
+      "sourceTitle": "如何优化webpack配置提升页面性能",
+      "sourceUrl": "https://www.notion.so/webpack-054c0ea39468488e9a1a99dd3a0c0509",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "medium",
+      "lastEditedAt": "2023-01-10T07:58:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 7,
+      "splitReasons": [
+        "single_toggle_wrapper > toggle_sections",
+        "single_toggle_wrapper > toggle_sections > toggle_sections"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/webpack/如何优化webpack配置提升页面性能--054c0ea3",
+      "cards": [
+        {
+          "cardId": "054c0ea3-9468-488e-9a1a-99dd3a0c0509#01",
+          "cardTitle": "如何优化webpack配置提升页面性能 / 代码 / 代码压缩",
+          "relativePath": "cards/webpack/如何优化webpack配置提升页面性能--054c0ea3/01.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "054c0ea3-9468-488e-9a1a-99dd3a0c0509#02",
+          "cardTitle": "如何优化webpack配置提升页面性能 / 代码 / 分离代码文件",
+          "relativePath": "cards/webpack/如何优化webpack配置提升页面性能--054c0ea3/02.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "054c0ea3-9468-488e-9a1a-99dd3a0c0509#03",
+          "cardTitle": "如何优化webpack配置提升页面性能 / 代码 / 按需加载代码模块: `import()`",
+          "relativePath": "cards/webpack/如何优化webpack配置提升页面性能--054c0ea3/03.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "054c0ea3-9468-488e-9a1a-99dd3a0c0509#04",
+          "cardTitle": "如何优化webpack配置提升页面性能 / 代码 / tree shaking / 在 webpack 中，只有启动了 JS 代码压缩功能（即使用 uglify）时，会...",
+          "relativePath": "cards/webpack/如何优化webpack配置提升页面性能--054c0ea3/04.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "054c0ea3-9468-488e-9a1a-99dd3a0c0509#05",
+          "cardTitle": "如何优化webpack配置提升页面性能 / 代码 / tree shaking / 如果你在项目中使用了 Babel 的话，要把 Babel 解析模块语法的功能关掉，在...",
+          "relativePath": "cards/webpack/如何优化webpack配置提升页面性能--054c0ea3/05.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "054c0ea3-9468-488e-9a1a-99dd3a0c0509#06",
+          "cardTitle": "如何优化webpack配置提升页面性能 / 代码 / tree shaking / 为什么有时会失败？[[知乎解析](https",
+          "relativePath": "cards/webpack/如何优化webpack配置提升页面性能--054c0ea3/06.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "054c0ea3-9468-488e-9a1a-99dd3a0c0509#07",
+          "cardTitle": "如何优化webpack配置提升页面性能 / 代码 / tree shaking / `sideEffects`",
+          "relativePath": "cards/webpack/如何优化webpack配置提升页面性能--054c0ea3/07.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "efd56b0c-9d1a-4d83-afda-744a277477a2",
+      "sourceTitle": "什么是entry point",
+      "sourceUrl": "https://www.notion.so/entry-point-efd56b0c9d1a4d83afda744a277477a2",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-01-09T07:34:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/webpack/什么是entry-point--efd56b0c",
+      "cards": [
+        {
+          "cardId": "efd56b0c-9d1a-4d83-afda-744a277477a2#01",
+          "cardTitle": "什么是entry point",
+          "relativePath": "cards/webpack/什么是entry-point--efd56b0c/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "eb5098c5-a4da-4657-88ee-042c5cb3487c",
+      "sourceTitle": "什么是loader",
+      "sourceUrl": "https://www.notion.so/loader-eb5098c5a4da465788ee042c5cb3487c",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-01-09T07:38:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/webpack/什么是loader--eb5098c5",
+      "cards": [
+        {
+          "cardId": "eb5098c5-a4da-4657-88ee-042c5cb3487c#01",
+          "cardTitle": "什么是loader",
+          "relativePath": "cards/webpack/什么是loader--eb5098c5/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "d815f593-fc57-4122-9692-24c782089115",
+      "sourceTitle": "什么是output",
+      "sourceUrl": "https://www.notion.so/output-d815f593fc574122969224c782089115",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": null,
+      "difficulty": null,
+      "lastEditedAt": "2023-01-09T07:41:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/webpack/什么是output--d815f593",
+      "cards": [
+        {
+          "cardId": "d815f593-fc57-4122-9692-24c782089115#01",
+          "cardTitle": "什么是output",
+          "relativePath": "cards/webpack/什么是output--d815f593/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "37835bc1-3a65-4aec-a1b8-c345d0c5dd38",
+      "sourceTitle": "什么是plugin",
+      "sourceUrl": "https://www.notion.so/plugin-37835bc13a654aeca1b8c345d0c5dd38",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-01-09T07:39:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/webpack/什么是plugin--37835bc1",
+      "cards": [
+        {
+          "cardId": "37835bc1-3a65-4aec-a1b8-c345d0c5dd38#01",
+          "cardTitle": "什么是plugin",
+          "relativePath": "cards/webpack/什么是plugin--37835bc1/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "d88cb819-2ab0-4d84-a265-2ba95283523c",
+      "sourceTitle": "什么是webpack-dev-server，HMR的使用与基本原理",
+      "sourceUrl": "https://www.notion.so/webpack-dev-server-HMR-d88cb8192ab04d84a2652ba95283523c",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-01-10T07:02:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/webpack/什么是webpack-dev-server-hmr的使用与基本原理--d88cb819",
+      "cards": [
+        {
+          "cardId": "d88cb819-2ab0-4d84-a265-2ba95283523c#01",
+          "cardTitle": "什么是webpack-dev-server，HMR的使用与基本原理",
+          "relativePath": "cards/webpack/什么是webpack-dev-server-hmr的使用与基本原理--d88cb819/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "cd1aff8c-f2fc-48c9-b80a-f8a4a2414d50",
+      "sourceTitle": "说一下常见文件类型对应的loader",
+      "sourceUrl": "https://www.notion.so/loader-cd1aff8cf2fc48c9b80af8a4a2414d50",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-01-10T07:04:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 6,
+      "splitReasons": [
+        "single_toggle_wrapper > toggle_sections"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/webpack/说一下常见文件类型对应的loader--cd1aff8c",
+      "cards": [
+        {
+          "cardId": "cd1aff8c-f2fc-48c9-b80a-f8a4a2414d50#01",
+          "cardTitle": "说一下常见文件类型对应的loader / 不同资源 / 关联HTML",
+          "relativePath": "cards/webpack/说一下常见文件类型对应的loader--cd1aff8c/01.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "cd1aff8c-f2fc-48c9-b80a-f8a4a2414d50#02",
+          "cardTitle": "说一下常见文件类型对应的loader / 不同资源 / 构建CSS",
+          "relativePath": "cards/webpack/说一下常见文件类型对应的loader--cd1aff8c/02.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "cd1aff8c-f2fc-48c9-b80a-f8a4a2414d50#03",
+          "cardTitle": "说一下常见文件类型对应的loader / 不同资源 / CSS预处理器",
+          "relativePath": "cards/webpack/说一下常见文件类型对应的loader--cd1aff8c/03.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "cd1aff8c-f2fc-48c9-b80a-f8a4a2414d50#04",
+          "cardTitle": "说一下常见文件类型对应的loader / 不同资源 / 静态文件: file-loader",
+          "relativePath": "cards/webpack/说一下常见文件类型对应的loader--cd1aff8c/04.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "cd1aff8c-f2fc-48c9-b80a-f8a4a2414d50#05",
+          "cardTitle": "说一下常见文件类型对应的loader / 不同资源 / babel: babel-loader",
+          "relativePath": "cards/webpack/说一下常见文件类型对应的loader--cd1aff8c/05.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "cd1aff8c-f2fc-48c9-b80a-f8a4a2414d50#06",
+          "cardTitle": "说一下常见文件类型对应的loader / 不同资源 / typescript",
+          "relativePath": "cards/webpack/说一下常见文件类型对应的loader--cd1aff8c/06.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "dd942775-c43a-4986-95b9-2e3d7e75e758",
+      "sourceTitle": "说一下loader的调用顺序",
+      "sourceUrl": "https://www.notion.so/loader-dd942775c43a498695b92e3d7e75e758",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-01-10T07:30:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/webpack/说一下loader的调用顺序--dd942775",
+      "cards": [
+        {
+          "cardId": "dd942775-c43a-4986-95b9-2e3d7e75e758#01",
+          "cardTitle": "说一下loader的调用顺序",
+          "relativePath": "cards/webpack/说一下loader的调用顺序--dd942775/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "3b0c30ed-0b4e-4451-a432-19236158d207",
+      "sourceTitle": "一些常用的plugin",
+      "sourceUrl": "https://www.notion.so/plugin-3b0c30ed0b4e4451a43219236158d207",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-01-10T07:44:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/webpack/一些常用的plugin--3b0c30ed",
+      "cards": [
+        {
+          "cardId": "3b0c30ed-0b4e-4451-a432-19236158d207#01",
+          "cardTitle": "一些常用的plugin",
+          "relativePath": "cards/webpack/一些常用的plugin--3b0c30ed/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "7034e3a7-ecaa-482e-81a3-1e17dc51cad5",
+      "sourceTitle": "在webpack配置中resolve与module分别配置的内容是？",
+      "sourceUrl": "https://www.notion.so/webpack-resolve-module-7034e3a7ecaa482e81a31e17dc51cad5",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-01-10T07:27:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/webpack/在webpack配置中resolve与module分别配置的内容是--7034e3a7",
+      "cards": [
+        {
+          "cardId": "7034e3a7-ecaa-482e-81a3-1e17dc51cad5#01",
+          "cardTitle": "在webpack配置中resolve与module分别配置的内容是？",
+          "relativePath": "cards/webpack/在webpack配置中resolve与module分别配置的内容是--7034e3a7/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "d8d594b3-9c8f-43ce-be74-16eaca09164f",
+      "sourceTitle": "自定义loader",
+      "sourceUrl": "https://www.notion.so/loader-d8d594b39c8f43cebe7416eaca09164f",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-01-10T07:30:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 4,
+      "splitReasons": [
+        "single_toggle_wrapper > toggle_sections > toggle_sections",
+        "single_toggle_wrapper > toggle_sections"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/webpack/自定义loader--d8d594b3",
+      "cards": [
+        {
+          "cardId": "d8d594b3-9c8f-43ce-be74-16eaca09164f#01",
+          "cardTitle": "自定义loader / 自定义：本质上是一个函数 / loader 函数接受的参数 / `content` 是模块内容，但不仅限于字符串，也可以是 buffffer，例如一...",
+          "relativePath": "cards/webpack/自定义loader--d8d594b3/01.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "d8d594b3-9c8f-43ce-be74-16eaca09164f#02",
+          "cardTitle": "自定义loader / 自定义：本质上是一个函数 / loader 函数接受的参数 / `map` 则是 sourcemap 对象",
+          "relativePath": "cards/webpack/自定义loader--d8d594b3/02.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "d8d594b3-9c8f-43ce-be74-16eaca09164f#03",
+          "cardTitle": "自定义loader / 自定义：本质上是一个函数 / loader 函数接受的参数 / `meta` 是其他的一些元数据",
+          "relativePath": "cards/webpack/自定义loader--d8d594b3/03.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "d8d594b3-9c8f-43ce-be74-16eaca09164f#04",
+          "cardTitle": "自定义loader / 自定义：本质上是一个函数 / loader上下文",
+          "relativePath": "cards/webpack/自定义loader--d8d594b3/04.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "b19ccf1f-d5a0-4916-92d0-ffaf2d251968",
+      "sourceTitle": "自定义plugin",
+      "sourceUrl": "https://www.notion.so/plugin-b19ccf1fd5a0491692d0ffaf2d251968",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-01-10T07:45:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/webpack/自定义plugin--b19ccf1f",
+      "cards": [
+        {
+          "cardId": "b19ccf1f-d5a0-4916-92d0-ffaf2d251968#01",
+          "cardTitle": "自定义plugin",
+          "relativePath": "cards/webpack/自定义plugin--b19ccf1f/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "2f78ec4c-c34a-4f32-bc6c-b1abba972279",
+      "sourceTitle": "bundle, chunk 和 module有什么区别",
+      "sourceUrl": "https://www.notion.so/bundle-chunk-module-2f78ec4cc34a4f32bc6cb1abba972279",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-01-09T07:46:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [
+        "expiring_image_assets"
+      ],
+      "relativePageDir": "cards/webpack/bundle-chunk-和-module有什么区别--2f78ec4c",
+      "cards": [
+        {
+          "cardId": "2f78ec4c-c34a-4f32-bc6c-b1abba972279#01",
+          "cardTitle": "bundle, chunk 和 module有什么区别",
+          "relativePath": "cards/webpack/bundle-chunk-和-module有什么区别--2f78ec4c/01.md",
+          "splitReason": "single_card",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        }
+      ]
+    },
+    {
+      "sourcePageId": "b57c06d1-6a3f-4f86-907b-cf35b8f66ae4",
+      "sourceTitle": "css-loader和style-loader的区别",
+      "sourceUrl": "https://www.notion.so/css-loader-style-loader-b57c06d16a3f4f86907bcf35b8f66ae4",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-02-12T03:17:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/webpack/css-loader和style-loader的区别--b57c06d1",
+      "cards": [
+        {
+          "cardId": "b57c06d1-6a3f-4f86-907b-cf35b8f66ae4#01",
+          "cardTitle": "css-loader和style-loader的区别",
+          "relativePath": "cards/webpack/css-loader和style-loader的区别--b57c06d1/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "073cc77b-0fe9-4f30-8949-c1207de8358b",
+      "sourceTitle": "Import 和 CommonJS 在 webpack 打包过程中有什么不同",
+      "sourceUrl": "https://www.notion.so/Import-CommonJS-webpack-073cc77b0fe94f308949c1207de8358b",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "medium",
+      "lastEditedAt": "2023-01-10T08:04:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 4,
+      "splitReasons": [
+        "single_toggle_wrapper > toggle_sections"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/webpack/import-和-commonjs-在-webpack-打包过程中有什么不同--073cc77b",
+      "cards": [
+        {
+          "cardId": "073cc77b-0fe9-4f30-8949-c1207de8358b#01",
+          "cardTitle": "Import 和 CommonJS 在 webpack 打包过程中有什么不同 / Import 和 CommonJS 在 webpack 打包过程中有什么不同 / Es6 模块调用 commonJs 模块",
+          "relativePath": "cards/webpack/import-和-commonjs-在-webpack-打包过程中有什么不同--073cc77b/01.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "073cc77b-0fe9-4f30-8949-c1207de8358b#02",
+          "cardTitle": "Import 和 CommonJS 在 webpack 打包过程中有什么不同 / Import 和 CommonJS 在 webpack 打包过程中有什么不同 / Es6 模块调用 es6 模块",
+          "relativePath": "cards/webpack/import-和-commonjs-在-webpack-打包过程中有什么不同--073cc77b/02.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "073cc77b-0fe9-4f30-8949-c1207de8358b#03",
+          "cardTitle": "Import 和 CommonJS 在 webpack 打包过程中有什么不同 / Import 和 CommonJS 在 webpack 打包过程中有什么不同 / commonJs 模块引用 es6 模块",
+          "relativePath": "cards/webpack/import-和-commonjs-在-webpack-打包过程中有什么不同--073cc77b/03.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "073cc77b-0fe9-4f30-8949-c1207de8358b#04",
+          "cardTitle": "Import 和 CommonJS 在 webpack 打包过程中有什么不同 / Import 和 CommonJS 在 webpack 打包过程中有什么不同 / commonJs 模块调用 commonJs 模块",
+          "relativePath": "cards/webpack/import-和-commonjs-在-webpack-打包过程中有什么不同--073cc77b/04.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "064c9bd8-6f6c-4fc7-9860-cf99c2035a9d",
+      "sourceTitle": "webpack的本质",
+      "sourceUrl": "https://www.notion.so/webpack-064c9bd86f6c4fc79860cf99c2035a9d",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-01-10T07:46:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 2,
+      "splitReasons": [
+        "single_toggle_wrapper > toggle_sections"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/webpack/webpack的本质--064c9bd8",
+      "cards": [
+        {
+          "cardId": "064c9bd8-6f6c-4fc7-9860-cf99c2035a9d#01",
+          "cardTitle": "webpack的本质 / JS Bundler: webpack 本质上就是一个 JS Module Bundler / bundler 从一个构建入口出发，解析代码，分析出代码模块依赖关系",
+          "relativePath": "cards/webpack/webpack的本质--064c9bd8/01.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "064c9bd8-6f6c-4fc7-9860-cf99c2035a9d#02",
+          "cardTitle": "webpack的本质 / JS Bundler: webpack 本质上就是一个 JS Module Bundler / 然后将依赖的代码模块组合在一起，提供一些胶水代码让多个代码模块可以协同工作，相互引用",
+          "relativePath": "cards/webpack/webpack的本质--064c9bd8/02.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "1973adf2-8ac0-46d2-95b6-71f9819f1189",
+      "sourceTitle": "webpack的一些重要概念",
+      "sourceUrl": "https://www.notion.so/webpack-1973adf28ac046d295b671f9819f1189",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "medium",
+      "lastEditedAt": "2023-01-10T07:48:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 7,
+      "splitReasons": [
+        "single_toggle_wrapper > toggle_sections"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/webpack/webpack的一些重要概念--1973adf2",
+      "cards": [
+        {
+          "cardId": "1973adf2-8ac0-46d2-95b6-71f9819f1189#01",
+          "cardTitle": "webpack的一些重要概念 / 重要概念 / Compiler，webpack 的运行入口，实例化时**定义 webpack 构建...",
+          "relativePath": "cards/webpack/webpack的一些重要概念--1973adf2/01.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "1973adf2-8ac0-46d2-95b6-71f9819f1189#02",
+          "cardTitle": "webpack的一些重要概念 / 重要概念 / Compilation，由 Compiler 实例化，**存储构建过程中各流程使用到...",
+          "relativePath": "cards/webpack/webpack的一些重要概念--1973adf2/02.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "1973adf2-8ac0-46d2-95b6-71f9819f1189#03",
+          "cardTitle": "webpack的一些重要概念 / 重要概念 / Chunk，即用于表示 chunk 的类，对于构建时需要的 chunk 对象由 Co...",
+          "relativePath": "cards/webpack/webpack的一些重要概念--1973adf2/03.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "1973adf2-8ac0-46d2-95b6-71f9819f1189#04",
+          "cardTitle": "webpack的一些重要概念 / 重要概念 / Module，用于表示代码模块的类，衍生出很多子类用于处理不同的情况，**关于代码模...",
+          "relativePath": "cards/webpack/webpack的一些重要概念--1973adf2/04.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "1973adf2-8ac0-46d2-95b6-71f9819f1189#05",
+          "cardTitle": "webpack的一些重要概念 / 重要概念 / Parser，其中相对复杂的一个部分，**基于 acorn 来分析 AST 语法树，...",
+          "relativePath": "cards/webpack/webpack的一些重要概念--1973adf2/05.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "1973adf2-8ac0-46d2-95b6-71f9819f1189#06",
+          "cardTitle": "webpack的一些重要概念 / 重要概念 / Dependency，**解析时用于保存代码模块对应的依赖使用的对象**",
+          "relativePath": "cards/webpack/webpack的一些重要概念--1973adf2/06.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "1973adf2-8ac0-46d2-95b6-71f9819f1189#07",
+          "cardTitle": "webpack的一些重要概念 / 重要概念 / Template，**生成最终代码要使用到的代码模板**，像上述提到的**胶水代码*...",
+          "relativePath": "cards/webpack/webpack的一些重要概念--1973adf2/07.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "afcf734c-923c-4a19-89d0-781f19ed1f24",
+      "sourceTitle": "webpack配置常见的环境差异",
+      "sourceUrl": "https://www.notion.so/webpack-afcf734c923c4a1989d0781f19ed1f24",
+      "module": "webpack",
+      "moduleSlug": "webpack",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-01-10T07:20:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/webpack/webpack配置常见的环境差异--afcf734c",
+      "cards": [
+        {
+          "cardId": "afcf734c-923c-4a19-89d0-781f19ed1f24#01",
+          "cardTitle": "webpack配置常见的环境差异",
+          "relativePath": "cards/webpack/webpack配置常见的环境差异--afcf734c/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    }
+  ]
+}

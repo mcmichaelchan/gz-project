@@ -1,0 +1,362 @@
+# Knowledge Card Migration TODO
+
+## Summary
+- Generated at: 2026-03-20T09:07:28.365Z
+- Source pages: 330
+- Completed: 330
+- Pending: 0
+- Skipped: 6
+- Generated cards: 481
+- Pages with warnings: 60
+
+## 算法
+- [x] 二分查找 -> 3 cards `cards/算法/二分查找--9699a3ca`
+- [x] 双指针 -> 3 cards `cards/算法/双指针--ec5dddbe`
+- [x] BFS/DFS -> 3 cards `cards/算法/bfs-dfs--9e8d93c7`
+
+## 网络/浏览器
+- [x] 报文中的CRLF是什么？ -> 1 card `cards/网络-浏览器/报文中的crlf是什么--9a968b8c`
+- [x] 常用的状态码 -> 1 card `cards/网络-浏览器/常用的状态码--2fb81beb`
+- [x] 从HTTP与浏览器的原理要如何优化网页性能？ -> 3 cards `cards/网络-浏览器/从http与浏览器的原理要如何优化网页性能--14988ccf`
+- [x] 多线程相比单线程的好处与坏处 -> 1 card `cards/网络-浏览器/多线程相比单线程的好处与坏处--99d4c31d`, warnings: expiring_image_assets
+- [x] 服务端如何设置cookie -> 1 card `cards/网络-浏览器/服务端如何设置cookie--0a97450b`
+- [x] 加密的模式 -> 1 card `cards/网络-浏览器/加密的模式--560bde95`, warnings: expiring_image_assets
+- [x] 简述浏览器的演变历史 -> 1 card `cards/网络-浏览器/简述浏览器的演变历史--a7ab6c2c`, warnings: expiring_image_assets
+- [x] 简述浏览器对各类型资源的加载方式 -> 1 card `cards/网络-浏览器/简述浏览器对各类型资源的加载方式--4f488130`, warnings: expiring_image_assets
+- [x] 简述文档加载时的相关BOM事件 -> 1 card `cards/网络-浏览器/简述文档加载时的相关bom事件--ccdc3a3a`
+- [x] 简述HTTP/3协议 -> 1 card `cards/网络-浏览器/简述http-3协议--10ec22cf`
+- [x] 客户端是如何做缓存验证的？ -> 1 card `cards/网络-浏览器/客户端是如何做缓存验证的--81f62422`
+- [x] 客户端指定有效期的3种模式 -> 1 card `cards/网络-浏览器/客户端指定有效期的3种模式--4295f02b`
+- [x] 列出常用的HTTP请求方法，其中哪些是幂等的？ -> 1 card `cards/网络-浏览器/列出常用的http请求方法-其中哪些是幂等的--df9071ec`
+- [x] 浏览器缓存 -> 1 card `cards/网络-浏览器/浏览器缓存--ded64cb1`
+- [x] 路由控制的过程 -> 1 card `cards/网络-浏览器/路由控制的过程--fd9ada22`
+- [x] 描述TLS1.2 ECDHE握手过程 -> 6 cards `cards/网络-浏览器/描述tls1-2-ecdhe握手过程--976f9454`, warnings: expiring_image_assets
+- [x] 如何确保通信的完整性 -> 1 card `cards/网络-浏览器/如何确保通信的完整性--65fec727`
+- [x] 什么是代理？有哪些分类？ -> 1 card `cards/网络-浏览器/什么是代理-有哪些分类--098bcb41`
+- [x] 什么是第三方Cookie，如何限制？ -> 1 card `cards/网络-浏览器/什么是第三方cookie-如何限制--8fb1b495`
+- [x] 什么是队头阻塞？怎么解决？ -> 1 card `cards/网络-浏览器/什么是队头阻塞-怎么解决--df6b1905`, warnings: expiring_image_assets
+- [x] 什么是数字签名 -> 1 card `cards/网络-浏览器/什么是数字签名--bfeebbc0`
+- [x] 什么是粘包 -> 1 card `cards/网络-浏览器/什么是粘包--40838df4`
+- [x] 什么是重绘？ -> 1 card `cards/网络-浏览器/什么是重绘--c195342a`, warnings: expiring_image_assets
+- [x] 什么是重排？什么时候会触发重排？ -> 1 card `cards/网络-浏览器/什么是重排-什么时候会触发重排--7c3eb781`, warnings: expiring_image_assets
+- [x] 什么是Clickjaking，怎么防御 -> 1 card `cards/网络-浏览器/什么是clickjaking-怎么防御--9eaef481`, warnings: expiring_image_assets
+- [x] 什么是CSRF，怎么预防 -> 1 card `cards/网络-浏览器/什么是csrf-怎么预防--e3a0cbf5`
+- [x] 什么是IP地址的四个级别？ -> 1 card `cards/网络-浏览器/什么是ip地址的四个级别--c2122279`
+- [x] 什么是Openssl -> 1 card `cards/网络-浏览器/什么是openssl--1fe8c5b1`
+- [x] 什么是Socket Hang Up -> 1 card `cards/网络-浏览器/什么是socket-hang-up--1a44d8b9`
+- [x] 什么是SQL注入，如何预防？ -> 1 card `cards/网络-浏览器/什么是sql注入-如何预防--4b78db0a`
+- [x] 什么是SSL/TLS的密码套件？包含什么内容？ -> 1 card `cards/网络-浏览器/什么是ssl-tls的密码套件-包含什么内容--8d054486`
+- [x] 什么是SSL/TLS协议？包含哪些内容？ -> 1 card `cards/网络-浏览器/什么是ssl-tls协议-包含哪些内容--996836b1`
+- [x] 什么是SYN Flood -> 1 card `cards/网络-浏览器/什么是syn-flood--51acc755`
+- [x] 什么是XSS，如何预防 -> 1 card `cards/网络-浏览器/什么是xss-如何预防--f52a3bff`, warnings: expiring_image_assets
+- [x] 什么subnet mask吗？作用是什么？ -> 1 card `cards/网络-浏览器/什么subnet-mask吗-作用是什么--cf01b361`
+- [x] 说一说CDN -> 1 card `cards/网络-浏览器/说一说cdn--28aa9035`
+- [x] 说一说TLS1.3与1.2的区别 -> 1 card `cards/网络-浏览器/说一说tls1-3与1-2的区别--f8f99186`
+- [x] 说一下进程与线程的区别 -> 1 card `cards/网络-浏览器/说一下进程与线程的区别--5986ee59`
+- [x] 说一下什么是DDos，怎么预防？ -> 1 card `cards/网络-浏览器/说一下什么是ddos-怎么预防--8d31ccf1`
+- [x] 说一下DOM树构建的流程？ -> 1 card `cards/网络-浏览器/说一下dom树构建的流程--b3df9abd`, warnings: expiring_image_assets
+- [x] 网络安全的本质 -> 1 card `cards/网络-浏览器/网络安全的本质--e4841860`
+- [x] 为什么多进程架构中，有时候一个标签页崩溃也会影响别的标签？ -> 1 card `cards/网络-浏览器/为什么多进程架构中-有时候一个标签页崩溃也会影响别的标签--0c921672`
+- [x] 为什么需要解决公钥信任问题？如何解决？ -> 1 card `cards/网络-浏览器/为什么需要解决公钥信任问题-如何解决--dadbe2e8`
+- [x] 为什么要构建DOM树？ -> 1 card `cards/网络-浏览器/为什么要构建dom树--c56879c7`
+- [x] 为什么translate相比于用JS修改元素位置有更好的性能？ -> 1 card `cards/网络-浏览器/为什么translate相比于用js修改元素位置有更好的性能--f9e01e7c`
+- [x] 详述浏览器的渲染流水线 -> 1 card `cards/网络-浏览器/详述浏览器的渲染流水线--4ee64e94`, warnings: expiring_image_assets
+- [x] 页面从输入URL到展现发生了什么 -> 5 cards `cards/网络-浏览器/页面从输入url到展现发生了什么--c29f23ed`
+- [x] 在分层阶段，什么元素会被创建位独立的一层 -> 1 card `cards/网络-浏览器/在分层阶段-什么元素会被创建位独立的一层--cb77a1b7`
+- [x] 重定向的过程与场景 -> 1 card `cards/网络-浏览器/重定向的过程与场景--73caadb3`
+- [x] DNS的解析过程 -> 1 card `cards/网络-浏览器/dns的解析过程--1ffc10e3`
+- [x] DNS服务器的层级 -> 1 card `cards/网络-浏览器/dns服务器的层级--ed0c3c6b`
+- [x] DNS记录格式 -> 1 card `cards/网络-浏览器/dns记录格式--08d62059`
+- [x] HTTP2有哪些特点？ -> 1 card `cards/网络-浏览器/http2有哪些特点--7407ab71`
+- [x] HTTP报文有哪些数据类型？是如何协商的？ -> 1 card `cards/网络-浏览器/http报文有哪些数据类型-是如何协商的--4f1a1f9a`
+- [x] HTTP的连接管理机制 -> 1 card `cards/网络-浏览器/http的连接管理机制--f310ad5a`
+- [x] HTTP如何传输大文件？ -> 1 card `cards/网络-浏览器/http如何传输大文件--11cbd6dd`
+- [x] HTTPS的网络架构 -> 1 card `cards/网络-浏览器/https的网络架构--d4aa25ab`, warnings: expiring_image_assets
+- [x] HTTPS可以做哪些优化 -> 1 card `cards/网络-浏览器/https可以做哪些优化--ba2c8342`
+- [x] OSI的5层与7层网络 -> 1 card `cards/网络-浏览器/osi的5层与7层网络--153f217d`, warnings: expiring_image_assets
+- [x] TCP的三次握手 -> 1 card `cards/网络-浏览器/tcp的三次握手--2969399b`, warnings: expiring_image_assets
+- [x] TCP的四次挥手 -> 1 card `cards/网络-浏览器/tcp的四次挥手--5b7de066`, warnings: expiring_image_assets
+- [x] TCP有哪些手段确保数据的正确性 -> 1 card `cards/网络-浏览器/tcp有哪些手段确保数据的正确性--2517a17e`
+- [x] TCP有哪些重要的报文头？ -> 1 card `cards/网络-浏览器/tcp有哪些重要的报文头--977ab656`, warnings: expiring_image_assets
+- [x] UPD的特点 -> 1 card `cards/网络-浏览器/upd的特点--bbaf22b7`
+- [x] URI的格式 -> 1 card `cards/网络-浏览器/uri的格式--6db6a635`
+
+## 未分类
+- [x] 函数 -> skipped (empty_or_placeholder_source)
+
+## 性能优化
+- [x] 常用的性能指标 -> 1 card `cards/性能优化/常用的性能指标--ed3597a0`
+- [x] 从交互层面说说性能优化的方法 -> 6 cards `cards/性能优化/从交互层面说说性能优化的方法--3bfe8990`, warnings: expiring_image_assets
+- [x] 从网络层面说下性能优化的方法 -> 19 cards `cards/性能优化/从网络层面说下性能优化的方法--73811372`, warnings: expiring_image_assets
+- [x] 度量工具 -> 5 cards `cards/性能优化/度量工具--0dbfa53e`, warnings: expiring_image_assets
+- [x] 多久的延时会对用户体验产生影响 -> 1 card `cards/性能优化/多久的延时会对用户体验产生影响--cb60eab9`
+- [x] 简单说说RAIL模型 -> 1 card `cards/性能优化/简单说说rail模型--3759c904`, warnings: expiring_image_assets
+- [x] 如何设置性能优化目标 -> 4 cards `cards/性能优化/如何设置性能优化目标--aa0c5f7a`
+- [x] 性能指标类型 -> 4 cards `cards/性能优化/性能指标类型--f5b6cf47`
+
+## css
+- [x] 常见的CSS布局单位 -> 1 card `cards/css/常见的css布局单位--c799f968`
+- [x] 代码预处理器的背景与核心功能 -> 5 cards `cards/css/代码预处理器的背景与核心功能--c3ddc797`
+- [x] 分别说说水平与垂直居中的办法 -> 2 cards `cards/css/分别说说水平与垂直居中的办法--f72ede02`, warnings: expiring_image_assets
+- [x] 简单说说bem -> 1 card `cards/css/简单说说bem--ba0befc3`
+- [x] 简述CSS的历史 -> 1 card `cards/css/简述css的历史--330ce890`
+- [x] 可替换元素 -> 1 card `cards/css/可替换元素--32ab4b64`
+- [x] 可以继承的属性 -> 1 card `cards/css/可以继承的属性--69d7091f`
+- [x] 媒体查询的语法 -> 1 card `cards/css/媒体查询的语法--65d40b02`
+- [x] 如何强制修改属性的继承关系 -> 1 card `cards/css/如何强制修改属性的继承关系--097c825f`
+- [x] 什么是BFC，如何创建以及有何作用 -> 6 cards `cards/css/什么是bfc-如何创建以及有何作用--22881b65`, warnings: expiring_image_assets
+- [x] 什么是margin重叠问题？如何解决？ -> 1 card `cards/css/什么是margin重叠问题-如何解决--f29be1b0`
+- [x] 什么是requestAnimationframe -> 1 card `cards/css/什么是requestanimationframe--f9f8bfcc`
+- [x] 实现常见的两栏布局 -> 4 cards `cards/css/实现常见的两栏布局--9af58565`
+- [x] 实现常见的三栏布局 -> 5 cards `cards/css/实现常见的三栏布局--e1fb3230`, warnings: expiring_image_assets
+- [x] 实现一个三角形 -> 1 card `cards/css/实现一个三角形--bfb4244b`, warnings: expiring_image_assets
+- [x] 实现一个扇形 -> 1 card `cards/css/实现一个扇形--3f22a78e`
+- [x] 实现一个随着父元素缩放的正方形 -> 1 card `cards/css/实现一个随着父元素缩放的正方形--4fe5cda4`
+- [x] 说说常见的transform -> 1 card `cards/css/说说常见的transform--f71af20a`
+- [x] 说说全屏滚动和视差滚动的思路 -> 1 card `cards/css/说说全屏滚动和视差滚动的思路--9f64c512`
+- [x] 说说文本换行 -> 1 card `cards/css/说说文本换行--67a38cc6`
+- [x] 说说flex -> 10 cards `cards/css/说说flex--ef8b2428`, warnings: expiring_image_assets
+- [x] 说一说float，以及与position的关系 -> 1 card `cards/css/说一说float-以及与position的关系--f7602541`
+- [x] 说一下盒子模型与box-sizing -> 1 card `cards/css/说一下盒子模型与box-sizing--9a69eee9`, warnings: expiring_image_assets
+- [x] 说一下CSS中的选择器优先级 -> 1 card `cards/css/说一下css中的选择器优先级--4685fdc1`
+- [x] 说一下line-height -> 1 card `cards/css/说一下line-height--e15dc2db`
+- [x] 特性查询的语法 -> 1 card `cards/css/特性查询的语法--2028ecfd`
+- [x] 伪类和伪元素的区别 -> 1 card `cards/css/伪类和伪元素的区别--471ad8b0`
+- [x] 为什么要浮动清除，有哪些办法？ -> 3 cards `cards/css/为什么要浮动清除-有哪些办法--dcdb8c6f`, warnings: expiring_image_assets
+- [x] 物理像素与逻辑像素，以及CSS像素 -> 1 card `cards/css/物理像素与逻辑像素-以及css像素--626820eb`, warnings: expiring_image_assets
+- [x] 颜色表示方法 -> 1 card `cards/css/颜色表示方法--6112e605`
+- [x] 优化CSS性能的思路 -> 1 card `cards/css/优化css性能的思路--75c653d3`
+- [x] 在HTML中使用CSS -> 1 card `cards/css/在html中使用css--0d432ad0`
+- [x] css3有哪些新增的属性 -> 1 card `cards/css/css3有哪些新增的属性--ebc86be7`
+- [x] CSS的组成 -> 1 card `cards/css/css的组成--517a17cd`
+- [x] CSS选择器的类型 -> 1 card `cards/css/css选择器的类型--f148a3b2`
+- [x] CSS元素的层叠顺序 -> 1 card `cards/css/css元素的层叠顺序--5e382b73`, warnings: expiring_image_assets
+- [x] display:none和visibility:hidden的区别 -> 1 card `cards/css/display-none和visibility-hidden的区别--6fa8429a`
+- [x] display的属性 -> 7 cards `cards/css/display的属性--e7283177`
+- [x] duration的属性，常用的时间函数 -> 1 card `cards/css/duration的属性-常用的时间函数--93127217`
+- [x] import的使用方法，局限 -> 1 card `cards/css/import的使用方法-局限--2b66bf21`
+- [x] position、display和float的优先级 -> 1 card `cards/css/position-display和float的优先级--b105dba7`
+- [x] position的几个选项 -> 1 card `cards/css/position的几个选项--08f59bab`, warnings: expiring_image_assets
+- [x] transition的语法 -> 1 card `cards/css/transition的语法--dec417eb`
+- [x] transition与animation的区别 -> 1 card `cards/css/transition与animation的区别--06337c69`
+- [x] translate和绝对定位有什么区别 -> 1 card `cards/css/translate和绝对定位有什么区别--6e200087`
+- [x] z-index生效的条件？什么时候会失效？ -> 1 card `cards/css/z-index生效的条件-什么时候会失效--289ea939`
+
+## html
+- [x] 常⽤的meta标签 -> 1 card `cards/html/常-的meta标签--6d03b28c`
+- [x] 行内元素，块元素与空元素 -> 1 card `cards/html/行内元素-块元素与空元素--e8fddd00`
+- [x] HTML5有哪些新特性 -> 1 card `cards/html/html5有哪些新特性--29a5c535`
+- [x] iframe有哪些优点与缺点 -> 1 card `cards/html/iframe有哪些优点与缺点--72f9a0d6`
+- [x] img的srcset属性的作⽤ -> 1 card `cards/html/img的srcset属性的作--015411bb`
+- [x] label的使用方法 -> 1 card `cards/html/label的使用方法--64cefbd0`
+- [x] src和href的区别 -> 1 card `cards/html/src和href的区别--309a0104`
+
+## JS
+- [x] （无标题） -> skipped (empty_or_placeholder_source)
+- [x] 闭包 -> 3 cards `cards/js/闭包--7c928d7f`
+- [x] 除了ajax外的即时通讯方法 -> 1 card `cards/js/除了ajax外的即时通讯方法--79c40e8a`
+- [x] 创建对象的方法 -> 1 card `cards/js/创建对象的方法--f4077970`
+- [x] 堆和栈的区别 -> 1 card `cards/js/堆和栈的区别--3ecb5064`, warnings: expiring_image_assets
+- [x] 服务端有哪些模块化方案？ -> 1 card `cards/js/服务端有哪些模块化方案--0b8d835f`
+- [x] 各种操作符针对不同类型数据的计算 -> skipped (empty_or_placeholder_source)
+- [x] 函数声明与函数表达式 -> 1 card `cards/js/函数声明与函数表达式--6e83216d`
+- [x] 基本包装类型 -> 1 card `cards/js/基本包装类型--93b43aee`
+- [x] 箭头函数与普通函数的区别 -> 1 card `cards/js/箭头函数与普通函数的区别--7741a19b`
+- [x] 跨页通信的方案 -> 1 card `cards/js/跨页通信的方案--b171095e`
+- [x] 类型转换 -> skipped (empty_or_placeholder_source)
+- [x] 离线存储的方法有哪些？ -> 1 card `cards/js/离线存储的方法有哪些--580e85d8`
+- [x] 浏览器有哪些模块化的方法？ -> 1 card `cards/js/浏览器有哪些模块化的方法--87df5b5d`
+- [x] 浏览器中的事件循环与回调队列 -> 1 card `cards/js/浏览器中的事件循环与回调队列--4aa2fb5f`, warnings: expiring_image_assets
+- [x] 判断相等 -> 1 card `cards/js/判断相等--13216ff7`
+- [x] 如何判断元素是否到达可视区域 -> 1 card `cards/js/如何判断元素是否到达可视区域--b9cee10e`, warnings: expiring_image_assets
+- [x] 如何让不支持es6的浏览器支持import -> 1 card `cards/js/如何让不支持es6的浏览器支持import--421ef801`
+- [x] 如何在webpack实现按需加载 -> 1 card `cards/js/如何在webpack实现按需加载--bde48fbf`
+- [x] 深浅拷贝 -> 1 card `cards/js/深浅拷贝--e8a43ef4`
+- [x] 什么是标签模板？ -> 1 card `cards/js/什么是标签模板--3f143827`
+- [x] 什么是跨域，解决方案 -> 1 card `cards/js/什么是跨域-解决方案--36e909ed`
+- [x] 什么是weakmap？有什么作用 -> 1 card `cards/js/什么是weakmap-有什么作用--d900e6bf`
+- [x] 手写防抖 -> 1 card `cards/js/手写防抖--7a28b48f`
+- [x] 手写函数记忆 -> 1 card `cards/js/手写函数记忆--221eb914`
+- [x] 手写函数组合 -> 1 card `cards/js/手写函数组合--2e7f6f35`
+- [x] 手写截流 -> 2 cards `cards/js/手写截流--1f6a55a3`
+- [x] 手写懒惰函数：只执行一次 -> 1 card `cards/js/手写懒惰函数-只执行一次--e2e2520f`
+- [x] 手写类装饰器与方法装饰器 -> 1 card `cards/js/手写类装饰器与方法装饰器--53b67542`
+- [x] 手写偏函数：相当于bind的部分功能 -> skipped (empty_or_placeholder_source)
+- [x] 手写数组扁平 -> 1 card `cards/js/手写数组扁平--7690dbf1`
+- [x] 手写尾调用（递归） -> 1 card `cards/js/手写尾调用-递归--bf06b911`
+- [x] 手写阻塞性的sleep函数 -> 1 card `cards/js/手写阻塞性的sleep函数--56e7abe3`
+- [x] 手写ajax -> 1 card `cards/js/手写ajax--f11d16ef`
+- [x] 手写apply -> 1 card `cards/js/手写apply--04c2d735`
+- [x] 手写bind -> 1 card `cards/js/手写bind--eee147bd`
+- [x] 手写call -> 1 card `cards/js/手写call--f3f57a88`
+- [x] 手写curry化: 一个参数变为一个函数 -> 1 card `cards/js/手写curry化-一个参数变为一个函数--ada1ad36`
+- [x] 手写ES6迭代器 -> 1 card `cards/js/手写es6迭代器--27199b9f`
+- [x] 手写let经过babel转换为es5的写法 -> 1 card `cards/js/手写let经过babel转换为es5的写法--ed50b3e2`
+- [x] 手写new -> 1 card `cards/js/手写new--8330b88f`
+- [x] 属性类型 -> 1 card `cards/js/属性类型--8f866f90`
+- [x] 数据类型常用的方法 -> 1 card `cards/js/数据类型常用的方法--62c49912`
+- [x] 数据类型与判断方法 -> 1 card `cards/js/数据类型与判断方法--2de174a3`
+- [x] 位操作符的识别与计算 -> 8 cards `cards/js/位操作符的识别与计算--5c07389a`, warnings: expiring_image_assets
+- [x] 异步编程的四种方案 -> 2 cards `cards/js/异步编程的四种方案--355b470e`
+- [x] 原型链 -> 1 card `cards/js/原型链--8ed6e867`, warnings: expiring_image_assets
+- [x] 在循环场景使用let与const的原理 -> 1 card `cards/js/在循环场景使用let与const的原理--8bd66f99`
+- [x] 正则表达式 -> 3 cards `cards/js/正则表达式--49487d54`
+- [x] 执行上下文 -> 2 cards `cards/js/执行上下文--1456f47d`
+- [x] 作用域与变量提升 -> 1 card `cards/js/作用域与变量提升--63c5118c`
+- [x] arguments -> 1 card `cards/js/arguments--d604ad90`, warnings: expiring_image_assets
+- [x] BOM是什么？有哪些对象？ -> 1 card `cards/js/bom是什么-有哪些对象--7baa0f2f`
+- [x] commonjs的加载原理 -> 1 card `cards/js/commonjs的加载原理--0f3704e0`
+- [x] commonjs与es6有什么区别？ -> 1 card `cards/js/commonjs与es6有什么区别--0bb88762`, warnings: expiring_image_assets
+- [x] DOM常见的节点类型，与他们的方法 -> 1 card `cards/js/dom常见的节点类型-与他们的方法--c193ae88`
+- [x] DOM常用的获取大小的方法 -> 1 card `cards/js/dom常用的获取大小的方法--5311ab9f`
+- [x] DOM事件的分类与三个阶段 -> 1 card `cards/js/dom事件的分类与三个阶段--041f8876`
+- [x] encodeURI和encodeURIComponent的区别 -> 1 card `cards/js/encodeuri和encodeuricomponent的区别--06d2c057`, warnings: expiring_image_assets
+- [x] es6会存在循环加载吗 -> 1 card `cards/js/es6会存在循环加载吗--74e67c09`
+- [x] ES6内置的迭代器有哪些？ -> 1 card `cards/js/es6内置的迭代器有哪些--d945f2cd`
+- [x] HTML中的引入 -> 1 card `cards/js/html中的引入--e0ead43b`
+- [x] JS变量命名规则 -> 1 card `cards/js/js变量命名规则--84e71fdb`
+- [x] JS从代码开始执行的过程 -> 1 card `cards/js/js从代码开始执行的过程--a8a5a4ac`, warnings: expiring_image_assets
+- [x] JS垃圾回收机制 -> 1 card `cards/js/js垃圾回收机制--170c643f`, warnings: expiring_image_assets
+- [x] JS内存泄漏场景与优化策略 -> 2 cards `cards/js/js内存泄漏场景与优化策略--727da676`
+- [x] JS推荐的与不推荐的继承方法 -> 6 cards `cards/js/js推荐的与不推荐的继承方法--11aa4129`
+- [x] let和const与var的区别 -> 1 card `cards/js/let和const与var的区别--aa6cbb5e`
+- [x] module.exports 与 exports 的关系 -> 1 card `cards/js/module-exports-与-exports-的关系--3c7d43d7`
+- [x] NodeJS运行原理 -> 1 card `cards/js/nodejs运行原理--8a485bd1`, warnings: expiring_image_assets
+- [x] Promise.resolve的作用 -> 1 card `cards/js/promise-resolve的作用--30460757`
+- [x] set与map有哪些遍历的方法？ -> 1 card `cards/js/set与map有哪些遍历的方法--81658351`
+- [x] symbol的使用场景 -> 1 card `cards/js/symbol的使用场景--f145006b`
+- [x] then第二个参数和catch的区别 -> 1 card `cards/js/then第二个参数和catch的区别--ce0b567b`
+- [x] then里面的三种情况 -> 1 card `cards/js/then里面的三种情况--710d7200`
+- [x] V8的内存限制 -> 1 card `cards/js/v8的内存限制--cdb9acab`
+
+## node
+- [x] 并行和并发的区别 -> 1 card `cards/node/并行和并发的区别--8702837f`, warnings: expiring_image_assets
+- [x] 不同设备的换行符 -> 1 card `cards/node/不同设备的换行符--05f594e8`, warnings: table_rows_not_serialized
+- [x] 操作系统I/O模型的演进 -> 4 cards `cards/node/操作系统i-o模型的演进--84f12cd5`, warnings: expiring_image_assets
+- [x] 简单说一下koa与express的区别 -> 4 cards `cards/node/简单说一下koa与express的区别--ee3c7a4b`
+- [x] 简述pipe的原理 -> 1 card `cards/node/简述pipe的原理--3cd9578b`
+- [x] 进程守护 -> 2 cards `cards/node/进程守护--23e03319`, warnings: expiring_image_assets
+- [x] 请分析一下nodejs的setTimeOut为何不准时？ -> 1 card `cards/node/请分析一下nodejs的settimeout为何不准时--064b5878`
+- [x] 如何同步获取用户的输入？ -> 1 card `cards/node/如何同步获取用户的输入--de293a55`
+- [x] 如何预防缓存失效导致的雪崩 -> 1 card `cards/node/如何预防缓存失效导致的雪崩--d6e7d97a`
+- [x] 如何在node中正确处理错误 -> 1 card `cards/node/如何在node中正确处理错误--d341b2b6`
+- [x] 什么是孤儿进程 -> 1 card `cards/node/什么是孤儿进程--18ac1937`
+- [x] 什么是僵尸进程，如何清理？ -> 1 card `cards/node/什么是僵尸进程-如何清理--a31747c5`
+- [x] 什么是ECONNRESET -> 1 card `cards/node/什么是econnreset--528acaf7`
+- [x] 什么是process.nextTick()；与setTimeout(0)的区别 -> 1 card `cards/node/什么是process-nexttick-与settimeout-0-的区别--08d5bbb3`
+- [x] 什么是socket hang up -> 1 card `cards/node/什么是socket-hang-up--3f25bd3e`
+- [x] 什么是Stream -> 1 card `cards/node/什么是stream--78807c6b`
+- [x] 什么是TTY? -> 1 card `cards/node/什么是tty--281ac440`
+- [x] 什么是worker thread? 场景是什么？ -> 1 card `cards/node/什么是worker-thread-场景是什么--a08d4b9e`
+- [x] 事件循环与同步代码的关系 -> 1 card `cards/node/事件循环与同步代码的关系--30126f9d`, warnings: expiring_image_assets
+- [x] 手写一个console.log -> 1 card `cards/node/手写一个console-log--ff33554d`
+- [x] 手写http服务 -> 1 card `cards/node/手写http服务--5bfa8662`
+- [x] 手写koa的compose -> 1 card `cards/node/手写koa的compose--65aafb7a`
+- [x] 手写util.promisify -> 1 card `cards/node/手写util-promisify--ac040407`
+- [x] 说说Buffer的内存机制与分配原理 -> 1 card `cards/node/说说buffer的内存机制与分配原理--2c45e026`
+- [x] 说一下阻塞/异步等概念的区别 -> 1 card `cards/node/说一下阻塞-异步等概念的区别--17a5eaf3`
+- [x] 说一下Stream的四种类型 -> 1 card `cards/node/说一下stream的四种类型--0dc7fd92`
+- [x] 说一下uncaughtexception和unhandledRejection -> 1 card `cards/node/说一下uncaughtexception和unhandledrejection--b694320c`
+- [x] 用net模块手写简单的TCP客户端与服务端 -> 2 cards `cards/node/用net模块手写简单的tcp客户端与服务端--45b15fc3`
+- [x] 用Stream从a.js复制内容到b.js -> 1 card `cards/node/用stream从a-js复制内容到b-js--03fddb7b`
+- [x] 在koa与express中如何返回二进制文件？ -> 1 card `cards/node/在koa与express中如何返回二进制文件--172e8dff`
+- [x] Buffer是什么？有什么作用？ -> 1 card `cards/node/buffer是什么-有什么作用--78075204`
+- [x] console.log是异步还是同步 -> 1 card `cards/node/console-log是异步还是同步--b52e0752`
+- [x] dns解析的两种办法 -> 1 card `cards/node/dns解析的两种办法--379fd91e`
+- [x] eventemitter是否同步？ -> 1 card `cards/node/eventemitter是否同步--91885abb`
+- [x] exports, require等是如何成为全局变量的？ -> 1 card `cards/node/exports-require等是如何成为全局变量的--6b351b52`
+- [x] Node的错误类型 -> 4 cards `cards/node/node的错误类型--a7894449`
+- [x] Node的多进程是如何解决端口问题的？ -> 2 cards `cards/node/node的多进程是如何解决端口问题的--69d3a47c`
+- [x] Node的异步I/O原理 -> 4 cards `cards/node/node的异步i-o原理--53ef80b2`, warnings: expiring_image_assets
+- [x] Node多进程的两种模式 -> 1 card `cards/node/node多进程的两种模式--d2f2d654`
+- [x] Node多进程的目的 -> 1 card `cards/node/node多进程的目的--ca49a978`
+- [x] Node多进程是如何通信的？ -> 1 card `cards/node/node多进程是如何通信的--1decded1`
+- [x] node事件循环的各个阶段 -> 1 card `cards/node/node事件循环的各个阶段--74910ac8`, warnings: expiring_image_assets
+- [x] NodeJS的优缺点 -> 1 card `cards/node/nodejs的优缺点--85000063`
+- [x] NodeJS是单线程吗？ -> 1 card `cards/node/nodejs是单线程吗--9d0a3f1c`
+- [x] rpc的三种方法 -> 1 card `cards/node/rpc的三种方法--4012325e`
+- [x] set -> skipped (empty_or_placeholder_source)
+- [x] setTimeout和setImmediate哪个先执行？ -> 1 card `cards/node/settimeout和setimmediate哪个先执行--8463b52f`
+- [x] StringDecoder和buf.toString()的区别 -> 1 card `cards/node/stringdecoder和buf-tostring-的区别--7e1ad934`
+
+## react
+- [x] 16.8版本后的生命周期，新增的生命周期的作用？ -> 1 card `cards/react/16-8版本后的生命周期-新增的生命周期的作用--2ca11533`, warnings: expiring_image_assets
+- [x] 简单介绍一下redux -> 1 card `cards/react/简单介绍一下redux--003422a2`
+- [x] 简述对MVVM的理解 -> 1 card `cards/react/简述对mvvm的理解--798910de`
+- [x] 简述immutable是什么 -> 1 card `cards/react/简述immutable是什么--93d92eef`
+- [x] 简述react逻辑抽象演变 -> 1 card `cards/react/简述react逻辑抽象演变--cd6c992f`
+- [x] 如何优化redux的性能 -> 1 card `cards/react/如何优化redux的性能--5d48a8d9`
+- [x] 什么是合成事件？ -> 1 card `cards/react/什么是合成事件--97c9814d`
+- [x] 什么是forwardRef -> 1 card `cards/react/什么是forwardref--e89015a3`
+- [x] 什么是portals? -> 1 card `cards/react/什么是portals--11ca6fa9`
+- [x] 什么是Ref，如何获取？ -> 2 cards `cards/react/什么是ref-如何获取--be9a5864`
+- [x] 说说redux中间件的原理 -> 1 card `cards/react/说说redux中间件的原理--7b9d0020`
+- [x] 说一下什么是fiber -> 1 card `cards/react/说一下什么是fiber--e837772f`, warnings: placeholder_source_text, expiring_file_assets
+- [x] 说一下react hooks的原理 -> 2 cards `cards/react/说一下react-hooks的原理--ecf8ded7`
+- [x] 说一下setState的 -> 1 card `cards/react/说一下setstate的--ea06c033`, warnings: expiring_image_assets
+- [x] dispatch的本质 -> 1 card `cards/react/dispatch的本质--1f5780b1`
+- [x] hoc的两种实现方法 -> 2 cards `cards/react/hoc的两种实现方法--8682fc81`
+- [x] React diff算法 -> 1 card `cards/react/react-diff算法--cbaf5cc1`, warnings: expiring_image_assets
+- [x] react router的模式与原理 -> 1 card `cards/react/react-router的模式与原理--6f265bb0`
+- [x] React的理念 -> 1 card `cards/react/react的理念--f092fc99`
+- [x] React有哪些性能优化的手段 -> 1 card `cards/react/react有哪些性能优化的手段--12866379`
+- [x] Vue和React的对比 -> 1 card `cards/react/vue和react的对比--d7f9249a`, warnings: placeholder_source_text, expiring_file_assets
+
+## ts
+- [x] 范型的应用 -> 1 card `cards/ts/范型的应用--c3eb7aa5`
+- [x] 回答以下类型兼容性的问题 -> 1 card `cards/ts/回答以下类型兼容性的问题--c1a00df7`, warnings: expiring_image_assets
+- [x] 解析+? 和 -? -> 1 card `cards/ts/解析-和--464da2a6`
+- [x] 空间别名的作用 -> 1 card `cards/ts/空间别名的作用--dc7eed54`
+- [x] 类型别名与interface的区别 -> 1 card `cards/ts/类型别名与interface的区别--1a7a9792`
+- [x] 类型递归：把一个object的所有字段都变成可选 -> 1 card `cards/ts/类型递归-把一个object的所有字段都变成可选--90da0046`
+- [x] 枚举的本质 -> 1 card `cards/ts/枚举的本质--ad8f72cc`
+- [x] 命名空间的本质 -> 1 card `cards/ts/命名空间的本质--1d1a87eb`
+- [x] 如何拓展外部模块的声明信息？ -> 1 card `cards/ts/如何拓展外部模块的声明信息--f6473ee0`
+- [x] 如何为枚举添加方法？ -> 1 card `cards/ts/如何为枚举添加方法--e541ade3`
+- [x] 如何约束范型？如何约束为构造函数？ -> 1 card `cards/ts/如何约束范型-如何约束为构造函数--baa8c367`
+- [x] 设计⼀个类型⼯具 Diff<T, U> ,我们要找出 T 类型中 U 不包含的部分 -> 1 card `cards/ts/设计-个类型-具-diff-t-u-我们要找出-t-类型中-u-不包含的部分--ad84f511`
+- [x] 什么是抽象类 -> 1 card `cards/ts/什么是抽象类--5a3e3463`
+- [x] 什么是函数重载 -> 1 card `cards/ts/什么是函数重载--f090db8f`
+- [x] 什么是字面量类型？什么是类型字面量？ -> 1 card `cards/ts/什么是字面量类型-什么是类型字面量--abe3d81a`, warnings: expiring_image_assets
+- [x] 什么是TS -> 1 card `cards/ts/什么是ts--0b785822`
+- [x] 手写从一个interface中提取所有函数的名称 -> 1 card `cards/ts/手写从一个interface中提取所有函数的名称--4bb0e13b`
+- [x] 手写获取函数返回类型的工具类型ReturnType<T> -> 1 card `cards/ts/手写获取函数返回类型的工具类型returntype-t--b47bfa33`
+- [x] 手写Exclude的实现 -> 1 card `cards/ts/手写exclude的实现--d06c1414`
+- [x] 手写merge类型 -> 1 card `cards/ts/手写merge类型--05d7a10d`
+- [x] 手写Omit -> 1 card `cards/ts/手写omit--04fc04c9`
+- [x] 手写partial -> 1 card `cards/ts/手写partial--237daf0f`
+- [x] 手写pick函数的签名 -> 1 card `cards/ts/手写pick函数的签名--914928b1`
+- [x] 说一下类型守护的方法 -> 1 card `cards/ts/说一下类型守护的方法--ce59ca56`
+- [x] 说一下下面的计算结果 -> 1 card `cards/ts/说一下下面的计算结果--b3c18ae6`
+- [x] 说一下ts有哪些独特的类型 -> 1 card `cards/ts/说一下ts有哪些独特的类型--934654bb`
+- [x] is关键字的用法 -> 1 card `cards/ts/is关键字的用法--3b62c5dc`
+- [x] never的作用 -> 1 card `cards/ts/never的作用--53a8fc4e`
+- [x] protected和private的区别 -> 1 card `cards/ts/protected和private的区别--b030fb2c`
+- [x] Reflect Metadata的基本使用 -> 1 card `cards/ts/reflect-metadata的基本使用--cc76f2e0`
+- [x] TS的组成部分 -> 1 card `cards/ts/ts的组成部分--a96f4039`
+- [x] tuple转union -> 1 card `cards/ts/tuple转union--77e4d33e`
+- [x] union转intersection -> 1 card `cards/ts/union转intersection--c8fe0f61`
+- [x] unkown的作用 -> 1 card `cards/ts/unkown的作用--0807a31b`, warnings: expiring_image_assets
+
+## webpack
+- [x] 简述webpack的运行流程 -> 3 cards `cards/webpack/简述webpack的运行流程--f336511f`
+- [x] 简述webpack是如何解析模块路径的 -> 1 card `cards/webpack/简述webpack是如何解析模块路径的--3d71e66c`
+- [x] 如何通过优化配置提升构建速度 -> 10 cards `cards/webpack/如何通过优化配置提升构建速度--fd9a1afc`, warnings: expiring_image_assets
+- [x] 如何优化webpack配置提升页面性能 -> 7 cards `cards/webpack/如何优化webpack配置提升页面性能--054c0ea3`
+- [x] 什么是entry point -> 1 card `cards/webpack/什么是entry-point--efd56b0c`
+- [x] 什么是loader -> 1 card `cards/webpack/什么是loader--eb5098c5`
+- [x] 什么是output -> 1 card `cards/webpack/什么是output--d815f593`
+- [x] 什么是plugin -> 1 card `cards/webpack/什么是plugin--37835bc1`
+- [x] 什么是webpack-dev-server，HMR的使用与基本原理 -> 1 card `cards/webpack/什么是webpack-dev-server-hmr的使用与基本原理--d88cb819`
+- [x] 说一下常见文件类型对应的loader -> 6 cards `cards/webpack/说一下常见文件类型对应的loader--cd1aff8c`
+- [x] 说一下loader的调用顺序 -> 1 card `cards/webpack/说一下loader的调用顺序--dd942775`
+- [x] 一些常用的plugin -> 1 card `cards/webpack/一些常用的plugin--3b0c30ed`
+- [x] 在webpack配置中resolve与module分别配置的内容是？ -> 1 card `cards/webpack/在webpack配置中resolve与module分别配置的内容是--7034e3a7`
+- [x] 自定义loader -> 4 cards `cards/webpack/自定义loader--d8d594b3`
+- [x] 自定义plugin -> 1 card `cards/webpack/自定义plugin--b19ccf1f`
+- [x] bundle, chunk 和 module有什么区别 -> 1 card `cards/webpack/bundle-chunk-和-module有什么区别--2f78ec4c`, warnings: expiring_image_assets
+- [x] css-loader和style-loader的区别 -> 1 card `cards/webpack/css-loader和style-loader的区别--b57c06d1`
+- [x] Import 和 CommonJS 在 webpack 打包过程中有什么不同 -> 4 cards `cards/webpack/import-和-commonjs-在-webpack-打包过程中有什么不同--073cc77b`
+- [x] webpack的本质 -> 2 cards `cards/webpack/webpack的本质--064c9bd8`
+- [x] webpack的一些重要概念 -> 7 cards `cards/webpack/webpack的一些重要概念--1973adf2`
+- [x] webpack配置常见的环境差异 -> 1 card `cards/webpack/webpack配置常见的环境差异--afcf734c`

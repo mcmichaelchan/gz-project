@@ -1,0 +1,544 @@
+{
+  "generatedAt": "2026-03-20T09:01:38.852Z",
+  "inputPath": "output/notion-full.json",
+  "module": "性能优化",
+  "moduleSlug": "性能优化",
+  "sourceCount": 8,
+  "migratedCount": 8,
+  "skippedCount": 0,
+  "cardCount": 41,
+  "pages": [
+    {
+      "sourcePageId": "ed3597a0-fbac-41bd-82b7-99de58f36167",
+      "sourceTitle": "常用的性能指标",
+      "sourceUrl": "https://www.notion.so/ed3597a0fbac41bd82b799de58f36167",
+      "module": "性能优化",
+      "moduleSlug": "性能优化",
+      "knowledgeType": "记忆",
+      "importance": null,
+      "difficulty": null,
+      "lastEditedAt": "2023-01-11T06:55:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_toggle_wrapper"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/性能优化/常用的性能指标--ed3597a0",
+      "cards": [
+        {
+          "cardId": "ed3597a0-fbac-41bd-82b7-99de58f36167#01",
+          "cardTitle": "常用的性能指标 / 常用的指标[[web.dev](https://web.dev/user-centric-performance-metrics/)]",
+          "relativePath": "cards/性能优化/常用的性能指标--ed3597a0/01.md",
+          "splitReason": "single_toggle_wrapper",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "3bfe8990-b338-4e69-872c-8abbd4640c44",
+      "sourceTitle": "从交互层面说说性能优化的方法",
+      "sourceUrl": "https://www.notion.so/3bfe8990b3384e69872c8abbd4640c44",
+      "module": "性能优化",
+      "moduleSlug": "性能优化",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "medium",
+      "lastEditedAt": "2023-01-11T07:00:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 6,
+      "splitReasons": [
+        "single_toggle_wrapper > toggle_sections",
+        "single_toggle_wrapper > toggle_sections > toggle_sections"
+      ],
+      "warnings": [
+        "expiring_image_assets"
+      ],
+      "relativePageDir": "cards/性能优化/从交互层面说说性能优化的方法--3bfe8990",
+      "cards": [
+        {
+          "cardId": "3bfe8990-b338-4e69-872c-8abbd4640c44#01",
+          "cardTitle": "从交互层面说说性能优化的方法 / 交互阶段 / 减少 JavaScript 脚本执行时间",
+          "relativePath": "cards/性能优化/从交互层面说说性能优化的方法--3bfe8990/01.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "3bfe8990-b338-4e69-872c-8abbd4640c44#02",
+          "cardTitle": "从交互层面说说性能优化的方法 / 交互阶段 / 避免强制同步布局 / 正常情况下，重排重绘都是在另外的任务中异步完成的，这样做是为了避免当前的任务占用太长...",
+          "relativePath": "cards/性能优化/从交互层面说说性能优化的方法--3bfe8990/02.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "3bfe8990-b338-4e69-872c-8abbd4640c44#03",
+          "cardTitle": "从交互层面说说性能优化的方法 / 交互阶段 / 避免强制同步布局 / 不正常的情况",
+          "relativePath": "cards/性能优化/从交互层面说说性能优化的方法--3bfe8990/03.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "3bfe8990-b338-4e69-872c-8abbd4640c44#04",
+          "cardTitle": "从交互层面说说性能优化的方法 / 交互阶段 / 避免布局抖动",
+          "relativePath": "cards/性能优化/从交互层面说说性能优化的方法--3bfe8990/04.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "3bfe8990-b338-4e69-872c-8abbd4640c44#05",
+          "cardTitle": "从交互层面说说性能优化的方法 / 交互阶段 / 使用CSS动画替代JS动画，利用[分层原理](/ec45f2bca5e4446a80...",
+          "relativePath": "cards/性能优化/从交互层面说说性能优化的方法--3bfe8990/05.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "3bfe8990-b338-4e69-872c-8abbd4640c44#06",
+          "cardTitle": "从交互层面说说性能优化的方法 / 交互阶段 / ⁉️题目：如何渲染几万条数据并不卡住界面",
+          "relativePath": "cards/性能优化/从交互层面说说性能优化的方法--3bfe8990/06.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        }
+      ]
+    },
+    {
+      "sourcePageId": "73811372-06f0-41ab-9df4-a9e167ac4103",
+      "sourceTitle": "从网络层面说下性能优化的方法",
+      "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103",
+      "module": "性能优化",
+      "moduleSlug": "性能优化",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "medium",
+      "lastEditedAt": "2023-02-10T07:35:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 19,
+      "splitReasons": [
+        "single_toggle_wrapper > toggle_sections > toggle_sections",
+        "single_toggle_wrapper > toggle_sections > toggle_sections > toggle_sections",
+        "single_toggle_wrapper > toggle_sections > toggle_sections > toggle_sections > toggle_sections",
+        "single_toggle_wrapper > toggle_sections > toggle_sections > toggle_sections > toggle_sections > toggle_sections"
+      ],
+      "warnings": [
+        "expiring_image_assets"
+      ],
+      "relativePageDir": "cards/性能优化/从网络层面说下性能优化的方法--73811372",
+      "cards": [
+        {
+          "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#01",
+          "cardTitle": "从网络层面说下性能优化的方法 / 网络层面 / 开源 / 我们应该选用高性能的 Web 服务器，最佳选择当然就是 Nginx/OpenRest...",
+          "relativePath": "cards/性能优化/从网络层面说下性能优化的方法--73811372/01.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#02",
+          "cardTitle": "从网络层面说下性能优化的方法 / 网络层面 / 开源 / 对于 HTTP 协议一定要启用长连接",
+          "relativePath": "cards/性能优化/从网络层面说下性能优化的方法--73811372/02.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#03",
+          "cardTitle": "从网络层面说下性能优化的方法 / 网络层面 / 开源 / 在现代操作系统上都已经支持 TCP 的新特性“TCP Fast Open”",
+          "relativePath": "cards/性能优化/从网络层面说下性能优化的方法--73811372/03.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#04",
+          "cardTitle": "从网络层面说下性能优化的方法 / 网络层面 / 开源 / HTTP/2：尽可能使用",
+          "relativePath": "cards/性能优化/从网络层面说下性能优化的方法--73811372/04.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#05",
+          "cardTitle": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / 使用内联",
+          "relativePath": "cards/性能优化/从网络层面说下性能优化的方法--73811372/05.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#06",
+          "cardTitle": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / 如果 JavaScript 代码没有 DOM 或者 CSSOM 的操作，使用`asy...",
+          "relativePath": "cards/性能优化/从网络层面说下性能优化的方法--73811372/06.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#07",
+          "cardTitle": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / 对于 CSS，如果不是在构建页面之前加载的，则可以添加媒体取消阻止显现的标志",
+          "relativePath": "cards/性能优化/从网络层面说下性能优化的方法--73811372/07.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#08",
+          "cardTitle": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / 资源合并：类似sprite",
+          "relativePath": "cards/性能优化/从网络层面说下性能优化的方法--73811372/08.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#09",
+          "cardTitle": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / **lazy-load / 把真实的地址放在data-src",
+          "relativePath": "cards/性能优化/从网络层面说下性能优化的方法--73811372/09.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#10",
+          "cardTitle": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / **lazy-load / 每次滚动的时候，计算图片是否已经移入视窗，如果已经进入就加载 / 计算视窗高度：window.innerHeight",
+          "relativePath": "cards/性能优化/从网络层面说下性能优化的方法--73811372/10.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections > toggle_sections > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#11",
+          "cardTitle": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / **lazy-load / 每次滚动的时候，计算图片是否已经移入视窗，如果已经进入就加载 / 获取元素离视窗顶端距离",
+          "relativePath": "cards/性能优化/从网络层面说下性能优化的方法--73811372/11.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections > toggle_sections > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#12",
+          "cardTitle": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的大小",
+          "relativePath": "cards/性能优化/从网络层面说下性能优化的方法--73811372/12.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#13",
+          "cardTitle": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少RTT次数",
+          "relativePath": "cards/性能优化/从网络层面说下性能优化的方法--73811372/13.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#14",
+          "cardTitle": "从网络层面说下性能优化的方法 / 网络层面 / 缓存 / 可以使用 Memcache、Redis、Varnish 等专门的缓存服务，把计算的中...",
+          "relativePath": "cards/性能优化/从网络层面说下性能优化的方法--73811372/14.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#15",
+          "cardTitle": "从网络层面说下性能优化的方法 / 网络层面 / 缓存 / 尽可能用CDN",
+          "relativePath": "cards/性能优化/从网络层面说下性能优化的方法--73811372/15.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#16",
+          "cardTitle": "从网络层面说下性能优化的方法 / 网络层面 / 缓存 / 使用web storage",
+          "relativePath": "cards/性能优化/从网络层面说下性能优化的方法--73811372/16.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#17",
+          "cardTitle": "从网络层面说下性能优化的方法 / 网络层面 / 缓存 / DNS 预解析",
+          "relativePath": "cards/性能优化/从网络层面说下性能优化的方法--73811372/17.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#18",
+          "cardTitle": "从网络层面说下性能优化的方法 / 网络层面 / 缓存 / 正确设置缓存头",
+          "relativePath": "cards/性能优化/从网络层面说下性能优化的方法--73811372/18.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#19",
+          "cardTitle": "从网络层面说下性能优化的方法 / 网络层面 / 缓存 / 使用其他缓存",
+          "relativePath": "cards/性能优化/从网络层面说下性能优化的方法--73811372/19.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        }
+      ]
+    },
+    {
+      "sourcePageId": "0dbfa53e-2b28-4d96-abea-10b74614d4ce",
+      "sourceTitle": "度量工具",
+      "sourceUrl": "https://www.notion.so/0dbfa53e2b284d96abea10b74614d4ce",
+      "module": "性能优化",
+      "moduleSlug": "性能优化",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-01-11T06:58:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 5,
+      "splitReasons": [
+        "single_toggle_wrapper > toggle_sections > toggle_sections > toggle_sections",
+        "single_toggle_wrapper > toggle_sections > toggle_sections",
+        "single_toggle_wrapper > toggle_sections"
+      ],
+      "warnings": [
+        "expiring_image_assets"
+      ],
+      "relativePageDir": "cards/性能优化/度量工具--0dbfa53e",
+      "cards": [
+        {
+          "cardId": "0dbfa53e-2b28-4d96-abea-10b74614d4ce#01",
+          "cardTitle": "度量工具 / 度量工具 / 可视化方案 / Performance / 使用 Performance 工具时，为了规避其它 Chrome 插件对页面的性能影...",
+          "relativePath": "cards/性能优化/度量工具--0dbfa53e/01.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "0dbfa53e-2b28-4d96-abea-10b74614d4ce#02",
+          "cardTitle": "度量工具 / 度量工具 / 可视化方案 / Performance / 概览面板",
+          "relativePath": "cards/性能优化/度量工具--0dbfa53e/02.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "0dbfa53e-2b28-4d96-abea-10b74614d4ce#03",
+          "cardTitle": "度量工具 / 度量工具 / 可视化方案 / Performance / 挖掘瓶颈：查看Main的火焰图和饼状图",
+          "relativePath": "cards/性能优化/度量工具--0dbfa53e/03.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "0dbfa53e-2b28-4d96-abea-10b74614d4ce#04",
+          "cardTitle": "度量工具 / 度量工具 / 可视化方案 / LightHouse：直接给出评分和建议",
+          "relativePath": "cards/性能优化/度量工具--0dbfa53e/04.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "0dbfa53e-2b28-4d96-abea-10b74614d4ce#05",
+          "cardTitle": "度量工具 / 度量工具 / 可编程性能上报方案",
+          "relativePath": "cards/性能优化/度量工具--0dbfa53e/05.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        }
+      ]
+    },
+    {
+      "sourcePageId": "cb60eab9-baa0-4b23-9a83-1c45ab33a4a1",
+      "sourceTitle": "多久的延时会对用户体验产生影响",
+      "sourceUrl": "https://www.notion.so/cb60eab9baa04b239a831c45ab33a4a1",
+      "module": "性能优化",
+      "moduleSlug": "性能优化",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-01-11T06:57:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/性能优化/多久的延时会对用户体验产生影响--cb60eab9",
+      "cards": [
+        {
+          "cardId": "cb60eab9-baa0-4b23-9a83-1c45ab33a4a1#01",
+          "cardTitle": "多久的延时会对用户体验产生影响",
+          "relativePath": "cards/性能优化/多久的延时会对用户体验产生影响--cb60eab9/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "3759c904-6027-48c0-adaa-534232416434",
+      "sourceTitle": "简单说说RAIL模型",
+      "sourceUrl": "https://www.notion.so/RAIL-3759c904602748c0adaa534232416434",
+      "module": "性能优化",
+      "moduleSlug": "性能优化",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-01-11T06:56:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [
+        "expiring_image_assets"
+      ],
+      "relativePageDir": "cards/性能优化/简单说说rail模型--3759c904",
+      "cards": [
+        {
+          "cardId": "3759c904-6027-48c0-adaa-534232416434#01",
+          "cardTitle": "简单说说RAIL模型",
+          "relativePath": "cards/性能优化/简单说说rail模型--3759c904/01.md",
+          "splitReason": "single_card",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        }
+      ]
+    },
+    {
+      "sourcePageId": "aa0c5f7a-56eb-4c77-b5d4-9ef4cd01e4a9",
+      "sourceTitle": "如何设置性能优化目标",
+      "sourceUrl": "https://www.notion.so/aa0c5f7a56eb4c77b5d49ef4cd01e4a9",
+      "module": "性能优化",
+      "moduleSlug": "性能优化",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-01-11T06:51:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 4,
+      "splitReasons": [
+        "toggle_sections",
+        "toggle_sections > toggle_sections"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/性能优化/如何设置性能优化目标--aa0c5f7a",
+      "cards": [
+        {
+          "cardId": "aa0c5f7a-56eb-4c77-b5d4-9ef4cd01e4a9#01",
+          "cardTitle": "如何设置性能优化目标 / 建立性能优化意识",
+          "relativePath": "cards/性能优化/如何设置性能优化目标--aa0c5f7a/01.md",
+          "splitReason": "toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "aa0c5f7a-56eb-4c77-b5d4-9ef4cd01e4a9#02",
+          "cardTitle": "如何设置性能优化目标 / 设置目标：比竞争对手快20% / 先评估主要竞争对手的性能表现",
+          "relativePath": "cards/性能优化/如何设置性能优化目标--aa0c5f7a/02.md",
+          "splitReason": "toggle_sections > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "aa0c5f7a-56eb-4c77-b5d4-9ef4cd01e4a9#03",
+          "cardTitle": "如何设置性能优化目标 / 设置目标：比竞争对手快20% / 建立性能指标，以及性能预算",
+          "relativePath": "cards/性能优化/如何设置性能优化目标--aa0c5f7a/03.md",
+          "splitReason": "toggle_sections > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "aa0c5f7a-56eb-4c77-b5d4-9ef4cd01e4a9#04",
+          "cardTitle": "如何设置性能优化目标 / 设置目标：比竞争对手快20% / 建立性能仪表板，并且在CI中加入各种工具，让每一次构建都可以在仪表板上看到成效",
+          "relativePath": "cards/性能优化/如何设置性能优化目标--aa0c5f7a/04.md",
+          "splitReason": "toggle_sections > toggle_sections",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "f5b6cf47-c1c2-4034-92fd-d10d760f0ace",
+      "sourceTitle": "性能指标类型",
+      "sourceUrl": "https://www.notion.so/f5b6cf47c1c2403492fdd10d760f0ace",
+      "module": "性能优化",
+      "moduleSlug": "性能优化",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "medium",
+      "lastEditedAt": "2023-01-11T06:54:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 4,
+      "splitReasons": [
+        "single_toggle_wrapper > toggle_sections"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/性能优化/性能指标类型--f5b6cf47",
+      "cards": [
+        {
+          "cardId": "f5b6cf47-c1c2-4034-92fd-d10d760f0ace#01",
+          "cardTitle": "性能指标类型 / 度量指标类型 / **基数度量标准**（ Quantity-based metrics ）主要是用来衡...",
+          "relativePath": "cards/性能优化/性能指标类型--f5b6cf47/01.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "f5b6cf47-c1c2-4034-92fd-d10d760f0ace#02",
+          "cardTitle": "性能指标类型 / 度量指标类型 / **里程碑度量标准**（Milestone metrics ）指的是项目在加载过程中...",
+          "relativePath": "cards/性能优化/性能指标类型--f5b6cf47/02.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "f5b6cf47-c1c2-4034-92fd-d10d760f0ace#03",
+          "cardTitle": "性能指标类型 / 度量指标类型 / **渲染度量标准**（ Rendering metrics ）**是用来预估页面内容...",
+          "relativePath": "cards/性能优化/性能指标类型--f5b6cf47/03.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "f5b6cf47-c1c2-4034-92fd-d10d760f0ace#04",
+          "cardTitle": "性能指标类型 / 度量指标类型 / **自定义度量标准**（ Custom metrics ） 是用来衡量项目的特定自定...",
+          "relativePath": "cards/性能优化/性能指标类型--f5b6cf47/04.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        }
+      ]
+    }
+  ]
+}

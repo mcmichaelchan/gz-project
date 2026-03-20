@@ -1,0 +1,645 @@
+{
+  "generatedAt": "2026-03-20T09:00:01.451Z",
+  "inputPath": "output/notion-full.json",
+  "module": "react",
+  "moduleSlug": "react",
+  "sourceCount": 21,
+  "migratedCount": 21,
+  "skippedCount": 0,
+  "cardCount": 24,
+  "pages": [
+    {
+      "sourcePageId": "2ca11533-7737-43e8-a77e-ea9b761451e3",
+      "sourceTitle": "16.8版本后的生命周期，新增的生命周期的作用？",
+      "sourceUrl": "https://www.notion.so/16-8-2ca11533773743e8a77eea9b761451e3",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-02-10T07:33:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [
+        "expiring_image_assets"
+      ],
+      "relativePageDir": "cards/react/16-8版本后的生命周期-新增的生命周期的作用--2ca11533",
+      "cards": [
+        {
+          "cardId": "2ca11533-7737-43e8-a77e-ea9b761451e3#01",
+          "cardTitle": "16.8版本后的生命周期，新增的生命周期的作用？",
+          "relativePath": "cards/react/16-8版本后的生命周期-新增的生命周期的作用--2ca11533/01.md",
+          "splitReason": "single_card",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        }
+      ]
+    },
+    {
+      "sourcePageId": "003422a2-4fd9-4261-9299-295ad3e00d56",
+      "sourceTitle": "简单介绍一下redux",
+      "sourceUrl": "https://www.notion.so/redux-003422a24fd942619299295ad3e00d56",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-09-13T07:26:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/react/简单介绍一下redux--003422a2",
+      "cards": [
+        {
+          "cardId": "003422a2-4fd9-4261-9299-295ad3e00d56#01",
+          "cardTitle": "简单介绍一下redux",
+          "relativePath": "cards/react/简单介绍一下redux--003422a2/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "798910de-5a61-4492-b9a7-9ffe94ca1206",
+      "sourceTitle": "简述对MVVM的理解",
+      "sourceUrl": "https://www.notion.so/MVVM-798910de5a614492b9a79ffe94ca1206",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-09-13T07:07:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/react/简述对mvvm的理解--798910de",
+      "cards": [
+        {
+          "cardId": "798910de-5a61-4492-b9a7-9ffe94ca1206#01",
+          "cardTitle": "简述对MVVM的理解",
+          "relativePath": "cards/react/简述对mvvm的理解--798910de/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "93d92eef-47b6-47ef-8745-92eeb8dc1b8c",
+      "sourceTitle": "简述immutable是什么",
+      "sourceUrl": "https://www.notion.so/immutable-93d92eef47b647ef874592eeb8dc1b8c",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-09-13T06:54:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/react/简述immutable是什么--93d92eef",
+      "cards": [
+        {
+          "cardId": "93d92eef-47b6-47ef-8745-92eeb8dc1b8c#01",
+          "cardTitle": "简述immutable是什么",
+          "relativePath": "cards/react/简述immutable是什么--93d92eef/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "cd6c992f-32d7-4938-8eae-c733d426841f",
+      "sourceTitle": "简述react逻辑抽象演变",
+      "sourceUrl": "https://www.notion.so/react-cd6c992f32d749388eaec733d426841f",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-08-30T07:47:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/react/简述react逻辑抽象演变--cd6c992f",
+      "cards": [
+        {
+          "cardId": "cd6c992f-32d7-4938-8eae-c733d426841f#01",
+          "cardTitle": "简述react逻辑抽象演变",
+          "relativePath": "cards/react/简述react逻辑抽象演变--cd6c992f/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "5d48a8d9-df4e-4adf-bb13-8bebbd898c05",
+      "sourceTitle": "如何优化redux的性能",
+      "sourceUrl": "https://www.notion.so/redux-5d48a8d9df4e4adfbb138bebbd898c05",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-09-14T06:32:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/react/如何优化redux的性能--5d48a8d9",
+      "cards": [
+        {
+          "cardId": "5d48a8d9-df4e-4adf-bb13-8bebbd898c05#01",
+          "cardTitle": "如何优化redux的性能",
+          "relativePath": "cards/react/如何优化redux的性能--5d48a8d9/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "97c9814d-960b-4529-9d87-d31efc44d9f7",
+      "sourceTitle": "什么是合成事件？",
+      "sourceUrl": "https://www.notion.so/97c9814d960b45299d87d31efc44d9f7",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": null,
+      "importance": "3-important",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-08-31T06:37:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/react/什么是合成事件--97c9814d",
+      "cards": [
+        {
+          "cardId": "97c9814d-960b-4529-9d87-d31efc44d9f7#01",
+          "cardTitle": "什么是合成事件？",
+          "relativePath": "cards/react/什么是合成事件--97c9814d/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "e89015a3-0c0d-4681-a5fc-d645ad5ec1db",
+      "sourceTitle": "什么是forwardRef",
+      "sourceUrl": "https://www.notion.so/forwardRef-e89015a30c0d4681a5fcd645ad5ec1db",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-08-30T07:01:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/react/什么是forwardref--e89015a3",
+      "cards": [
+        {
+          "cardId": "e89015a3-0c0d-4681-a5fc-d645ad5ec1db#01",
+          "cardTitle": "什么是forwardRef",
+          "relativePath": "cards/react/什么是forwardref--e89015a3/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "11ca6fa9-0363-4692-b241-2c9ee551f2ec",
+      "sourceTitle": "什么是portals?",
+      "sourceUrl": "https://www.notion.so/portals-11ca6fa903634692b2412c9ee551f2ec",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-08-31T07:11:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/react/什么是portals--11ca6fa9",
+      "cards": [
+        {
+          "cardId": "11ca6fa9-0363-4692-b241-2c9ee551f2ec#01",
+          "cardTitle": "什么是portals?",
+          "relativePath": "cards/react/什么是portals--11ca6fa9/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "be9a5864-b3e1-4227-8b02-be71164240b3",
+      "sourceTitle": "什么是Ref，如何获取？",
+      "sourceUrl": "https://www.notion.so/Ref-be9a5864b3e142278b02be71164240b3",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2023-02-10T07:40:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 2,
+      "splitReasons": [
+        "heading_sections"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/react/什么是ref-如何获取--be9a5864",
+      "cards": [
+        {
+          "cardId": "be9a5864-b3e1-4227-8b02-be71164240b3#01",
+          "cardTitle": "什么是Ref，如何获取？ / 什么是Ref",
+          "relativePath": "cards/react/什么是ref-如何获取--be9a5864/01.md",
+          "splitReason": "heading_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "be9a5864-b3e1-4227-8b02-be71164240b3#02",
+          "cardTitle": "什么是Ref，如何获取？ / 如何获取",
+          "relativePath": "cards/react/什么是ref-如何获取--be9a5864/02.md",
+          "splitReason": "heading_sections",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "7b9d0020-20b5-476b-aca8-336371f82730",
+      "sourceTitle": "说说redux中间件的原理",
+      "sourceUrl": "https://www.notion.so/redux-7b9d002020b5476baca8336371f82730",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "medium",
+      "lastEditedAt": "2023-02-27T14:46:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/react/说说redux中间件的原理--7b9d0020",
+      "cards": [
+        {
+          "cardId": "7b9d0020-20b5-476b-aca8-336371f82730#01",
+          "cardTitle": "说说redux中间件的原理",
+          "relativePath": "cards/react/说说redux中间件的原理--7b9d0020/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "e837772f-0432-4928-96d4-502edf0ead18",
+      "sourceTitle": "说一下什么是fiber",
+      "sourceUrl": "https://www.notion.so/fiber-e837772f0432492896d4502edf0ead18",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-09-01T06:55:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [
+        "placeholder_source_text",
+        "expiring_file_assets"
+      ],
+      "relativePageDir": "cards/react/说一下什么是fiber--e837772f",
+      "cards": [
+        {
+          "cardId": "e837772f-0432-4928-96d4-502edf0ead18#01",
+          "cardTitle": "说一下什么是fiber",
+          "relativePath": "cards/react/说一下什么是fiber--e837772f/01.md",
+          "splitReason": "single_card",
+          "warnings": [
+            "placeholder_source_text",
+            "expiring_file_assets"
+          ]
+        }
+      ]
+    },
+    {
+      "sourcePageId": "ecf8ded7-2541-4e9c-9f9a-52f3394dd5e9",
+      "sourceTitle": "说一下react hooks的原理",
+      "sourceUrl": "https://www.notion.so/react-hooks-ecf8ded725414e9c9f9a52f3394dd5e9",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-09-13T06:30:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 2,
+      "splitReasons": [
+        "heading_sections"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/react/说一下react-hooks的原理--ecf8ded7",
+      "cards": [
+        {
+          "cardId": "ecf8ded7-2541-4e9c-9f9a-52f3394dd5e9#01",
+          "cardTitle": "说一下react hooks的原理 / 核心原理",
+          "relativePath": "cards/react/说一下react-hooks的原理--ecf8ded7/01.md",
+          "splitReason": "heading_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "ecf8ded7-2541-4e9c-9f9a-52f3394dd5e9#02",
+          "cardTitle": "说一下react hooks的原理 / 常见问题",
+          "relativePath": "cards/react/说一下react-hooks的原理--ecf8ded7/02.md",
+          "splitReason": "heading_sections",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "ea06c033-5c57-4b17-89a0-f8ca7bcf2d88",
+      "sourceTitle": "说一下setState的",
+      "sourceUrl": "https://www.notion.so/setState-ea06c0335c574b1789a0f8ca7bcf2d88",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-09-13T06:30:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [
+        "expiring_image_assets"
+      ],
+      "relativePageDir": "cards/react/说一下setstate的--ea06c033",
+      "cards": [
+        {
+          "cardId": "ea06c033-5c57-4b17-89a0-f8ca7bcf2d88#01",
+          "cardTitle": "说一下setState的",
+          "relativePath": "cards/react/说一下setstate的--ea06c033/01.md",
+          "splitReason": "single_card",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        }
+      ]
+    },
+    {
+      "sourcePageId": "1f5780b1-1cb0-4a1c-86d6-a484ca3c1abb",
+      "sourceTitle": "dispatch的本质",
+      "sourceUrl": "https://www.notion.so/dispatch-1f5780b11cb04a1c86d6a484ca3c1abb",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-09-14T06:34:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/react/dispatch的本质--1f5780b1",
+      "cards": [
+        {
+          "cardId": "1f5780b1-1cb0-4a1c-86d6-a484ca3c1abb#01",
+          "cardTitle": "dispatch的本质",
+          "relativePath": "cards/react/dispatch的本质--1f5780b1/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "8682fc81-5b89-4cb2-8c56-5e3fe34602b4",
+      "sourceTitle": "hoc的两种实现方法",
+      "sourceUrl": "https://www.notion.so/hoc-8682fc815b894cb28c565e3fe34602b4",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-08-30T07:27:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 2,
+      "splitReasons": [
+        "heading_sections"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/react/hoc的两种实现方法--8682fc81",
+      "cards": [
+        {
+          "cardId": "8682fc81-5b89-4cb2-8c56-5e3fe34602b4#01",
+          "cardTitle": "hoc的两种实现方法 / 属性代理：直接调用子组件",
+          "relativePath": "cards/react/hoc的两种实现方法--8682fc81/01.md",
+          "splitReason": "heading_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "8682fc81-5b89-4cb2-8c56-5e3fe34602b4#02",
+          "cardTitle": "hoc的两种实现方法 / 反向继承：继承子组件",
+          "relativePath": "cards/react/hoc的两种实现方法--8682fc81/02.md",
+          "splitReason": "heading_sections",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "cbaf5cc1-8eb8-46c6-b084-1a230c5d1a52",
+      "sourceTitle": "React diff算法",
+      "sourceUrl": "https://www.notion.so/React-diff-cbaf5cc18eb846c6b0841a230c5d1a52",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "medium",
+      "lastEditedAt": "2023-02-12T02:04:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [
+        "expiring_image_assets"
+      ],
+      "relativePageDir": "cards/react/react-diff算法--cbaf5cc1",
+      "cards": [
+        {
+          "cardId": "cbaf5cc1-8eb8-46c6-b084-1a230c5d1a52#01",
+          "cardTitle": "React diff算法",
+          "relativePath": "cards/react/react-diff算法--cbaf5cc1/01.md",
+          "splitReason": "single_card",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        }
+      ]
+    },
+    {
+      "sourcePageId": "6f265bb0-418a-438c-a7d3-dda1e364752d",
+      "sourceTitle": "react router的模式与原理",
+      "sourceUrl": "https://www.notion.so/react-router-6f265bb0418a438ca7d3dda1e364752d",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-09-13T06:53:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/react/react-router的模式与原理--6f265bb0",
+      "cards": [
+        {
+          "cardId": "6f265bb0-418a-438c-a7d3-dda1e364752d#01",
+          "cardTitle": "react router的模式与原理",
+          "relativePath": "cards/react/react-router的模式与原理--6f265bb0/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "f092fc99-9979-42e8-9566-bea4b4081dc0",
+      "sourceTitle": "React的理念",
+      "sourceUrl": "https://www.notion.so/React-f092fc99997942e89566bea4b4081dc0",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-08-30T06:41:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/react/react的理念--f092fc99",
+      "cards": [
+        {
+          "cardId": "f092fc99-9979-42e8-9566-bea4b4081dc0#01",
+          "cardTitle": "React的理念",
+          "relativePath": "cards/react/react的理念--f092fc99/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "12866379-3bc7-481e-8cf3-80b8be2e0f72",
+      "sourceTitle": "React有哪些性能优化的手段",
+      "sourceUrl": "https://www.notion.so/React-128663793bc7481e8cf380b8be2e0f72",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-08-31T07:14:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/react/react有哪些性能优化的手段--12866379",
+      "cards": [
+        {
+          "cardId": "12866379-3bc7-481e-8cf3-80b8be2e0f72#01",
+          "cardTitle": "React有哪些性能优化的手段",
+          "relativePath": "cards/react/react有哪些性能优化的手段--12866379/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "d7f9249a-c306-4599-bb31-c1a66261136d",
+      "sourceTitle": "Vue和React的对比",
+      "sourceUrl": "https://www.notion.so/Vue-React-d7f9249ac3064599bb31c1a66261136d",
+      "module": "react",
+      "moduleSlug": "react",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-09-01T06:57:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [
+        "placeholder_source_text",
+        "expiring_file_assets"
+      ],
+      "relativePageDir": "cards/react/vue和react的对比--d7f9249a",
+      "cards": [
+        {
+          "cardId": "d7f9249a-c306-4599-bb31-c1a66261136d#01",
+          "cardTitle": "Vue和React的对比",
+          "relativePath": "cards/react/vue和react的对比--d7f9249a/01.md",
+          "splitReason": "single_card",
+          "warnings": [
+            "placeholder_source_text",
+            "expiring_file_assets"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "generatedAt": "2026-03-20T09:01:43.020Z",
+  "inputPath": "output/notion-full.json",
+  "module": "算法",
+  "moduleSlug": "算法",
+  "sourceCount": 3,
+  "migratedCount": 3,
+  "skippedCount": 0,
+  "cardCount": 9,
+  "pages": [
+    {
+      "sourcePageId": "9699a3ca-34d0-48cd-bb01-9d4fef080fc1",
+      "sourceTitle": "二分查找",
+      "sourceUrl": "https://www.notion.so/9699a3ca34d048cdbb019d4fef080fc1",
+      "module": "算法",
+      "moduleSlug": "算法",
+      "knowledgeType": "编程",
+      "importance": null,
+      "difficulty": "medium",
+      "lastEditedAt": "2022-07-06T00:59:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 3,
+      "splitReasons": [
+        "heading_sections",
+        "heading_sections > heading_sections"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/算法/二分查找--9699a3ca",
+      "cards": [
+        {
+          "cardId": "9699a3ca-34d0-48cd-bb01-9d4fef080fc1#01",
+          "cardTitle": "二分查找 / 关联leetcode",
+          "relativePath": "cards/算法/二分查找--9699a3ca/01.md",
+          "splitReason": "heading_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "9699a3ca-34d0-48cd-bb01-9d4fef080fc1#02",
+          "cardTitle": "二分查找 / 解法 / 非递归",
+          "relativePath": "cards/算法/二分查找--9699a3ca/02.md",
+          "splitReason": "heading_sections > heading_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "9699a3ca-34d0-48cd-bb01-9d4fef080fc1#03",
+          "cardTitle": "二分查找 / 解法 / 递归",
+          "relativePath": "cards/算法/二分查找--9699a3ca/03.md",
+          "splitReason": "heading_sections > heading_sections",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "ec5dddbe-86cb-4fd6-b9dc-255ace15c350",
+      "sourceTitle": "双指针",
+      "sourceUrl": "https://www.notion.so/ec5dddbe86cb4fd6b9dc255ace15c350",
+      "module": "算法",
+      "moduleSlug": "算法",
+      "knowledgeType": "编程",
+      "importance": null,
+      "difficulty": "medium",
+      "lastEditedAt": "2022-07-14T08:16:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 3,
+      "splitReasons": [
+        "heading_sections"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/算法/双指针--ec5dddbe",
+      "cards": [
+        {
+          "cardId": "ec5dddbe-86cb-4fd6-b9dc-255ace15c350#01",
+          "cardTitle": "双指针 / 适用场景",
+          "relativePath": "cards/算法/双指针--ec5dddbe/01.md",
+          "splitReason": "heading_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "ec5dddbe-86cb-4fd6-b9dc-255ace15c350#02",
+          "cardTitle": "双指针 / 思路",
+          "relativePath": "cards/算法/双指针--ec5dddbe/02.md",
+          "splitReason": "heading_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "ec5dddbe-86cb-4fd6-b9dc-255ace15c350#03",
+          "cardTitle": "双指针 / 相关题目",
+          "relativePath": "cards/算法/双指针--ec5dddbe/03.md",
+          "splitReason": "heading_sections",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "9e8d93c7-ae2c-4d7a-9a23-3446a2a22ba3",
+      "sourceTitle": "BFS/DFS",
+      "sourceUrl": "https://www.notion.so/BFS-DFS-9e8d93c7ae2c4d7a9a233446a2a22ba3",
+      "module": "算法",
+      "moduleSlug": "算法",
+      "knowledgeType": "编程",
+      "importance": null,
+      "difficulty": "medium",
+      "lastEditedAt": "2022-07-14T08:16:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 3,
+      "splitReasons": [
+        "heading_sections"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/算法/bfs-dfs--9e8d93c7",
+      "cards": [
+        {
+          "cardId": "9e8d93c7-ae2c-4d7a-9a23-3446a2a22ba3#01",
+          "cardTitle": "BFS/DFS / 解题模版",
+          "relativePath": "cards/算法/bfs-dfs--9e8d93c7/01.md",
+          "splitReason": "heading_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "9e8d93c7-ae2c-4d7a-9a23-3446a2a22ba3#02",
+          "cardTitle": "BFS/DFS / 适用场景",
+          "relativePath": "cards/算法/bfs-dfs--9e8d93c7/02.md",
+          "splitReason": "heading_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "9e8d93c7-ae2c-4d7a-9a23-3446a2a22ba3#03",
+          "cardTitle": "BFS/DFS / 题目",
+          "relativePath": "cards/算法/bfs-dfs--9e8d93c7/03.md",
+          "splitReason": "heading_sections",
+          "warnings": []
+        }
+      ]
+    }
+  ]
+}

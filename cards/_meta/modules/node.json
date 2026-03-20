@@ -1,0 +1,1495 @@
+{
+  "generatedAt": "2026-03-20T09:00:14.452Z",
+  "inputPath": "output/notion-full.json",
+  "module": "node",
+  "moduleSlug": "node",
+  "sourceCount": 48,
+  "migratedCount": 47,
+  "skippedCount": 1,
+  "cardCount": 62,
+  "pages": [
+    {
+      "sourcePageId": "8702837f-9640-40d7-a0db-865b68230ef6",
+      "sourceTitle": "并行和并发的区别",
+      "sourceUrl": "https://www.notion.so/8702837f964040d7a0db865b68230ef6",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-01T07:22:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [
+        "expiring_image_assets"
+      ],
+      "relativePageDir": "cards/node/并行和并发的区别--8702837f",
+      "cards": [
+        {
+          "cardId": "8702837f-9640-40d7-a0db-865b68230ef6#01",
+          "cardTitle": "并行和并发的区别",
+          "relativePath": "cards/node/并行和并发的区别--8702837f/01.md",
+          "splitReason": "single_card",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        }
+      ]
+    },
+    {
+      "sourcePageId": "05f594e8-abc1-4446-899e-290f56874cd7",
+      "sourceTitle": "不同设备的换行符",
+      "sourceUrl": "https://www.notion.so/05f594e8abc14446899e290f56874cd7",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-10T06:39:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [
+        "table_rows_not_serialized"
+      ],
+      "relativePageDir": "cards/node/不同设备的换行符--05f594e8",
+      "cards": [
+        {
+          "cardId": "05f594e8-abc1-4446-899e-290f56874cd7#01",
+          "cardTitle": "不同设备的换行符",
+          "relativePath": "cards/node/不同设备的换行符--05f594e8/01.md",
+          "splitReason": "single_card",
+          "warnings": [
+            "table_rows_not_serialized"
+          ]
+        }
+      ]
+    },
+    {
+      "sourcePageId": "84f12cd5-8bdb-40fc-9a85-aa58ecf28a84",
+      "sourceTitle": "操作系统I/O模型的演进",
+      "sourceUrl": "https://www.notion.so/I-O-84f12cd58bdb40fc9a85aa58ecf28a84",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "medium",
+      "lastEditedAt": "2022-11-16T07:30:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 4,
+      "splitReasons": [
+        "single_toggle_wrapper > toggle_sections"
+      ],
+      "warnings": [
+        "expiring_image_assets"
+      ],
+      "relativePageDir": "cards/node/操作系统i-o模型的演进--84f12cd5",
+      "cards": [
+        {
+          "cardId": "84f12cd5-8bdb-40fc-9a85-aa58ecf28a84#01",
+          "cardTitle": "操作系统I/O模型的演进 / 操作系统I/O模型演进 / 同步阻塞",
+          "relativePath": "cards/node/操作系统i-o模型的演进--84f12cd5/01.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "84f12cd5-8bdb-40fc-9a85-aa58ecf28a84#02",
+          "cardTitle": "操作系统I/O模型的演进 / 操作系统I/O模型演进 / 同步非阻塞",
+          "relativePath": "cards/node/操作系统i-o模型的演进--84f12cd5/02.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "84f12cd5-8bdb-40fc-9a85-aa58ecf28a84#03",
+          "cardTitle": "操作系统I/O模型的演进 / 操作系统I/O模型演进 / 多路复用（multiplexing）",
+          "relativePath": "cards/node/操作系统i-o模型的演进--84f12cd5/03.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "84f12cd5-8bdb-40fc-9a85-aa58ecf28a84#04",
+          "cardTitle": "操作系统I/O模型的演进 / 操作系统I/O模型演进 / 异步IO模型：通过signal通知应用程序就绪，几乎不用",
+          "relativePath": "cards/node/操作系统i-o模型的演进--84f12cd5/04.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        }
+      ]
+    },
+    {
+      "sourcePageId": "ee3c7a4b-66d1-45c0-9b3a-d9498546026d",
+      "sourceTitle": "简单说一下koa与express的区别",
+      "sourceUrl": "https://www.notion.so/koa-express-ee3c7a4b66d145c09b3ad9498546026d",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-10T06:54:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 4,
+      "splitReasons": [
+        "single_toggle_wrapper > toggle_sections",
+        "single_toggle_wrapper > toggle_sections > toggle_sections"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/简单说一下koa与express的区别--ee3c7a4b",
+      "cards": [
+        {
+          "cardId": "ee3c7a4b-66d1-45c0-9b3a-d9498546026d#01",
+          "cardTitle": "简单说一下koa与express的区别 / koa与express对比 / handler处理方法",
+          "relativePath": "cards/node/简单说一下koa与express的区别--ee3c7a4b/01.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "ee3c7a4b-66d1-45c0-9b3a-d9498546026d#02",
+          "cardTitle": "简单说一下koa与express的区别 / koa与express对比 / 中间件执行机制 / koa",
+          "relativePath": "cards/node/简单说一下koa与express的区别--ee3c7a4b/02.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "ee3c7a4b-66d1-45c0-9b3a-d9498546026d#03",
+          "cardTitle": "简单说一下koa与express的区别 / koa与express对比 / 中间件执行机制 / express",
+          "relativePath": "cards/node/简单说一下koa与express的区别--ee3c7a4b/03.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "ee3c7a4b-66d1-45c0-9b3a-d9498546026d#04",
+          "cardTitle": "简单说一下koa与express的区别 / koa与express对比 / 响应机制",
+          "relativePath": "cards/node/简单说一下koa与express的区别--ee3c7a4b/04.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "3cd9578b-eefb-4786-a000-5c5b57462fd3",
+      "sourceTitle": "简述pipe的原理",
+      "sourceUrl": "https://www.notion.so/pipe-3cd9578beefb4786a0005c5b57462fd3",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-07T08:01:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/简述pipe的原理--3cd9578b",
+      "cards": [
+        {
+          "cardId": "3cd9578b-eefb-4786-a000-5c5b57462fd3#01",
+          "cardTitle": "简述pipe的原理",
+          "relativePath": "cards/node/简述pipe的原理--3cd9578b/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "23e03319-ef29-41b8-b839-0f7767898c70",
+      "sourceTitle": "进程守护",
+      "sourceUrl": "https://www.notion.so/23e03319ef2941b8b8390f7767898c70",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "medium",
+      "lastEditedAt": "2022-11-17T06:43:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 2,
+      "splitReasons": [
+        "single_toggle_wrapper > toggle_sections"
+      ],
+      "warnings": [
+        "expiring_image_assets"
+      ],
+      "relativePageDir": "cards/node/进程守护--23e03319",
+      "cards": [
+        {
+          "cardId": "23e03319-ef29-41b8-b839-0f7767898c70#01",
+          "cardTitle": "进程守护 / [进程守护](https://www.nodejs.red/#/nodejs/process-threads?id=%e5%ae%88%e6%8a%a4%e8%bf%9b%e7%a8%8b) / 基础：使用detached模式退出父进程",
+          "relativePath": "cards/node/进程守护--23e03319/01.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "23e03319-ef29-41b8-b839-0f7767898c70#02",
+          "cardTitle": "进程守护 / [进程守护](https://www.nodejs.red/#/nodejs/process-threads?id=%e5%ae%88%e6%8a%a4%e8%bf%9b%e7%a8%8b) / 进阶",
+          "relativePath": "cards/node/进程守护--23e03319/02.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        }
+      ]
+    },
+    {
+      "sourcePageId": "064b5878-cd4b-4b53-a1a7-341c311aa85d",
+      "sourceTitle": "请分析一下nodejs的setTimeOut为何不准时？",
+      "sourceUrl": "https://www.notion.so/nodejs-setTimeOut-064b5878cd4b4b53a1a7341c311aa85d",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-17T06:45:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/请分析一下nodejs的settimeout为何不准时--064b5878",
+      "cards": [
+        {
+          "cardId": "064b5878-cd4b-4b53-a1a7-341c311aa85d#01",
+          "cardTitle": "请分析一下nodejs的setTimeOut为何不准时？",
+          "relativePath": "cards/node/请分析一下nodejs的settimeout为何不准时--064b5878/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "de293a55-aa28-4993-b87a-719b440d9ea1",
+      "sourceTitle": "如何同步获取用户的输入？",
+      "sourceUrl": "https://www.notion.so/de293a55aa284993b87a719b440d9ea1",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "编程",
+      "importance": null,
+      "difficulty": null,
+      "lastEditedAt": "2022-11-08T06:40:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/如何同步获取用户的输入--de293a55",
+      "cards": [
+        {
+          "cardId": "de293a55-aa28-4993-b87a-719b440d9ea1#01",
+          "cardTitle": "如何同步获取用户的输入？",
+          "relativePath": "cards/node/如何同步获取用户的输入--de293a55/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "d6e7d97a-05b8-4e45-9dc3-030ff8ed8ebe",
+      "sourceTitle": "如何预防缓存失效导致的雪崩",
+      "sourceUrl": "https://www.notion.so/d6e7d97a05b84e459dc3030ff8ed8ebe",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "编程",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-03T07:59:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/如何预防缓存失效导致的雪崩--d6e7d97a",
+      "cards": [
+        {
+          "cardId": "d6e7d97a-05b8-4e45-9dc3-030ff8ed8ebe#01",
+          "cardTitle": "如何预防缓存失效导致的雪崩",
+          "relativePath": "cards/node/如何预防缓存失效导致的雪崩--d6e7d97a/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "d341b2b6-5b76-4c70-8fb6-ac453514de9c",
+      "sourceTitle": "如何在node中正确处理错误",
+      "sourceUrl": "https://www.notion.so/node-d341b2b65b764c708fb6ac453514de9c",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-10T06:48:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/如何在node中正确处理错误--d341b2b6",
+      "cards": [
+        {
+          "cardId": "d341b2b6-5b76-4c70-8fb6-ac453514de9c#01",
+          "cardTitle": "如何在node中正确处理错误",
+          "relativePath": "cards/node/如何在node中正确处理错误--d341b2b6/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "18ac1937-61d8-47f4-b643-425cf311e189",
+      "sourceTitle": "什么是孤儿进程",
+      "sourceUrl": "https://www.notion.so/18ac193761d847f4b643425cf311e189",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-03T08:26:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/什么是孤儿进程--18ac1937",
+      "cards": [
+        {
+          "cardId": "18ac1937-61d8-47f4-b643-425cf311e189#01",
+          "cardTitle": "什么是孤儿进程",
+          "relativePath": "cards/node/什么是孤儿进程--18ac1937/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "a31747c5-23fe-42be-8575-432db106fc13",
+      "sourceTitle": "什么是僵尸进程，如何清理？",
+      "sourceUrl": "https://www.notion.so/a31747c523fe42be8575432db106fc13",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-03T08:26:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/什么是僵尸进程-如何清理--a31747c5",
+      "cards": [
+        {
+          "cardId": "a31747c5-23fe-42be-8575-432db106fc13#01",
+          "cardTitle": "什么是僵尸进程，如何清理？",
+          "relativePath": "cards/node/什么是僵尸进程-如何清理--a31747c5/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "528acaf7-9fed-4943-a006-e15606247849",
+      "sourceTitle": "什么是ECONNRESET",
+      "sourceUrl": "https://www.notion.so/ECONNRESET-528acaf79fed4943a006e15606247849",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-08T07:50:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/什么是econnreset--528acaf7",
+      "cards": [
+        {
+          "cardId": "528acaf7-9fed-4943-a006-e15606247849#01",
+          "cardTitle": "什么是ECONNRESET",
+          "relativePath": "cards/node/什么是econnreset--528acaf7/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "08d5bbb3-edc5-48e0-847c-e6a2cb586b60",
+      "sourceTitle": "什么是process.nextTick()；与setTimeout(0)的区别",
+      "sourceUrl": "https://www.notion.so/process-nextTick-setTimeout-0-08d5bbb3edc548e0847ce6a2cb586b60",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "medium",
+      "lastEditedAt": "2022-11-03T08:05:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/什么是process-nexttick-与settimeout-0-的区别--08d5bbb3",
+      "cards": [
+        {
+          "cardId": "08d5bbb3-edc5-48e0-847c-e6a2cb586b60#01",
+          "cardTitle": "什么是process.nextTick()；与setTimeout(0)的区别",
+          "relativePath": "cards/node/什么是process-nexttick-与settimeout-0-的区别--08d5bbb3/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "3f25bd3e-c6db-4550-b74e-143fe536bde5",
+      "sourceTitle": "什么是socket hang up",
+      "sourceUrl": "https://www.notion.so/socket-hang-up-3f25bd3ec6db4550b74e143fe536bde5",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-08T07:51:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/什么是socket-hang-up--3f25bd3e",
+      "cards": [
+        {
+          "cardId": "3f25bd3e-c6db-4550-b74e-143fe536bde5#01",
+          "cardTitle": "什么是socket hang up",
+          "relativePath": "cards/node/什么是socket-hang-up--3f25bd3e/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "78807c6b-5a7c-44b8-abe4-11aa8d58ebe5",
+      "sourceTitle": "什么是Stream",
+      "sourceUrl": "https://www.notion.so/Stream-78807c6b5a7c44b8abe411aa8d58ebe5",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-07T07:56:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/什么是stream--78807c6b",
+      "cards": [
+        {
+          "cardId": "78807c6b-5a7c-44b8-abe4-11aa8d58ebe5#01",
+          "cardTitle": "什么是Stream",
+          "relativePath": "cards/node/什么是stream--78807c6b/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "281ac440-8455-4b77-82e0-fd2819a35fae",
+      "sourceTitle": "什么是TTY?",
+      "sourceUrl": "https://www.notion.so/TTY-281ac44084554b7782e0fd2819a35fae",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-10T06:38:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/什么是tty--281ac440",
+      "cards": [
+        {
+          "cardId": "281ac440-8455-4b77-82e0-fd2819a35fae#01",
+          "cardTitle": "什么是TTY?",
+          "relativePath": "cards/node/什么是tty--281ac440/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "a08d4b9e-553e-49fe-8ea5-dd145c3a357b",
+      "sourceTitle": "什么是worker thread? 场景是什么？",
+      "sourceUrl": "https://www.notion.so/worker-thread-a08d4b9e553e49fe8ea5dd145c3a357b",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-07T07:44:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/什么是worker-thread-场景是什么--a08d4b9e",
+      "cards": [
+        {
+          "cardId": "a08d4b9e-553e-49fe-8ea5-dd145c3a357b#01",
+          "cardTitle": "什么是worker thread? 场景是什么？",
+          "relativePath": "cards/node/什么是worker-thread-场景是什么--a08d4b9e/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "30126f9d-f860-4af2-a7be-19142cb778c1",
+      "sourceTitle": "事件循环与同步代码的关系",
+      "sourceUrl": "https://www.notion.so/30126f9df8604af2a7be19142cb778c1",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-16T07:28:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [
+        "expiring_image_assets"
+      ],
+      "relativePageDir": "cards/node/事件循环与同步代码的关系--30126f9d",
+      "cards": [
+        {
+          "cardId": "30126f9d-f860-4af2-a7be-19142cb778c1#01",
+          "cardTitle": "事件循环与同步代码的关系",
+          "relativePath": "cards/node/事件循环与同步代码的关系--30126f9d/01.md",
+          "splitReason": "single_card",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        }
+      ]
+    },
+    {
+      "sourcePageId": "ff33554d-d746-4a04-a589-b27ee71aec3e",
+      "sourceTitle": "手写一个console.log",
+      "sourceUrl": "https://www.notion.so/console-log-ff33554dd7464a04a589b27ee71aec3e",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "编程",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-08T06:35:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/手写一个console-log--ff33554d",
+      "cards": [
+        {
+          "cardId": "ff33554d-d746-4a04-a589-b27ee71aec3e#01",
+          "cardTitle": "手写一个console.log",
+          "relativePath": "cards/node/手写一个console-log--ff33554d/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "5bfa8662-f808-4d2e-9439-2ce09aec1622",
+      "sourceTitle": "手写http服务",
+      "sourceUrl": "https://www.notion.so/http-5bfa8662f8084d2e94392ce09aec1622",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "编程",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-08T07:50:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/手写http服务--5bfa8662",
+      "cards": [
+        {
+          "cardId": "5bfa8662-f808-4d2e-9439-2ce09aec1622#01",
+          "cardTitle": "手写http服务",
+          "relativePath": "cards/node/手写http服务--5bfa8662/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "65aafb7a-ae2a-4655-92e3-754f196a1827",
+      "sourceTitle": "手写koa的compose",
+      "sourceUrl": "https://www.notion.so/koa-compose-65aafb7aae2a465592e3754f196a1827",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "编程",
+      "importance": "1-nice to have",
+      "difficulty": "hard",
+      "lastEditedAt": "2022-11-17T06:54:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/手写koa的compose--65aafb7a",
+      "cards": [
+        {
+          "cardId": "65aafb7a-ae2a-4655-92e3-754f196a1827#01",
+          "cardTitle": "手写koa的compose",
+          "relativePath": "cards/node/手写koa的compose--65aafb7a/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "ac040407-238e-4320-9f26-56df68994264",
+      "sourceTitle": "手写util.promisify",
+      "sourceUrl": "https://www.notion.so/util-promisify-ac040407238e43209f2656df68994264",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "编程",
+      "importance": "2-normal",
+      "difficulty": "medium",
+      "lastEditedAt": "2022-11-03T07:18:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/手写util-promisify--ac040407",
+      "cards": [
+        {
+          "cardId": "ac040407-238e-4320-9f26-56df68994264#01",
+          "cardTitle": "手写util.promisify",
+          "relativePath": "cards/node/手写util-promisify--ac040407/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "2c45e026-08b6-4c6e-a5f6-aa68f802d036",
+      "sourceTitle": "说说Buffer的内存机制与分配原理",
+      "sourceUrl": "https://www.notion.so/Buffer-2c45e02608b64c6ea5f6aa68f802d036",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "medium",
+      "lastEditedAt": "2022-11-07T07:53:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/说说buffer的内存机制与分配原理--2c45e026",
+      "cards": [
+        {
+          "cardId": "2c45e026-08b6-4c6e-a5f6-aa68f802d036#01",
+          "cardTitle": "说说Buffer的内存机制与分配原理",
+          "relativePath": "cards/node/说说buffer的内存机制与分配原理--2c45e026/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "17a5eaf3-d310-47ad-9eaa-a785dc98a83d",
+      "sourceTitle": "说一下阻塞/异步等概念的区别",
+      "sourceUrl": "https://www.notion.so/17a5eaf3d31047ad9eaaa785dc98a83d",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-16T07:29:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/说一下阻塞-异步等概念的区别--17a5eaf3",
+      "cards": [
+        {
+          "cardId": "17a5eaf3-d310-47ad-9eaa-a785dc98a83d#01",
+          "cardTitle": "说一下阻塞/异步等概念的区别",
+          "relativePath": "cards/node/说一下阻塞-异步等概念的区别--17a5eaf3/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "0dc7fd92-671d-4598-9492-a1f8b1fa656e",
+      "sourceTitle": "说一下Stream的四种类型",
+      "sourceUrl": "https://www.notion.so/Stream-0dc7fd92671d45989492a1f8b1fa656e",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-07T08:04:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/说一下stream的四种类型--0dc7fd92",
+      "cards": [
+        {
+          "cardId": "0dc7fd92-671d-4598-9492-a1f8b1fa656e#01",
+          "cardTitle": "说一下Stream的四种类型",
+          "relativePath": "cards/node/说一下stream的四种类型--0dc7fd92/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "b694320c-eb17-45c9-a2f9-fbaecc6a0a36",
+      "sourceTitle": "说一下uncaughtexception和unhandledRejection",
+      "sourceUrl": "https://www.notion.so/uncaughtexception-unhandledRejection-b694320ceb1745c9a2f9fbaecc6a0a36",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-10T06:48:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/说一下uncaughtexception和unhandledrejection--b694320c",
+      "cards": [
+        {
+          "cardId": "b694320c-eb17-45c9-a2f9-fbaecc6a0a36#01",
+          "cardTitle": "说一下uncaughtexception和unhandledRejection",
+          "relativePath": "cards/node/说一下uncaughtexception和unhandledrejection--b694320c/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "45b15fc3-323e-44b6-8638-e32e1c676f22",
+      "sourceTitle": "用net模块手写简单的TCP客户端与服务端",
+      "sourceUrl": "https://www.notion.so/net-TCP-45b15fc3323e44b68638e32e1c676f22",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "编程",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-08T07:40:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 2,
+      "splitReasons": [
+        "toggle_sections"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/用net模块手写简单的tcp客户端与服务端--45b15fc3",
+      "cards": [
+        {
+          "cardId": "45b15fc3-323e-44b6-8638-e32e1c676f22#01",
+          "cardTitle": "用net模块手写简单的TCP客户端与服务端 / 服务端",
+          "relativePath": "cards/node/用net模块手写简单的tcp客户端与服务端--45b15fc3/01.md",
+          "splitReason": "toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "45b15fc3-323e-44b6-8638-e32e1c676f22#02",
+          "cardTitle": "用net模块手写简单的TCP客户端与服务端 / 客户端",
+          "relativePath": "cards/node/用net模块手写简单的tcp客户端与服务端--45b15fc3/02.md",
+          "splitReason": "toggle_sections",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "03fddb7b-3ce0-47b3-b4e3-87cc904a5165",
+      "sourceTitle": "用Stream从a.js复制内容到b.js",
+      "sourceUrl": "https://www.notion.so/Stream-a-js-b-js-03fddb7b3ce047b3b4e387cc904a5165",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "编程",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-07T07:57:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/用stream从a-js复制内容到b-js--03fddb7b",
+      "cards": [
+        {
+          "cardId": "03fddb7b-3ce0-47b3-b4e3-87cc904a5165#01",
+          "cardTitle": "用Stream从a.js复制内容到b.js",
+          "relativePath": "cards/node/用stream从a-js复制内容到b-js--03fddb7b/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "172e8dff-2cfd-4c82-acd6-0773115316eb",
+      "sourceTitle": "在koa与express中如何返回二进制文件？",
+      "sourceUrl": "https://www.notion.so/koa-express-172e8dff2cfd4c82acd60773115316eb",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-07T07:59:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/在koa与express中如何返回二进制文件--172e8dff",
+      "cards": [
+        {
+          "cardId": "172e8dff-2cfd-4c82-acd6-0773115316eb#01",
+          "cardTitle": "在koa与express中如何返回二进制文件？",
+          "relativePath": "cards/node/在koa与express中如何返回二进制文件--172e8dff/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "78075204-80c4-4a0d-8ec2-b202f005cbcb",
+      "sourceTitle": "Buffer是什么？有什么作用？",
+      "sourceUrl": "https://www.notion.so/Buffer-7807520480c44a0d8ec2b202f005cbcb",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-07T07:55:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/buffer是什么-有什么作用--78075204",
+      "cards": [
+        {
+          "cardId": "78075204-80c4-4a0d-8ec2-b202f005cbcb#01",
+          "cardTitle": "Buffer是什么？有什么作用？",
+          "relativePath": "cards/node/buffer是什么-有什么作用--78075204/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "b52e0752-2e60-4563-8bfa-1e6be330b36e",
+      "sourceTitle": "console.log是异步还是同步",
+      "sourceUrl": "https://www.notion.so/console-log-b52e07522e6045638bfa1e6be330b36e",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-08T06:34:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/console-log是异步还是同步--b52e0752",
+      "cards": [
+        {
+          "cardId": "b52e0752-2e60-4563-8bfa-1e6be330b36e#01",
+          "cardTitle": "console.log是异步还是同步",
+          "relativePath": "cards/node/console-log是异步还是同步--b52e0752/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "379fd91e-d033-4c57-aa31-bca34c480ee1",
+      "sourceTitle": "dns解析的两种办法",
+      "sourceUrl": "https://www.notion.so/dns-379fd91ed0334c57aa31bca34c480ee1",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-08T07:48:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/dns解析的两种办法--379fd91e",
+      "cards": [
+        {
+          "cardId": "379fd91e-d033-4c57-aa31-bca34c480ee1#01",
+          "cardTitle": "dns解析的两种办法",
+          "relativePath": "cards/node/dns解析的两种办法--379fd91e/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "91885abb-576f-4108-818b-bfd6b090646b",
+      "sourceTitle": "eventemitter是否同步？",
+      "sourceUrl": "https://www.notion.so/eventemitter-91885abb576f4108818bbfd6b090646b",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-03T08:02:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/eventemitter是否同步--91885abb",
+      "cards": [
+        {
+          "cardId": "91885abb-576f-4108-818b-bfd6b090646b#01",
+          "cardTitle": "eventemitter是否同步？",
+          "relativePath": "cards/node/eventemitter是否同步--91885abb/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "6b351b52-49d7-4379-a93c-5893354b8e37",
+      "sourceTitle": "exports, require等是如何成为全局变量的？",
+      "sourceUrl": "https://www.notion.so/exports-require-6b351b5249d74379a93c5893354b8e37",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-01T07:19:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/exports-require等是如何成为全局变量的--6b351b52",
+      "cards": [
+        {
+          "cardId": "6b351b52-49d7-4379-a93c-5893354b8e37#01",
+          "cardTitle": "exports, require等是如何成为全局变量的？",
+          "relativePath": "cards/node/exports-require等是如何成为全局变量的--6b351b52/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "a7894449-be1c-46fc-a3fe-f33c553f8afe",
+      "sourceTitle": "Node的错误类型",
+      "sourceUrl": "https://www.notion.so/Node-a7894449be1c46fca3fef33c553f8afe",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-10T06:47:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 4,
+      "splitReasons": [
+        "single_toggle_wrapper > toggle_sections"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/node的错误类型--a7894449",
+      "cards": [
+        {
+          "cardId": "a7894449-be1c-46fc-a3fe-f33c553f8afe#01",
+          "cardTitle": "Node的错误类型 / 错误类型 / JS errors",
+          "relativePath": "cards/node/node的错误类型--a7894449/01.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "a7894449-be1c-46fc-a3fe-f33c553f8afe#02",
+          "cardTitle": "Node的错误类型 / 错误类型 / system errors：操作系统触发",
+          "relativePath": "cards/node/node的错误类型--a7894449/02.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "a7894449-be1c-46fc-a3fe-f33c553f8afe#03",
+          "cardTitle": "Node的错误类型 / 错误类型 / user-specific errors",
+          "relativePath": "cards/node/node的错误类型--a7894449/03.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "a7894449-be1c-46fc-a3fe-f33c553f8afe#04",
+          "cardTitle": "Node的错误类型 / 错误类型 / assertion errors: assert模块触发",
+          "relativePath": "cards/node/node的错误类型--a7894449/04.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "69d3a47c-61fa-4c85-82b5-78c4c1464a83",
+      "sourceTitle": "Node的多进程是如何解决端口问题的？",
+      "sourceUrl": "https://www.notion.so/Node-69d3a47c61fa4c8582b578c4c1464a83",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-03T08:13:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 2,
+      "splitReasons": [
+        "heading_sections",
+        "heading_sections > single_toggle_wrapper"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/node的多进程是如何解决端口问题的--69d3a47c",
+      "cards": [
+        {
+          "cardId": "69d3a47c-61fa-4c85-82b5-78c4c1464a83#01",
+          "cardTitle": "Node的多进程是如何解决端口问题的？ / 两种思路",
+          "relativePath": "cards/node/node的多进程是如何解决端口问题的--69d3a47c/01.md",
+          "splitReason": "heading_sections",
+          "warnings": []
+        },
+        {
+          "cardId": "69d3a47c-61fa-4c85-82b5-78c4c1464a83#02",
+          "cardTitle": "Node的多进程是如何解决端口问题的？ / 方式 / 解决多进程监听同一端口的问题：[通过句柄（sendHandler) ](https://nodejs.org/dist/latest-v16.x/docs/api/child_process.html#subprocesssendmessage-sendhandle-options-callback)传输server对象。[[参考]](https://www.nodejs.red/#/nodejs/process-threads?id=nodejs%e5%a4%9a%e8%bf%9b%e7%a8%8b%e6%9e%b6%e6%9e%84%e6%a8%a1%e5%9e%8b)",
+          "relativePath": "cards/node/node的多进程是如何解决端口问题的--69d3a47c/02.md",
+          "splitReason": "heading_sections > single_toggle_wrapper",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "53ef80b2-f6b5-4a54-ae39-ad90aecf9095",
+      "sourceTitle": "Node的异步I/O原理",
+      "sourceUrl": "https://www.notion.so/Node-I-O-53ef80b2f6b54a54ae39ad90aecf9095",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "medium",
+      "lastEditedAt": "2022-11-16T07:30:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 4,
+      "splitReasons": [
+        "single_toggle_wrapper > toggle_sections"
+      ],
+      "warnings": [
+        "expiring_image_assets"
+      ],
+      "relativePageDir": "cards/node/node的异步i-o原理--53ef80b2",
+      "cards": [
+        {
+          "cardId": "53ef80b2-f6b5-4a54-ae39-ad90aecf9095#01",
+          "cardTitle": "Node的异步I/O原理 / 操作系统I/O模型演进 / 同步阻塞",
+          "relativePath": "cards/node/node的异步i-o原理--53ef80b2/01.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "53ef80b2-f6b5-4a54-ae39-ad90aecf9095#02",
+          "cardTitle": "Node的异步I/O原理 / 操作系统I/O模型演进 / 同步非阻塞",
+          "relativePath": "cards/node/node的异步i-o原理--53ef80b2/02.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "53ef80b2-f6b5-4a54-ae39-ad90aecf9095#03",
+          "cardTitle": "Node的异步I/O原理 / 操作系统I/O模型演进 / 多路复用（multiplexing）",
+          "relativePath": "cards/node/node的异步i-o原理--53ef80b2/03.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        },
+        {
+          "cardId": "53ef80b2-f6b5-4a54-ae39-ad90aecf9095#04",
+          "cardTitle": "Node的异步I/O原理 / 操作系统I/O模型演进 / 异步IO模型：通过signal通知应用程序就绪，几乎不用",
+          "relativePath": "cards/node/node的异步i-o原理--53ef80b2/04.md",
+          "splitReason": "single_toggle_wrapper > toggle_sections",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        }
+      ]
+    },
+    {
+      "sourcePageId": "d2f2d654-4195-4af8-b276-323d6bab0faf",
+      "sourceTitle": "Node多进程的两种模式",
+      "sourceUrl": "https://www.notion.so/Node-d2f2d65441954af8b276323d6bab0faf",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-03T08:10:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/node多进程的两种模式--d2f2d654",
+      "cards": [
+        {
+          "cardId": "d2f2d654-4195-4af8-b276-323d6bab0faf#01",
+          "cardTitle": "Node多进程的两种模式",
+          "relativePath": "cards/node/node多进程的两种模式--d2f2d654/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "ca49a978-4f6c-4d8d-adf3-c3b2e0472e76",
+      "sourceTitle": "Node多进程的目的",
+      "sourceUrl": "https://www.notion.so/Node-ca49a9784f6c4d8dadf3c3b2e0472e76",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-03T08:08:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/node多进程的目的--ca49a978",
+      "cards": [
+        {
+          "cardId": "ca49a978-4f6c-4d8d-adf3-c3b2e0472e76#01",
+          "cardTitle": "Node多进程的目的",
+          "relativePath": "cards/node/node多进程的目的--ca49a978/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "1decded1-991b-4d38-847f-0ec5b56ed9bf",
+      "sourceTitle": "Node多进程是如何通信的？",
+      "sourceUrl": "https://www.notion.so/Node-1decded1991b4d38847f0ec5b56ed9bf",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-03T08:25:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/node多进程是如何通信的--1decded1",
+      "cards": [
+        {
+          "cardId": "1decded1-991b-4d38-847f-0ec5b56ed9bf#01",
+          "cardTitle": "Node多进程是如何通信的？",
+          "relativePath": "cards/node/node多进程是如何通信的--1decded1/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "74910ac8-a9c9-4365-ba39-024b6fb19453",
+      "sourceTitle": "node事件循环的各个阶段",
+      "sourceUrl": "https://www.notion.so/node-74910ac8a9c94365ba39024b6fb19453",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "medium",
+      "lastEditedAt": "2023-02-12T02:42:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [
+        "expiring_image_assets"
+      ],
+      "relativePageDir": "cards/node/node事件循环的各个阶段--74910ac8",
+      "cards": [
+        {
+          "cardId": "74910ac8-a9c9-4365-ba39-024b6fb19453#01",
+          "cardTitle": "node事件循环的各个阶段",
+          "relativePath": "cards/node/node事件循环的各个阶段--74910ac8/01.md",
+          "splitReason": "single_card",
+          "warnings": [
+            "expiring_image_assets"
+          ]
+        }
+      ]
+    },
+    {
+      "sourcePageId": "85000063-61b5-4ea3-8a04-fcfc5fe3a1e4",
+      "sourceTitle": "NodeJS的优缺点",
+      "sourceUrl": "https://www.notion.so/NodeJS-8500006361b54ea38a04fcfc5fe3a1e4",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-01T07:13:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/nodejs的优缺点--85000063",
+      "cards": [
+        {
+          "cardId": "85000063-61b5-4ea3-8a04-fcfc5fe3a1e4#01",
+          "cardTitle": "NodeJS的优缺点",
+          "relativePath": "cards/node/nodejs的优缺点--85000063/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "9d0a3f1c-8a09-49eb-bd6d-25d3329c7619",
+      "sourceTitle": "NodeJS是单线程吗？",
+      "sourceUrl": "https://www.notion.so/NodeJS-9d0a3f1c8a0949ebbd6d25d3329c7619",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-03T08:06:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/nodejs是单线程吗--9d0a3f1c",
+      "cards": [
+        {
+          "cardId": "9d0a3f1c-8a09-49eb-bd6d-25d3329c7619#01",
+          "cardTitle": "NodeJS是单线程吗？",
+          "relativePath": "cards/node/nodejs是单线程吗--9d0a3f1c/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "4012325e-3f22-459d-aabc-26c38653f445",
+      "sourceTitle": "rpc的三种方法",
+      "sourceUrl": "https://www.notion.so/rpc-4012325e3f22459daabc26c38653f445",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-08T07:49:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/rpc的三种方法--4012325e",
+      "cards": [
+        {
+          "cardId": "4012325e-3f22-459d-aabc-26c38653f445#01",
+          "cardTitle": "rpc的三种方法",
+          "relativePath": "cards/node/rpc的三种方法--4012325e/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "6ed5ef0d-94c8-407a-b5a4-118cb6b5b1ab",
+      "sourceTitle": "set",
+      "sourceUrl": "https://www.notion.so/set-6ed5ef0d94c8407ab5a4118cb6b5b1ab",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": null,
+      "difficulty": null,
+      "lastEditedAt": "2022-11-16T07:28:00.000Z",
+      "status": "skipped",
+      "skipReason": "empty_or_placeholder_source",
+      "cardCount": 0,
+      "splitReasons": [],
+      "warnings": [],
+      "relativePageDir": null,
+      "cards": []
+    },
+    {
+      "sourcePageId": "8463b52f-3720-4f97-9ae7-399cb4d31e13",
+      "sourceTitle": "setTimeout和setImmediate哪个先执行？",
+      "sourceUrl": "https://www.notion.so/setTimeout-setImmediate-8463b52f37204f979ae7399cb4d31e13",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-16T07:28:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/settimeout和setimmediate哪个先执行--8463b52f",
+      "cards": [
+        {
+          "cardId": "8463b52f-3720-4f97-9ae7-399cb4d31e13#01",
+          "cardTitle": "setTimeout和setImmediate哪个先执行？",
+          "relativePath": "cards/node/settimeout和setimmediate哪个先执行--8463b52f/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "7e1ad934-dcbf-4109-9865-13afed898b54",
+      "sourceTitle": "StringDecoder和buf.toString()的区别",
+      "sourceUrl": "https://www.notion.so/StringDecoder-buf-toString-7e1ad934dcbf4109986513afed898b54",
+      "module": "node",
+      "moduleSlug": "node",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-11-07T07:54:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/node/stringdecoder和buf-tostring-的区别--7e1ad934",
+      "cards": [
+        {
+          "cardId": "7e1ad934-dcbf-4109-9865-13afed898b54#01",
+          "cardTitle": "StringDecoder和buf.toString()的区别",
+          "relativePath": "cards/node/stringdecoder和buf-tostring-的区别--7e1ad934/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    }
+  ]
+}

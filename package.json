@@ -12,7 +12,9 @@
     "build": "tsc -p tsconfig.json",
     "check": "tsc --noEmit -p tsconfig.json",
     "dev": "tsx src/index.ts",
-    "preview:anki": "tsx src/import-anki-preview.ts",
+    "migrate:cards": "tsx src/migrate-notion-cards.ts",
+    "migrate:todo": "tsx src/generate-migration-todo.ts",
+    "staging:anki": "tsx src/import-anki-staging.ts",
     "pull:notion": "tsx src/pull-notion-database.ts",
     "start": "node dist/index.js"
   },

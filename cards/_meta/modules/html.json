@@ -1,0 +1,208 @@
+{
+  "generatedAt": "2026-03-20T09:01:21.563Z",
+  "inputPath": "output/notion-full.json",
+  "module": "html",
+  "moduleSlug": "html",
+  "sourceCount": 7,
+  "migratedCount": 7,
+  "skippedCount": 0,
+  "cardCount": 7,
+  "pages": [
+    {
+      "sourcePageId": "6d03b28c-1211-4f33-8ed6-14eae5c4a761",
+      "sourceTitle": "常⽤的meta标签",
+      "sourceUrl": "https://www.notion.so/meta-6d03b28c12114f338ed614eae5c4a761",
+      "module": "html",
+      "moduleSlug": "html",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-12-29T07:31:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/html/常-的meta标签--6d03b28c",
+      "cards": [
+        {
+          "cardId": "6d03b28c-1211-4f33-8ed6-14eae5c4a761#01",
+          "cardTitle": "常⽤的meta标签",
+          "relativePath": "cards/html/常-的meta标签--6d03b28c/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "e8fddd00-80a8-4e82-8d68-90a9fc5d5ffa",
+      "sourceTitle": "行内元素，块元素与空元素",
+      "sourceUrl": "https://www.notion.so/e8fddd0080a84e828d6890a9fc5d5ffa",
+      "module": "html",
+      "moduleSlug": "html",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-12-29T07:44:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/html/行内元素-块元素与空元素--e8fddd00",
+      "cards": [
+        {
+          "cardId": "e8fddd00-80a8-4e82-8d68-90a9fc5d5ffa#01",
+          "cardTitle": "行内元素，块元素与空元素",
+          "relativePath": "cards/html/行内元素-块元素与空元素--e8fddd00/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "29a5c535-8cde-4d53-896d-94e430299e5d",
+      "sourceTitle": "HTML5有哪些新特性",
+      "sourceUrl": "https://www.notion.so/HTML5-29a5c5358cde4d53896d94e430299e5d",
+      "module": "html",
+      "moduleSlug": "html",
+      "knowledgeType": "记忆",
+      "importance": "3-important",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-12-29T07:37:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/html/html5有哪些新特性--29a5c535",
+      "cards": [
+        {
+          "cardId": "29a5c535-8cde-4d53-896d-94e430299e5d#01",
+          "cardTitle": "HTML5有哪些新特性",
+          "relativePath": "cards/html/html5有哪些新特性--29a5c535/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "72f9a0d6-146a-4028-982b-e3858b5fffc8",
+      "sourceTitle": "iframe有哪些优点与缺点",
+      "sourceUrl": "https://www.notion.so/iframe-72f9a0d6146a4028982be3858b5fffc8",
+      "module": "html",
+      "moduleSlug": "html",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-12-29T07:51:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/html/iframe有哪些优点与缺点--72f9a0d6",
+      "cards": [
+        {
+          "cardId": "72f9a0d6-146a-4028-982b-e3858b5fffc8#01",
+          "cardTitle": "iframe有哪些优点与缺点",
+          "relativePath": "cards/html/iframe有哪些优点与缺点--72f9a0d6/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "015411bb-7002-4a1f-a13b-a52174b284bd",
+      "sourceTitle": "img的srcset属性的作⽤",
+      "sourceUrl": "https://www.notion.so/img-srcset-015411bb70024a1fa13ba52174b284bd",
+      "module": "html",
+      "moduleSlug": "html",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-12-29T07:39:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/html/img的srcset属性的作--015411bb",
+      "cards": [
+        {
+          "cardId": "015411bb-7002-4a1f-a13b-a52174b284bd#01",
+          "cardTitle": "img的srcset属性的作⽤",
+          "relativePath": "cards/html/img的srcset属性的作--015411bb/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "64cefbd0-5f47-4192-b698-aed3ec5e05a6",
+      "sourceTitle": "label的使用方法",
+      "sourceUrl": "https://www.notion.so/label-64cefbd05f474192b698aed3ec5e05a6",
+      "module": "html",
+      "moduleSlug": "html",
+      "knowledgeType": "记忆",
+      "importance": "1-nice to have",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-12-29T07:53:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/html/label的使用方法--64cefbd0",
+      "cards": [
+        {
+          "cardId": "64cefbd0-5f47-4192-b698-aed3ec5e05a6#01",
+          "cardTitle": "label的使用方法",
+          "relativePath": "cards/html/label的使用方法--64cefbd0/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "sourcePageId": "309a0104-29ab-4ab1-9fac-f4a33337fb0a",
+      "sourceTitle": "src和href的区别",
+      "sourceUrl": "https://www.notion.so/src-href-309a010429ab4ab19facf4a33337fb0a",
+      "module": "html",
+      "moduleSlug": "html",
+      "knowledgeType": "记忆",
+      "importance": "2-normal",
+      "difficulty": "easy",
+      "lastEditedAt": "2022-12-29T07:30:00.000Z",
+      "status": "migrated",
+      "skipReason": null,
+      "cardCount": 1,
+      "splitReasons": [
+        "single_card"
+      ],
+      "warnings": [],
+      "relativePageDir": "cards/html/src和href的区别--309a0104",
+      "cards": [
+        {
+          "cardId": "309a0104-29ab-4ab1-9fac-f4a33337fb0a#01",
+          "cardTitle": "src和href的区别",
+          "relativePath": "cards/html/src和href的区别--309a0104/01.md",
+          "splitReason": "single_card",
+          "warnings": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5616 @@
+[
+  {
+    "noteId": 1774000895050,
+    "cardId": "i9d0e1f2-0000-4000-8000-000000000009#01",
+    "title": "单元测试、集成测试、E2E 测试区别",
+    "module": "测试",
+    "warnings": [],
+    "relativePath": "测试/单元-集成-E2E--i9d0e1f2/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895052,
+    "cardId": "k1f2g3h4-0000-4000-8000-000000000011#01",
+    "title": "前端如何 mock 网络请求",
+    "module": "测试",
+    "warnings": [],
+    "relativePath": "测试/mock-requests--k1f2g3h4/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895053,
+    "cardId": "j0e1f2g3-0000-4000-8000-000000000010#01",
+    "title": "Jest、Vitest、Playwright 适合什么",
+    "module": "测试",
+    "warnings": [],
+    "relativePath": "测试/Jest-Vitest-Playwright--j0e1f2g3/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895055,
+    "cardId": "df708192-7081-4293-8456-778899aabbcc#01",
+    "title": "发版后白屏率突然升高，第一时间怎么止损和定位",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/发版后白屏率暴增怎么处置--df708192/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895057,
+    "cardId": "ac4d5e6f-4d5e-4f60-8123-445566778899#01",
+    "title": "灰度发布、Feature Flag、A/B Test 有什么区别",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/灰度发布-feature-flag-ab-test区别--ac4d5e6f/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895059,
+    "cardId": "7f1c2d3e-1a2b-4c3d-8e9f-112233445566#01",
+    "title": "前端监控体系怎么设计，至少要覆盖哪些信号",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/前端监控体系--7f1c2d3e/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895061,
+    "cardId": "ce6f7081-6f70-4182-8345-66778899aabb#01",
+    "title": "前端静态资源版本治理与回滚怎么做",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/静态资源版本治理与回滚--ce6f7081/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895063,
+    "cardId": "9b3c4d5e-3c4d-4e5f-8012-334455667788#01",
+    "title": "前端线上报错如何借助 Source Map 回溯源码",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/线上报错如何结合source-map定位--9b3c4d5e/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895065,
+    "cardId": "c2dca8be-2df5-4c2a-9f19-33e3f5d9b1c6#01",
+    "title": "ESM 和 CJS 在 Node 与浏览器里的差异",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/esm-cjs--01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895067,
+    "cardId": "bd5e6f70-5e6f-4071-8234-5566778899aa#01",
+    "title": "HTML、接口、静态资源缓存应该怎么分层设计",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/html-接口-静态资源缓存分层--bd5e6f70/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895069,
+    "cardId": "a6d1c0f9-d3aa-4b6b-8d20-36cb9f0f7c5c#01",
+    "title": "Monorepo 和 pnpm workspace 的价值与代价",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/monorepo-pnpm--01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895071,
+    "cardId": "d5c76dd2-16c0-4ec6-9b73-8e2c7383910c#01",
+    "title": "package.json 中 main/module/exports/types/browser 有什么区别",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/package-fields--01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895072,
+    "cardId": "8a2b3c4d-2b3c-4d5e-9f01-223344556677#01",
+    "title": "RUM 和 Lighthouse 有什么区别，线上该看哪个",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/rum与lighthouse区别--8a2b3c4d/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895074,
+    "cardId": "84b7c350-5397-4182-bf43-95e8d8c3de91#01",
+    "title": "Source Map 的作用、线上风险与治理",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/source-map--01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895076,
+    "cardId": "9e42cfac-8c54-4f3f-bac9-5c7d3f26d1b2#01",
+    "title": "Tree Shaking 生效的前提是什么",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/tree-shaking--01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895078,
+    "cardId": "e1a71712-60d3-4d42-b4d1-ffa92d552a4e#01",
+    "title": "Vite 为什么比 webpack 冷启动更快",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/vite-quick-start--01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895080,
+    "cardId": "326c8f25-759b-4f1f-99d0-7f56a9e3d05a#01",
+    "title": "Vite、webpack、Rollup、esbuild、SWC、Babel 各自负责什么",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/build-roles--01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895085,
+    "cardId": "9699a3ca-34d0-48cd-bb01-9d4fef080fc1#01",
+    "title": "二分查找 / 关联leetcode",
+    "module": "算法",
+    "warnings": [],
+    "relativePath": "算法/二分查找--9699a3ca/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/9699a3ca34d048cdbb019d4fef080fc1"
+  },
+  {
+    "noteId": 1774000895088,
+    "cardId": "9699a3ca-34d0-48cd-bb01-9d4fef080fc1#03",
+    "title": "二分查找 / 解法 / 递归",
+    "module": "算法",
+    "warnings": [],
+    "relativePath": "算法/二分查找--9699a3ca/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/9699a3ca34d048cdbb019d4fef080fc1"
+  },
+  {
+    "noteId": 1774000895090,
+    "cardId": "9699a3ca-34d0-48cd-bb01-9d4fef080fc1#02",
+    "title": "二分查找 / 解法 / 非递归",
+    "module": "算法",
+    "warnings": [],
+    "relativePath": "算法/二分查找--9699a3ca/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/9699a3ca34d048cdbb019d4fef080fc1"
+  },
+  {
+    "noteId": 1774000895092,
+    "cardId": "ec5dddbe-86cb-4fd6-b9dc-255ace15c350#01",
+    "title": "双指针 / 适用场景",
+    "module": "算法",
+    "warnings": [],
+    "relativePath": "算法/双指针--ec5dddbe/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/ec5dddbe86cb4fd6b9dc255ace15c350"
+  },
+  {
+    "noteId": 1774000895095,
+    "cardId": "ec5dddbe-86cb-4fd6-b9dc-255ace15c350#02",
+    "title": "双指针 / 思路",
+    "module": "算法",
+    "warnings": [],
+    "relativePath": "算法/双指针--ec5dddbe/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/ec5dddbe86cb4fd6b9dc255ace15c350"
+  },
+  {
+    "noteId": 1774000895097,
+    "cardId": "ec5dddbe-86cb-4fd6-b9dc-255ace15c350#03",
+    "title": "双指针 / 相关题目",
+    "module": "算法",
+    "warnings": [],
+    "relativePath": "算法/双指针--ec5dddbe/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/ec5dddbe86cb4fd6b9dc255ace15c350"
+  },
+  {
+    "noteId": 1774000895099,
+    "cardId": "9e8d93c7-ae2c-4d7a-9a23-3446a2a22ba3#01",
+    "title": "BFS/DFS / 解题模版",
+    "module": "算法",
+    "warnings": [],
+    "relativePath": "算法/bfs-dfs--9e8d93c7/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/BFS-DFS-9e8d93c7ae2c4d7a9a233446a2a22ba3"
+  },
+  {
+    "noteId": 1774000895101,
+    "cardId": "9e8d93c7-ae2c-4d7a-9a23-3446a2a22ba3#02",
+    "title": "BFS/DFS / 适用场景",
+    "module": "算法",
+    "warnings": [],
+    "relativePath": "算法/bfs-dfs--9e8d93c7/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/BFS-DFS-9e8d93c7ae2c4d7a9a233446a2a22ba3"
+  },
+  {
+    "noteId": 1774000895103,
+    "cardId": "9e8d93c7-ae2c-4d7a-9a23-3446a2a22ba3#03",
+    "title": "BFS/DFS / 题目",
+    "module": "算法",
+    "warnings": [],
+    "relativePath": "算法/bfs-dfs--9e8d93c7/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/BFS-DFS-9e8d93c7ae2c4d7a9a233446a2a22ba3"
+  },
+  {
+    "noteId": 1774000895105,
+    "cardId": "9a968b8c-ebe6-4649-9e85-f9befdf9dd8b#01",
+    "title": "报文中的CRLF是什么？",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/报文中的crlf是什么--9a968b8c/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/CRLF-9a968b8cebe646499e85f9befdf9dd8b"
+  },
+  {
+    "noteId": 1774000895108,
+    "cardId": "2b3c4d5e-bbbb-4ccc-8ddd-222233334444#01",
+    "title": "并发请求同时 401 时，Token 刷新风暴怎么处理",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/token刷新风暴处理--2b3c4d5e/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895110,
+    "cardId": "2fb81beb-a10c-48db-b934-6f2401de5535#01",
+    "title": "常用的状态码",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/常用的状态码--2fb81beb/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/2fb81beba10c48dbb9346f2401de5535"
+  },
+  {
+    "noteId": 1774000895114,
+    "cardId": "14988ccf-8fe2-4574-ad03-1f52b36cb1fa#02",
+    "title": "从HTTP与浏览器的原理要如何优化网页性能？ / 衡量指标",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/从http与浏览器的原理要如何优化网页性能--14988ccf/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/HTTP-14988ccf8fe24574ad031f52b36cb1fa"
+  },
+  {
+    "noteId": 1774000895117,
+    "cardId": "14988ccf-8fe2-4574-ad03-1f52b36cb1fa#01",
+    "title": "从HTTP与浏览器的原理要如何优化网页性能？ / 页面加载的三大阶段",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/从http与浏览器的原理要如何优化网页性能--14988ccf/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/HTTP-14988ccf8fe24574ad031f52b36cb1fa"
+  },
+  {
+    "noteId": 1774000895118,
+    "cardId": "14988ccf-8fe2-4574-ad03-1f52b36cb1fa#03",
+    "title": "从HTTP与浏览器的原理要如何优化网页性能？ / 优化方向",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/从http与浏览器的原理要如何优化网页性能--14988ccf/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/HTTP-14988ccf8fe24574ad031f52b36cb1fa"
+  },
+  {
+    "noteId": 1774000895120,
+    "cardId": "99d4c31d-e75a-4f0f-a1f5-623712215416#01",
+    "title": "多线程相比单线程的好处与坏处",
+    "module": "网络/浏览器",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "网络-浏览器/多线程相比单线程的好处与坏处--99d4c31d/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/99d4c31de75a4f0fa1f5623712215416"
+  },
+  {
+    "noteId": 1774000895121,
+    "cardId": "0a97450b-1d79-47a9-84c7-7e964ca7ce89#01",
+    "title": "服务端如何设置cookie",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/服务端如何设置cookie--0a97450b/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/cookie-0a97450b1d7947a984c77e964ca7ce89"
+  },
+  {
+    "noteId": 1774000895123,
+    "cardId": "560bde95-76ce-4666-afdf-4d7c73ec9153#01",
+    "title": "加密的模式",
+    "module": "网络/浏览器",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "网络-浏览器/加密的模式--560bde95/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/560bde9576ce4666afdf4d7c73ec9153"
+  },
+  {
+    "noteId": 1774000895125,
+    "cardId": "a7ab6c2c-b521-4c2b-81e3-a8a0392f6783#01",
+    "title": "简述浏览器的演变历史",
+    "module": "网络/浏览器",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "网络-浏览器/简述浏览器的演变历史--a7ab6c2c/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/a7ab6c2cb5214c2b81e3a8a0392f6783"
+  },
+  {
+    "noteId": 1774000895126,
+    "cardId": "4f488130-0903-455d-9b22-d6a9a7d52e24#01",
+    "title": "简述浏览器对各类型资源的加载方式",
+    "module": "网络/浏览器",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "网络-浏览器/简述浏览器对各类型资源的加载方式--4f488130/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/4f4881300903455d9b22d6a9a7d52e24"
+  },
+  {
+    "noteId": 1774000895128,
+    "cardId": "ccdc3a3a-8146-43ff-a18d-859129e9dc6c#01",
+    "title": "简述文档加载时的相关BOM事件",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/简述文档加载时的相关bom事件--ccdc3a3a/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/BOM-ccdc3a3a814643ffa18d859129e9dc6c"
+  },
+  {
+    "noteId": 1774000895129,
+    "cardId": "10ec22cf-bfac-4d26-8e0d-0f44cd345e4d#01",
+    "title": "简述HTTP/3协议",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/简述http-3协议--10ec22cf/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/HTTP-3-10ec22cfbfac4d268e0d0f44cd345e4d"
+  },
+  {
+    "noteId": 1774000895130,
+    "cardId": "81f62422-147a-49f1-92ad-88cad843853a#01",
+    "title": "客户端是如何做缓存验证的？",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/客户端是如何做缓存验证的--81f62422/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/81f62422147a49f192ad88cad843853a"
+  },
+  {
+    "noteId": 1774000895131,
+    "cardId": "4295f02b-96aa-452c-ae69-8cf40751fc79#01",
+    "title": "客户端指定有效期的3种模式",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/客户端指定有效期的3种模式--4295f02b/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/3-4295f02b96aa452cae698cf40751fc79"
+  },
+  {
+    "noteId": 1774000895133,
+    "cardId": "df9071ec-af11-4c19-9a3e-100474422667#01",
+    "title": "列出常用的HTTP请求方法，其中哪些是幂等的？",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/列出常用的http请求方法-其中哪些是幂等的--df9071ec/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/HTTP-df9071ecaf114c199a3e100474422667"
+  },
+  {
+    "noteId": 1774000895134,
+    "cardId": "ded64cb1-691c-43a2-b561-a110f0def380#01",
+    "title": "浏览器缓存",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/浏览器缓存--ded64cb1/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/ded64cb1691c43a2b561a110f0def380"
+  },
+  {
+    "noteId": 1774000895135,
+    "cardId": "fd9ada22-60dc-4297-9bbb-9cb19c775cee#01",
+    "title": "路由控制的过程",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/路由控制的过程--fd9ada22/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/fd9ada2260dc42979bbb9cb19c775cee"
+  },
+  {
+    "noteId": 1774000895136,
+    "cardId": "976f9454-6809-44fc-98c5-b9355719d7c8#02",
+    "title": "描述TLS1.2 ECDHE握手过程 / 第二阶段",
+    "module": "网络/浏览器",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "网络-浏览器/描述tls1-2-ecdhe握手过程--976f9454/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/TLS1-2-ECDHE-976f9454680944fc98c5b9355719d7c8"
+  },
+  {
+    "noteId": 1774000895149,
+    "cardId": "976f9454-6809-44fc-98c5-b9355719d7c8#04",
+    "title": "描述TLS1.2 ECDHE握手过程 / 第三阶段：生成Master Secret",
+    "module": "网络/浏览器",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "网络-浏览器/描述tls1-2-ecdhe握手过程--976f9454/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/TLS1-2-ECDHE-976f9454680944fc98c5b9355719d7c8"
+  },
+  {
+    "noteId": 1774000895152,
+    "cardId": "976f9454-6809-44fc-98c5-b9355719d7c8#03",
+    "title": "描述TLS1.2 ECDHE握手过程 / 第三阶段：生成pre-master",
+    "module": "网络/浏览器",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "网络-浏览器/描述tls1-2-ecdhe握手过程--976f9454/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/TLS1-2-ECDHE-976f9454680944fc98c5b9355719d7c8"
+  },
+  {
+    "noteId": 1774000895154,
+    "cardId": "976f9454-6809-44fc-98c5-b9355719d7c8#05",
+    "title": "描述TLS1.2 ECDHE握手过程 / 第四阶段：**客户端验证**",
+    "module": "网络/浏览器",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "网络-浏览器/描述tls1-2-ecdhe握手过程--976f9454/05.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/TLS1-2-ECDHE-976f9454680944fc98c5b9355719d7c8"
+  },
+  {
+    "noteId": 1774000895156,
+    "cardId": "976f9454-6809-44fc-98c5-b9355719d7c8#06",
+    "title": "描述TLS1.2 ECDHE握手过程 / 第五阶段：服务端验证",
+    "module": "网络/浏览器",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "网络-浏览器/描述tls1-2-ecdhe握手过程--976f9454/06.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/TLS1-2-ECDHE-976f9454680944fc98c5b9355719d7c8"
+  },
+  {
+    "noteId": 1774000895158,
+    "cardId": "976f9454-6809-44fc-98c5-b9355719d7c8#01",
+    "title": "描述TLS1.2 ECDHE握手过程 / 第一阶段",
+    "module": "网络/浏览器",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "网络-浏览器/描述tls1-2-ecdhe握手过程--976f9454/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/TLS1-2-ECDHE-976f9454680944fc98c5b9355719d7c8"
+  },
+  {
+    "noteId": 1774000895160,
+    "cardId": "65fec727-0c28-42ae-ae9b-806df2824d8d#01",
+    "title": "如何确保通信的完整性",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/如何确保通信的完整性--65fec727/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/65fec7270c2842aeae9b806df2824d8d"
+  },
+  {
+    "noteId": 1774000895162,
+    "cardId": "098bcb41-dc7c-4633-aca8-20eaea06cd07#01",
+    "title": "什么是代理？有哪些分类？",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/什么是代理-有哪些分类--098bcb41/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/098bcb41dc7c4633aca820eaea06cd07"
+  },
+  {
+    "noteId": 1774000895164,
+    "cardId": "8fb1b495-184a-430c-9f47-e11ec0f9b6a6#01",
+    "title": "什么是第三方Cookie，如何限制？",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/什么是第三方cookie-如何限制--8fb1b495/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Cookie-8fb1b495184a430c9f47e11ec0f9b6a6"
+  },
+  {
+    "noteId": 1774000895166,
+    "cardId": "df6b1905-89bf-4957-9f18-cf4573308192#01",
+    "title": "什么是队头阻塞？怎么解决？",
+    "module": "网络/浏览器",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "网络-浏览器/什么是队头阻塞-怎么解决--df6b1905/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/df6b190589bf49579f18cf4573308192"
+  },
+  {
+    "noteId": 1774000895169,
+    "cardId": "bfeebbc0-1300-47cf-b76e-f49a0b5317ef#01",
+    "title": "什么是数字签名",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/什么是数字签名--bfeebbc0/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/bfeebbc0130047cfb76ef49a0b5317ef"
+  },
+  {
+    "noteId": 1774000895171,
+    "cardId": "40838df4-a83d-4693-952b-3c9f9c34b3ec#01",
+    "title": "什么是粘包",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/什么是粘包--40838df4/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/40838df4a83d4693952b3c9f9c34b3ec"
+  },
+  {
+    "noteId": 1774000895172,
+    "cardId": "c195342a-a9d9-47ae-8889-51af729fbfe1#01",
+    "title": "什么是重绘？",
+    "module": "网络/浏览器",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "网络-浏览器/什么是重绘--c195342a/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/c195342aa9d947ae888951af729fbfe1"
+  },
+  {
+    "noteId": 1774000895174,
+    "cardId": "7c3eb781-3d2e-494b-b4b8-d9c7bdecea28#01",
+    "title": "什么是重排？什么时候会触发重排？",
+    "module": "网络/浏览器",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "网络-浏览器/什么是重排-什么时候会触发重排--7c3eb781/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7c3eb7813d2e494bb4b8d9c7bdecea28"
+  },
+  {
+    "noteId": 1774000895176,
+    "cardId": "9eaef481-cd54-4d57-9773-9c420fb60648#01",
+    "title": "什么是Clickjaking，怎么防御",
+    "module": "网络/浏览器",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "网络-浏览器/什么是clickjaking-怎么防御--9eaef481/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Clickjaking-9eaef481cd544d5797739c420fb60648"
+  },
+  {
+    "noteId": 1774000895177,
+    "cardId": "e3a0cbf5-fafb-4218-beca-379dbf736a31#01",
+    "title": "什么是CSRF，怎么预防",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/什么是csrf-怎么预防--e3a0cbf5/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/CSRF-e3a0cbf5fafb4218beca379dbf736a31"
+  },
+  {
+    "noteId": 1774000895179,
+    "cardId": "c2122279-15c1-4e3f-8577-ca89e4141cae#01",
+    "title": "什么是IP地址的四个级别？",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/什么是ip地址的四个级别--c2122279/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/IP-c212227915c14e3f8577ca89e4141cae"
+  },
+  {
+    "noteId": 1774000895181,
+    "cardId": "1fe8c5b1-bf08-4097-a945-0be061929c44#01",
+    "title": "什么是Openssl",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/什么是openssl--1fe8c5b1/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Openssl-1fe8c5b1bf084097a9450be061929c44"
+  },
+  {
+    "noteId": 1774000895183,
+    "cardId": "1a44d8b9-f895-4278-a930-560fe705a566#01",
+    "title": "什么是Socket Hang Up",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/什么是socket-hang-up--1a44d8b9/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Socket-Hang-Up-1a44d8b9f8954278a930560fe705a566"
+  },
+  {
+    "noteId": 1774000895185,
+    "cardId": "4b78db0a-b500-4023-b00f-61e201fe4407#01",
+    "title": "什么是SQL注入，如何预防？",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/什么是sql注入-如何预防--4b78db0a/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/SQL-4b78db0ab5004023b00f61e201fe4407"
+  },
+  {
+    "noteId": 1774000895188,
+    "cardId": "8d054486-4daa-4607-a85a-43c4ddb372d8#01",
+    "title": "什么是SSL/TLS的密码套件？包含什么内容？",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/什么是ssl-tls的密码套件-包含什么内容--8d054486/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/SSL-TLS-8d0544864daa4607a85a43c4ddb372d8"
+  },
+  {
+    "noteId": 1774000895190,
+    "cardId": "996836b1-ad22-4d5a-abea-023f07899a65#01",
+    "title": "什么是SSL/TLS协议？包含哪些内容？",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/什么是ssl-tls协议-包含哪些内容--996836b1/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/SSL-TLS-996836b1ad224d5aabea023f07899a65"
+  },
+  {
+    "noteId": 1774000895192,
+    "cardId": "51acc755-ef06-4802-a057-b444ca186162#01",
+    "title": "什么是SYN Flood",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/什么是syn-flood--51acc755/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/SYN-Flood-51acc755ef064802a057b444ca186162"
+  },
+  {
+    "noteId": 1774000895194,
+    "cardId": "f52a3bff-20d1-4b0c-9cf3-4154a239d2c4#01",
+    "title": "什么是XSS，如何预防",
+    "module": "网络/浏览器",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "网络-浏览器/什么是xss-如何预防--f52a3bff/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/XSS-f52a3bff20d14b0c9cf34154a239d2c4"
+  },
+  {
+    "noteId": 1774000895195,
+    "cardId": "cf01b361-4624-4826-a57c-f0acd12ab18d#01",
+    "title": "什么subnet mask吗？作用是什么？",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/什么subnet-mask吗-作用是什么--cf01b361/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/subnet-mask-cf01b36146244826a57cf0acd12ab18d"
+  },
+  {
+    "noteId": 1774000895197,
+    "cardId": "28aa9035-cc4a-4c7d-a43e-387d8e32f8e3#01",
+    "title": "说一说CDN",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/说一说cdn--28aa9035/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/CDN-28aa9035cc4a4c7da43e387d8e32f8e3"
+  },
+  {
+    "noteId": 1774000895199,
+    "cardId": "f8f99186-a6d6-44c5-b152-7a6ada2bc6eb#01",
+    "title": "说一说TLS1.3与1.2的区别",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/说一说tls1-3与1-2的区别--f8f99186/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/TLS1-3-1-2-f8f99186a6d644c5b1527a6ada2bc6eb"
+  },
+  {
+    "noteId": 1774000895201,
+    "cardId": "5986ee59-aa75-4628-a3d8-b53fdb724f18#01",
+    "title": "说一下进程与线程的区别",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/说一下进程与线程的区别--5986ee59/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/5986ee59aa754628a3d8b53fdb724f18"
+  },
+  {
+    "noteId": 1774000895204,
+    "cardId": "8d31ccf1-1bbe-4730-a58d-10e723bca8eb#01",
+    "title": "说一下什么是DDos，怎么预防？",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/说一下什么是ddos-怎么预防--8d31ccf1/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/DDos-8d31ccf11bbe4730a58d10e723bca8eb"
+  },
+  {
+    "noteId": 1774000895206,
+    "cardId": "b3df9abd-9847-4a4d-93c6-a7635b3e7cf9#01",
+    "title": "说一下DOM树构建的流程？",
+    "module": "网络/浏览器",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "网络-浏览器/说一下dom树构建的流程--b3df9abd/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/DOM-b3df9abd98474a4d93c6a7635b3e7cf9"
+  },
+  {
+    "noteId": 1774000895208,
+    "cardId": "e4841860-3551-459e-911c-089448caff98#01",
+    "title": "网络安全的本质",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/网络安全的本质--e4841860/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/e48418603551459e911c089448caff98"
+  },
+  {
+    "noteId": 1774000895210,
+    "cardId": "0c921672-8272-45e5-95d9-2d8338d394f1#01",
+    "title": "为什么多进程架构中，有时候一个标签页崩溃也会影响别的标签？",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/为什么多进程架构中-有时候一个标签页崩溃也会影响别的标签--0c921672/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/0c921672827245e595d92d8338d394f1"
+  },
+  {
+    "noteId": 1774000895211,
+    "cardId": "dadbe2e8-94cb-40f8-add7-1484950070e5#01",
+    "title": "为什么需要解决公钥信任问题？如何解决？",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/为什么需要解决公钥信任问题-如何解决--dadbe2e8/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/dadbe2e894cb40f8add71484950070e5"
+  },
+  {
+    "noteId": 1774000895213,
+    "cardId": "c56879c7-bb83-424c-af45-1706fca17174#01",
+    "title": "为什么要构建DOM树？",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/为什么要构建dom树--c56879c7/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/DOM-c56879c7bb83424caf451706fca17174"
+  },
+  {
+    "noteId": 1774000895215,
+    "cardId": "f9e01e7c-adeb-4dd1-9da7-ade045076226#01",
+    "title": "为什么translate相比于用JS修改元素位置有更好的性能？",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/为什么translate相比于用js修改元素位置有更好的性能--f9e01e7c/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/translate-JS-f9e01e7cadeb4dd19da7ade045076226"
+  },
+  {
+    "noteId": 1774000895217,
+    "cardId": "4ee64e94-df42-4fb7-aa3c-4975e46cae89#01",
+    "title": "详述浏览器的渲染流水线",
+    "module": "网络/浏览器",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "网络-浏览器/详述浏览器的渲染流水线--4ee64e94/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/4ee64e94df424fb7aa3c4975e46cae89"
+  },
+  {
+    "noteId": 1774000895218,
+    "cardId": "c29f23ed-1f50-4d79-a1aa-f84c32ffb082#01",
+    "title": "页面从输入URL到展现发生了什么 / **从浏览器接收url到开启网络请求线程**",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/页面从输入url到展现发生了什么--c29f23ed/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/URL-c29f23ed1f504d79a1aaf84c32ffb082"
+  },
+  {
+    "noteId": 1774000895219,
+    "cardId": "c29f23ed-1f50-4d79-a1aa-f84c32ffb082#02",
+    "title": "页面从输入URL到展现发生了什么 / **开启网络线程到发出一个完整的http请求**",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/页面从输入url到展现发生了什么--c29f23ed/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/URL-c29f23ed1f504d79a1aaf84c32ffb082"
+  },
+  {
+    "noteId": 1774000895220,
+    "cardId": "c29f23ed-1f50-4d79-a1aa-f84c32ffb082#03",
+    "title": "页面从输入URL到展现发生了什么 / 从服务器接收到请求到应对后台接受到请求",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/页面从输入url到展现发生了什么--c29f23ed/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/URL-c29f23ed1f504d79a1aaf84c32ffb082"
+  },
+  {
+    "noteId": 1774000895221,
+    "cardId": "c29f23ed-1f50-4d79-a1aa-f84c32ffb082#04",
+    "title": "页面从输入URL到展现发生了什么 / 浏览器收到HTTP后的解析流程",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/页面从输入url到展现发生了什么--c29f23ed/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/URL-c29f23ed1f504d79a1aaf84c32ffb082"
+  },
+  {
+    "noteId": 1774000895222,
+    "cardId": "c29f23ed-1f50-4d79-a1aa-f84c32ffb082#05",
+    "title": "页面从输入URL到展现发生了什么 / JS引擎解析过程",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/页面从输入url到展现发生了什么--c29f23ed/05.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/URL-c29f23ed1f504d79a1aaf84c32ffb082"
+  },
+  {
+    "noteId": 1774000895223,
+    "cardId": "cb77a1b7-7a3c-4610-8e93-352534979317#01",
+    "title": "在分层阶段，什么元素会被创建位独立的一层",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/在分层阶段-什么元素会被创建位独立的一层--cb77a1b7/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/cb77a1b77a3c46108e93352534979317"
+  },
+  {
+    "noteId": 1774000895224,
+    "cardId": "73caadb3-18b8-46d3-8f13-85aaa2adbfe6#01",
+    "title": "重定向的过程与场景",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/重定向的过程与场景--73caadb3/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/73caadb318b846d38f1385aaa2adbfe6"
+  },
+  {
+    "noteId": 1774000895226,
+    "cardId": "1a2b3c4d-aaaa-4bbb-8ccc-111122223333#01",
+    "title": "Access Token 和 Refresh Token 应该怎么分工设计",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/access-token与refresh-token设计--1a2b3c4d/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895228,
+    "cardId": "a1b2c3d4-56e7-48f0-8e9c-1d2b3f4a5c6d#01",
+    "title": "cookie 的 SameSite、HttpOnly、Secure 选项作用",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/samesite-httponly-secure作用--a1b2c3d4/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895229,
+    "cardId": "5f1a3c2f-3d37-4b7b-bf6a-4e3f80b2a0c9#01",
+    "title": "cookie/localStorage/sessionStorage/IndexedDB 的适用场景",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/cookie-localStorage等存储的区别--5f1a3c2f/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895230,
+    "cardId": "b2c3d4e5-67f8-4d90-a98b-2d3c4e5f6a7b#01",
+    "title": "CORS 预检的触发条件与 credentials 处理",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/cors-preflight-credentials--b2c3d4e5/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895231,
+    "cardId": "e6f7g8h9-0abc-4def-9012-3f4g5h6i7j8k#01",
+    "title": "CSP 如何控制资源加载来防 XSS",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/csp降低xss风险--e6f7g8h9/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895232,
+    "cardId": "1ffc10e3-fe56-4378-9e89-03f0065aa0e4#01",
+    "title": "DNS的解析过程",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/dns的解析过程--1ffc10e3/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/DNS-1ffc10e3fe5643789e8903f0065aa0e4"
+  },
+  {
+    "noteId": 1774000895234,
+    "cardId": "ed0c3c6b-5220-49b2-a872-4ec0ba25accb#01",
+    "title": "DNS服务器的层级",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/dns服务器的层级--ed0c3c6b/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/DNS-ed0c3c6b522049b2a8724ec0ba25accb"
+  },
+  {
+    "noteId": 1774000895235,
+    "cardId": "08d62059-2dd6-4345-817d-a64767cbe97e#01",
+    "title": "DNS记录格式",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/dns记录格式--08d62059/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/DNS-08d620592dd64345817da64767cbe97e"
+  },
+  {
+    "noteId": 1774000895236,
+    "cardId": "7407ab71-8ab8-4796-994c-c3c7d84b136c#01",
+    "title": "HTTP2有哪些特点？",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/http2有哪些特点--7407ab71/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/HTTP2-7407ab718ab84796994cc3c7d84b136c"
+  },
+  {
+    "noteId": 1774000895238,
+    "cardId": "4f1a1f9a-5e3c-4f64-85c2-031633378415#01",
+    "title": "HTTP报文有哪些数据类型？是如何协商的？",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/http报文有哪些数据类型-是如何协商的--4f1a1f9a/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/HTTP-4f1a1f9a5e3c4f6485c2031633378415"
+  },
+  {
+    "noteId": 1774000895239,
+    "cardId": "f310ad5a-c0be-4cd4-a1cf-692066a047c8#01",
+    "title": "HTTP的连接管理机制",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/http的连接管理机制--f310ad5a/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/HTTP-f310ad5ac0be4cd4a1cf692066a047c8"
+  },
+  {
+    "noteId": 1774000895240,
+    "cardId": "11cbd6dd-0710-4968-9cce-6f50c1be4356#01",
+    "title": "HTTP如何传输大文件？",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/http如何传输大文件--11cbd6dd/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/HTTP-11cbd6dd071049689cce6f50c1be4356"
+  },
+  {
+    "noteId": 1774000895241,
+    "cardId": "d4aa25ab-0b55-4f68-942b-a2d52d97b8bb#01",
+    "title": "HTTPS 网络架构与 TLS 隧道",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/https的网络架构--d4aa25ab/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/HTTPS-d4aa25ab0b554f68942ba2d52d97b8bb"
+  },
+  {
+    "noteId": 1774000895242,
+    "cardId": "ba2c8342-70c6-4693-9c0c-1ffff72b71f2#01",
+    "title": "HTTPS可以做哪些优化",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/https可以做哪些优化--ba2c8342/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/HTTPS-ba2c834270c646939c0c1ffff72b71f2"
+  },
+  {
+    "noteId": 1774000895243,
+    "cardId": "d5e6f7g8-9abc-4def-b012-3f4e5f6a7b8c#01",
+    "title": "OAuth2 授权码 grant 的前端关注点",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/oauth2-授权码流程--d5e6f7g8/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895244,
+    "cardId": "153f217d-2f66-4368-b86c-82c92be7a513#01",
+    "title": "OSI的5层与7层网络",
+    "module": "网络/浏览器",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "网络-浏览器/osi的5层与7层网络--153f217d/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/OSI-5-7-153f217d2f664368b86c82c92be7a513"
+  },
+  {
+    "noteId": 1774000895245,
+    "cardId": "3c4d5e6f-cccc-4ddd-8eee-333344445555#01",
+    "title": "RBAC、ABAC 和前端权限控制边界是什么",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/rbac-abac与前端权限边界--3c4d5e6f/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895247,
+    "cardId": "g8h9i0j1-2abc-4def-1234-5h6i7j8k9l0m#01",
+    "title": "Service Worker 的能力与限制",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/service-worker能力边界--g8h9i0j1/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895249,
+    "cardId": "c4d5e6f7-8899-4aab-bccd-3e4f5f6a7b8c#01",
+    "title": "Session/Cookie 对比 JWT：何时选哪种",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/session-cookie与jwt对比--c4d5e6f7/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895256,
+    "cardId": "f7g8h9i0-1abc-4def-0123-4g5h6i7j8k9l#01",
+    "title": "Subresource Integrity (SRI) 的作用与使用场景",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/sri场景--f7g8h9i0/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895258,
+    "cardId": "977ab656-3c58-4866-a493-f1f80cce24e8#01",
+    "title": "TCP 报文头必看字段",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/tcp有哪些重要的报文头--977ab656/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/TCP-977ab6563c584866a493f1f80cce24e8"
+  },
+  {
+    "noteId": 1774000895261,
+    "cardId": "2969399b-2db6-4034-8cb7-2309d7935f2c#01",
+    "title": "TCP 三次握手的顺序与目的",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/tcp的三次握手--2969399b/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/TCP-2969399b2db640348cb72309d7935f2c"
+  },
+  {
+    "noteId": 1774000895262,
+    "cardId": "5b7de066-b0a0-450f-9513-6ee924a0aed1#01",
+    "title": "TCP 四次挥手的顺序与理由",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/tcp的四次挥手--5b7de066/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/TCP-5b7de066b0a0450f95136ee924a0aed1"
+  },
+  {
+    "noteId": 1774000895263,
+    "cardId": "2517a17e-5930-42cf-aabb-5c008af68e2c#01",
+    "title": "TCP有哪些手段确保数据的正确性",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/tcp有哪些手段确保数据的正确性--2517a17e/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/TCP-2517a17e593042cfaabb5c008af68e2c"
+  },
+  {
+    "noteId": 1774000895264,
+    "cardId": "bbaf22b7-13cc-4fae-a737-6d9866dfc194#01",
+    "title": "UPD的特点",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/upd的特点--bbaf22b7/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/UPD-bbaf22b713cc4faea7376d9866dfc194"
+  },
+  {
+    "noteId": 1774000895265,
+    "cardId": "6db6a635-e01b-4caf-b9c6-ecc8f27a8743#01",
+    "title": "URI的格式",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/uri的格式--6db6a635/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/URI-6db6a635e01b4cafb9c6ecc8f27a8743"
+  },
+  {
+    "noteId": 1774000895266,
+    "cardId": "h9i0j1k2-3abc-4def-2345-6i7j8k9l0m1n#01",
+    "title": "WebSocket 与 Server-Sent Events 的选型建议",
+    "module": "网络/浏览器",
+    "warnings": [],
+    "relativePath": "网络-浏览器/websocket-sse选型--h9i0j1k2/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895267,
+    "cardId": "b2c3d4e5-0000-4000-8000-000000000002#01",
+    "title": "白屏、首屏、可交互时间怎么理解",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/白屏-首屏-可交互--b2c3d4e5/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895269,
+    "cardId": "c3d4e5f6-0000-4000-8000-000000000003#01",
+    "title": "白屏问题怎么排查",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/白屏排查--c3d4e5f6/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895270,
+    "cardId": "ed3597a0-fbac-41bd-82b7-99de58f36167#01",
+    "title": "常用的性能指标 / 常用的指标[[web.dev](https://web.dev/user-centric-performance-metrics/)]",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/常用的性能指标--ed3597a0/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/ed3597a0fbac41bd82b799de58f36167"
+  },
+  {
+    "noteId": 1774000895271,
+    "cardId": "3bfe8990-b338-4e69-872c-8abbd4640c44#06",
+    "title": "从交互层面说说性能优化的方法 / 交互阶段 / ⁉️题目：如何渲染几万条数据并不卡住界面",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从交互层面说说性能优化的方法--3bfe8990/06.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/3bfe8990b3384e69872c8abbd4640c44"
+  },
+  {
+    "noteId": 1774000895272,
+    "cardId": "3bfe8990-b338-4e69-872c-8abbd4640c44#04",
+    "title": "从交互层面说说性能优化的方法 / 交互阶段 / 避免布局抖动",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从交互层面说说性能优化的方法--3bfe8990/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/3bfe8990b3384e69872c8abbd4640c44"
+  },
+  {
+    "noteId": 1774000895273,
+    "cardId": "3bfe8990-b338-4e69-872c-8abbd4640c44#03",
+    "title": "从交互层面说说性能优化的方法 / 交互阶段 / 避免强制同步布局 / 不正常的情况",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从交互层面说说性能优化的方法--3bfe8990/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/3bfe8990b3384e69872c8abbd4640c44"
+  },
+  {
+    "noteId": 1774000895274,
+    "cardId": "3bfe8990-b338-4e69-872c-8abbd4640c44#02",
+    "title": "从交互层面说说性能优化的方法 / 交互阶段 / 避免强制同步布局 / 正常情况下，重排重绘都是在另外的任务中异步完成的，这样做是为了避免当前的任务占用太长...",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从交互层面说说性能优化的方法--3bfe8990/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/3bfe8990b3384e69872c8abbd4640c44"
+  },
+  {
+    "noteId": 1774000895276,
+    "cardId": "3bfe8990-b338-4e69-872c-8abbd4640c44#01",
+    "title": "从交互层面说说性能优化的方法 / 交互阶段 / 减少 JavaScript 脚本执行时间",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从交互层面说说性能优化的方法--3bfe8990/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/3bfe8990b3384e69872c8abbd4640c44"
+  },
+  {
+    "noteId": 1774000895277,
+    "cardId": "3bfe8990-b338-4e69-872c-8abbd4640c44#05",
+    "title": "从交互层面说说性能优化的方法 / 交互阶段 / 使用CSS动画替代JS动画，利用[分层原理](/ec45f2bca5e4446a80...",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从交互层面说说性能优化的方法--3bfe8990/05.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/3bfe8990b3384e69872c8abbd4640c44"
+  },
+  {
+    "noteId": 1774000895278,
+    "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#15",
+    "title": "从网络层面说下性能优化的方法 / 网络层面 / 缓存 / 尽可能用CDN",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/15.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103"
+  },
+  {
+    "noteId": 1774000895279,
+    "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#14",
+    "title": "从网络层面说下性能优化的方法 / 网络层面 / 缓存 / 可以使用 Memcache、Redis、Varnish 等专门的缓存服务，把计算的中...",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/14.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103"
+  },
+  {
+    "noteId": 1774000895280,
+    "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#19",
+    "title": "从网络层面说下性能优化的方法 / 网络层面 / 缓存 / 使用其他缓存",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/19.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103"
+  },
+  {
+    "noteId": 1774000895281,
+    "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#16",
+    "title": "从网络层面说下性能优化的方法 / 网络层面 / 缓存 / 使用web storage",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/16.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103"
+  },
+  {
+    "noteId": 1774000895283,
+    "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#18",
+    "title": "从网络层面说下性能优化的方法 / 网络层面 / 缓存 / 正确设置缓存头",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/18.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103"
+  },
+  {
+    "noteId": 1774000895284,
+    "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#17",
+    "title": "从网络层面说下性能优化的方法 / 网络层面 / 缓存 / DNS 预解析",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/17.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103"
+  },
+  {
+    "noteId": 1774000895285,
+    "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#12",
+    "title": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的大小",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/12.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103"
+  },
+  {
+    "noteId": 1774000895286,
+    "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#09",
+    "title": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / **lazy-load / 把真实的地址放在data-src",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/09.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103"
+  },
+  {
+    "noteId": 1774000895287,
+    "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#11",
+    "title": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / **lazy-load / 每次滚动的时候，计算图片是否已经移入视窗，如果已经进入就加载 / 获取元素离视窗顶端距离",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/11.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103"
+  },
+  {
+    "noteId": 1774000895289,
+    "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#10",
+    "title": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / **lazy-load / 每次滚动的时候，计算图片是否已经移入视窗，如果已经进入就加载 / 计算视窗高度：window.innerHeight",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/10.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103"
+  },
+  {
+    "noteId": 1774000895290,
+    "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#07",
+    "title": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / 对于 CSS，如果不是在构建页面之前加载的，则可以添加媒体取消阻止显现的标志",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/07.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103"
+  },
+  {
+    "noteId": 1774000895291,
+    "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#06",
+    "title": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / 如果 JavaScript 代码没有 DOM 或者 CSSOM 的操作，使用`asy...",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/06.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103"
+  },
+  {
+    "noteId": 1774000895292,
+    "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#05",
+    "title": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / 使用内联",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/05.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103"
+  },
+  {
+    "noteId": 1774000895293,
+    "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#08",
+    "title": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / 资源合并：类似sprite",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/08.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103"
+  },
+  {
+    "noteId": 1774000895294,
+    "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#13",
+    "title": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少RTT次数",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/13.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103"
+  },
+  {
+    "noteId": 1774000895295,
+    "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#02",
+    "title": "从网络层面说下性能优化的方法 / 网络层面 / 开源 / 对于 HTTP 协议一定要启用长连接",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103"
+  },
+  {
+    "noteId": 1774000895296,
+    "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#01",
+    "title": "从网络层面说下性能优化的方法 / 网络层面 / 开源 / 我们应该选用高性能的 Web 服务器，最佳选择当然就是 Nginx/OpenRest...",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103"
+  },
+  {
+    "noteId": 1774000895297,
+    "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#03",
+    "title": "从网络层面说下性能优化的方法 / 网络层面 / 开源 / 在现代操作系统上都已经支持 TCP 的新特性“TCP Fast Open”",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103"
+  },
+  {
+    "noteId": 1774000895299,
+    "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#04",
+    "title": "从网络层面说下性能优化的方法 / 网络层面 / 开源 / HTTP/2：尽可能使用",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103"
+  },
+  {
+    "noteId": 1774000895300,
+    "cardId": "0dbfa53e-2b28-4d96-abea-10b74614d4ce#05",
+    "title": "度量工具 / 度量工具 / 可编程性能上报方案",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/度量工具--0dbfa53e/05.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/0dbfa53e2b284d96abea10b74614d4ce"
+  },
+  {
+    "noteId": 1774000895301,
+    "cardId": "0dbfa53e-2b28-4d96-abea-10b74614d4ce#04",
+    "title": "度量工具 / 度量工具 / 可视化方案 / LightHouse：直接给出评分和建议",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/度量工具--0dbfa53e/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/0dbfa53e2b284d96abea10b74614d4ce"
+  },
+  {
+    "noteId": 1774000895302,
+    "cardId": "0dbfa53e-2b28-4d96-abea-10b74614d4ce#02",
+    "title": "度量工具 / 度量工具 / 可视化方案 / Performance / 概览面板",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/度量工具--0dbfa53e/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/0dbfa53e2b284d96abea10b74614d4ce"
+  },
+  {
+    "noteId": 1774000895303,
+    "cardId": "0dbfa53e-2b28-4d96-abea-10b74614d4ce#01",
+    "title": "度量工具 / 度量工具 / 可视化方案 / Performance / 使用 Performance 工具时，为了规避其它 Chrome 插件对页面的性能影...",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/度量工具--0dbfa53e/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/0dbfa53e2b284d96abea10b74614d4ce"
+  },
+  {
+    "noteId": 1774000895304,
+    "cardId": "0dbfa53e-2b28-4d96-abea-10b74614d4ce#03",
+    "title": "度量工具 / 度量工具 / 可视化方案 / Performance / 挖掘瓶颈：查看Main的火焰图和饼状图",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/度量工具--0dbfa53e/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/0dbfa53e2b284d96abea10b74614d4ce"
+  },
+  {
+    "noteId": 1774000895305,
+    "cardId": "cb60eab9-baa0-4b23-9a83-1c45ab33a4a1#01",
+    "title": "多久的延时会对用户体验产生影响",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/多久的延时会对用户体验产生影响--cb60eab9/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/cb60eab9baa04b239a831c45ab33a4a1"
+  },
+  {
+    "noteId": 1774000895306,
+    "cardId": "3759c904-6027-48c0-adaa-534232416434#01",
+    "title": "简单说说RAIL模型",
+    "module": "性能优化",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "性能优化/简单说说rail模型--3759c904/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/RAIL-3759c904602748c0adaa534232416434"
+  },
+  {
+    "noteId": 1774000895307,
+    "cardId": "aa0c5f7a-56eb-4c77-b5d4-9ef4cd01e4a9#01",
+    "title": "如何设置性能优化目标 / 建立性能优化意识",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/如何设置性能优化目标--aa0c5f7a/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/aa0c5f7a56eb4c77b5d49ef4cd01e4a9"
+  },
+  {
+    "noteId": 1774000895309,
+    "cardId": "aa0c5f7a-56eb-4c77-b5d4-9ef4cd01e4a9#04",
+    "title": "如何设置性能优化目标 / 设置目标：比竞争对手快20% / 建立性能仪表板，并且在CI中加入各种工具，让每一次构建都可以在仪表板上看到成效",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/如何设置性能优化目标--aa0c5f7a/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/aa0c5f7a56eb4c77b5d49ef4cd01e4a9"
+  },
+  {
+    "noteId": 1774000895311,
+    "cardId": "aa0c5f7a-56eb-4c77-b5d4-9ef4cd01e4a9#03",
+    "title": "如何设置性能优化目标 / 设置目标：比竞争对手快20% / 建立性能指标，以及性能预算",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/如何设置性能优化目标--aa0c5f7a/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/aa0c5f7a56eb4c77b5d49ef4cd01e4a9"
+  },
+  {
+    "noteId": 1774000895312,
+    "cardId": "aa0c5f7a-56eb-4c77-b5d4-9ef4cd01e4a9#02",
+    "title": "如何设置性能优化目标 / 设置目标：比竞争对手快20% / 先评估主要竞争对手的性能表现",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/如何设置性能优化目标--aa0c5f7a/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/aa0c5f7a56eb4c77b5d49ef4cd01e4a9"
+  },
+  {
+    "noteId": 1774000895324,
+    "cardId": "f5b6cf47-c1c2-4034-92fd-d10d760f0ace#01",
+    "title": "性能指标类型 / 度量指标类型 / **基数度量标准**（ Quantity-based metrics ）主要是用来衡...",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/性能指标类型--f5b6cf47/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/f5b6cf47c1c2403492fdd10d760f0ace"
+  },
+  {
+    "noteId": 1774000895325,
+    "cardId": "f5b6cf47-c1c2-4034-92fd-d10d760f0ace#02",
+    "title": "性能指标类型 / 度量指标类型 / **里程碑度量标准**（Milestone metrics ）指的是项目在加载过程中...",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/性能指标类型--f5b6cf47/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/f5b6cf47c1c2403492fdd10d760f0ace"
+  },
+  {
+    "noteId": 1774000895327,
+    "cardId": "f5b6cf47-c1c2-4034-92fd-d10d760f0ace#03",
+    "title": "性能指标类型 / 度量指标类型 / **渲染度量标准**（ Rendering metrics ）**是用来预估页面内容...",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/性能指标类型--f5b6cf47/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/f5b6cf47c1c2403492fdd10d760f0ace"
+  },
+  {
+    "noteId": 1774000895328,
+    "cardId": "f5b6cf47-c1c2-4034-92fd-d10d760f0ace#04",
+    "title": "性能指标类型 / 度量指标类型 / **自定义度量标准**（ Custom metrics ） 是用来衡量项目的特定自定...",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/性能指标类型--f5b6cf47/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/f5b6cf47c1c2403492fdd10d760f0ace"
+  },
+  {
+    "noteId": 1774000895329,
+    "cardId": "e5f6a7b8-0000-4000-8000-000000000005#01",
+    "title": "页面渲染卡顿、掉帧怎么排查",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/渲染卡顿排查--e5f6a7b8/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895332,
+    "cardId": "d4e5f6a7-0000-4000-8000-000000000004#01",
+    "title": "长列表优化有哪些方案，怎么取舍",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/长列表优化--d4e5f6a7/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895334,
+    "cardId": "h8c9d0e1-0000-4000-8000-000000000008#01",
+    "title": "content-visibility 和 contain 做什么",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/content-visibility--h8c9d0e1/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895336,
+    "cardId": "a1b2c3d4-0000-4000-8000-000000000001#01",
+    "title": "Core Web Vitals：LCP/CLS/INP/FCP/TTFB 说明",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/LCP-CLS-INP-FCP-TTFB--a1b2c3d4/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895337,
+    "cardId": "f6a7b8c9-0000-4000-8000-000000000006#01",
+    "title": "preload、prefetch、preconnect 区别",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/preload-prefetch-preconnect--f6a7b8c9/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895338,
+    "cardId": "g7b8c9d0-0000-4000-8000-000000000007#01",
+    "title": "requestIdleCallback 适合做什么，有何局限",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/requestIdleCallback--g7b8c9d0/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895339,
+    "cardId": "c799f968-25e5-4de2-8ef1-eaf7d7a852b5#01",
+    "title": "常见的CSS布局单位",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/常见的css布局单位--c799f968/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/CSS-c799f96825e54de28ef1eaf7d7a852b5"
+  },
+  {
+    "noteId": 1774000895341,
+    "cardId": "c3ddc797-d3fb-4874-a22e-1a1937aad344#01",
+    "title": "代码预处理器的背景与核心功能 / [诞生原因](https",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/代码预处理器的背景与核心功能--c3ddc797/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/c3ddc797d3fb4874a22e1a1937aad344"
+  },
+  {
+    "noteId": 1774000895342,
+    "cardId": "c3ddc797-d3fb-4874-a22e-1a1937aad344#03",
+    "title": "代码预处理器的背景与核心功能 / 主要功能 / [代码混合（ mixins）](https",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/代码预处理器的背景与核心功能--c3ddc797/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/c3ddc797d3fb4874a22e1a1937aad344"
+  },
+  {
+    "noteId": 1774000895343,
+    "cardId": "c3ddc797-d3fb-4874-a22e-1a1937aad344#02",
+    "title": "代码预处理器的背景与核心功能 / 主要功能 / 变量（variables）",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/代码预处理器的背景与核心功能--c3ddc797/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/c3ddc797d3fb4874a22e1a1937aad344"
+  },
+  {
+    "noteId": 1774000895344,
+    "cardId": "c3ddc797-d3fb-4874-a22e-1a1937aad344#05",
+    "title": "代码预处理器的背景与核心功能 / 主要功能 / 代码模块化 (Modules)",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/代码预处理器的背景与核心功能--c3ddc797/05.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/c3ddc797d3fb4874a22e1a1937aad344"
+  },
+  {
+    "noteId": 1774000895345,
+    "cardId": "c3ddc797-d3fb-4874-a22e-1a1937aad344#04",
+    "title": "代码预处理器的背景与核心功能 / 主要功能 / 嵌套（nested rules）",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/代码预处理器的背景与核心功能--c3ddc797/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/c3ddc797d3fb4874a22e1a1937aad344"
+  },
+  {
+    "noteId": 1774000895346,
+    "cardId": "f72ede02-b604-4e47-ae33-f94e1c7e2051#01",
+    "title": "分别说说水平与垂直居中的办法 / Centering / horizontally",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/分别说说水平与垂直居中的办法--f72ede02/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/f72ede02b6044e47ae33f94e1c7e2051"
+  },
+  {
+    "noteId": 1774000895348,
+    "cardId": "f72ede02-b604-4e47-ae33-f94e1c7e2051#02",
+    "title": "分别说说水平与垂直居中的办法 / Centering / vertically",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/分别说说水平与垂直居中的办法--f72ede02/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/f72ede02b6044e47ae33f94e1c7e2051"
+  },
+  {
+    "noteId": 1774000895349,
+    "cardId": "ba0befc3-d64d-4ab9-9072-12d7985a4b4c#01",
+    "title": "简单说说bem",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/简单说说bem--ba0befc3/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/bem-ba0befc3d64d4ab9907212d7985a4b4c"
+  },
+  {
+    "noteId": 1774000895350,
+    "cardId": "330ce890-06c0-4563-bf97-a5798c52cf29#01",
+    "title": "简述CSS的历史",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/简述css的历史--330ce890/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/CSS-330ce89006c04563bf97a5798c52cf29"
+  },
+  {
+    "noteId": 1774000895351,
+    "cardId": "32ab4b64-207c-46a6-b758-3fc4c5970348#01",
+    "title": "可替换元素",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/可替换元素--32ab4b64/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/32ab4b64207c46a6b7583fc4c5970348"
+  },
+  {
+    "noteId": 1774000895352,
+    "cardId": "69d7091f-8535-40c7-b807-d9d530bcf730#01",
+    "title": "可以继承的属性",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/可以继承的属性--69d7091f/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/69d7091f853540c7b807d9d530bcf730"
+  },
+  {
+    "noteId": 1774000895353,
+    "cardId": "65d40b02-b33e-442c-907b-e92189fb584c#01",
+    "title": "媒体查询的语法",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/媒体查询的语法--65d40b02/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/65d40b02b33e442c907be92189fb584c"
+  },
+  {
+    "noteId": 1774000895360,
+    "cardId": "097c825f-0461-4dd7-a963-733f49809a80#01",
+    "title": "如何强制修改属性的继承关系",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/如何强制修改属性的继承关系--097c825f/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/097c825f04614dd7a963733f49809a80"
+  },
+  {
+    "noteId": 1774000895375,
+    "cardId": "22881b65-406a-4d27-a1e8-b8303bc8a0ad#02",
+    "title": "什么是BFC，如何创建以及有何作用 / [BFC](https://juejin.im/post/5c98be1d6fb9a070e82c1d1d#heading-14)：块级上下文，特殊的容器，内容物不受外部影响 / 如何创建",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/什么是bfc-如何创建以及有何作用--22881b65/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/BFC-22881b65406a4d27a1e8b8303bc8a0ad"
+  },
+  {
+    "noteId": 1774000895380,
+    "cardId": "22881b65-406a-4d27-a1e8-b8303bc8a0ad#01",
+    "title": "什么是BFC，如何创建以及有何作用 / [BFC](https://juejin.im/post/5c98be1d6fb9a070e82c1d1d#heading-14)：块级上下文，特殊的容器，内容物不受外部影响 / 特点",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/什么是bfc-如何创建以及有何作用--22881b65/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/BFC-22881b65406a4d27a1e8b8303bc8a0ad"
+  },
+  {
+    "noteId": 1774000895382,
+    "cardId": "22881b65-406a-4d27-a1e8-b8303bc8a0ad#05",
+    "title": "什么是BFC，如何创建以及有何作用 / [BFC](https://juejin.im/post/5c98be1d6fb9a070e82c1d1d#heading-14)：块级上下文，特殊的容器，内容物不受外部影响 / 作用 / **使用BFC来防止文字环绕**：让文字变为BFC",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/什么是bfc-如何创建以及有何作用--22881b65/05.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/BFC-22881b65406a4d27a1e8b8303bc8a0ad"
+  },
+  {
+    "noteId": 1774000895384,
+    "cardId": "22881b65-406a-4d27-a1e8-b8303bc8a0ad#04",
+    "title": "什么是BFC，如何创建以及有何作用 / [BFC](https://juejin.im/post/5c98be1d6fb9a070e82c1d1d#heading-14)：块级上下文，特殊的容器，内容物不受外部影响 / 作用 / **使用BFC来清除浮动**",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/什么是bfc-如何创建以及有何作用--22881b65/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/BFC-22881b65406a4d27a1e8b8303bc8a0ad"
+  },
+  {
+    "noteId": 1774000895387,
+    "cardId": "22881b65-406a-4d27-a1e8-b8303bc8a0ad#03",
+    "title": "什么是BFC，如何创建以及有何作用 / [BFC](https://juejin.im/post/5c98be1d6fb9a070e82c1d1d#heading-14)：块级上下文，特殊的容器，内容物不受外部影响 / 作用 / **阻止垂直外边距折叠（让两个重叠的元素分属不同的BFC容器内，BFC外容器的mar...",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/什么是bfc-如何创建以及有何作用--22881b65/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/BFC-22881b65406a4d27a1e8b8303bc8a0ad"
+  },
+  {
+    "noteId": 1774000895388,
+    "cardId": "22881b65-406a-4d27-a1e8-b8303bc8a0ad#06",
+    "title": "什么是BFC，如何创建以及有何作用 / [BFC](https://juejin.im/post/5c98be1d6fb9a070e82c1d1d#heading-14)：块级上下文，特殊的容器，内容物不受外部影响 / 作用 / 使用BFC来实现多栏布局",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/什么是bfc-如何创建以及有何作用--22881b65/06.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/BFC-22881b65406a4d27a1e8b8303bc8a0ad"
+  },
+  {
+    "noteId": 1774000895389,
+    "cardId": "f29be1b0-70ba-4eab-b5e4-bfab937f5189#01",
+    "title": "什么是margin重叠问题？如何解决？",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/什么是margin重叠问题-如何解决--f29be1b0/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/margin-f29be1b070ba4eabb5e4bfab937f5189"
+  },
+  {
+    "noteId": 1774000895391,
+    "cardId": "f9f8bfcc-7697-467f-ac3b-9e5a5ee895f8#01",
+    "title": "什么是requestAnimationframe",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/什么是requestanimationframe--f9f8bfcc/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/requestAnimationframe-f9f8bfcc7697467fac3b9e5a5ee895f8"
+  },
+  {
+    "noteId": 1774000895392,
+    "cardId": "9af58565-f7d3-4084-b54c-4cc518d36f76#02",
+    "title": "实现常见的两栏布局 / 两栏：左定宽，右自由拉伸 / 浮动+宽度auto",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/实现常见的两栏布局--9af58565/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/9af58565f7d34084b54c4cc518d36f76"
+  },
+  {
+    "noteId": 1774000895393,
+    "cardId": "9af58565-f7d3-4084-b54c-4cc518d36f76#03",
+    "title": "实现常见的两栏布局 / 两栏：左定宽，右自由拉伸 / 浮动+BFC",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/实现常见的两栏布局--9af58565/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/9af58565f7d34084b54c4cc518d36f76"
+  },
+  {
+    "noteId": 1774000895395,
+    "cardId": "9af58565-f7d3-4084-b54c-4cc518d36f76#04",
+    "title": "实现常见的两栏布局 / 两栏：左定宽，右自由拉伸 / 绝对定位",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/实现常见的两栏布局--9af58565/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/9af58565f7d34084b54c4cc518d36f76"
+  },
+  {
+    "noteId": 1774000895396,
+    "cardId": "9af58565-f7d3-4084-b54c-4cc518d36f76#01",
+    "title": "实现常见的两栏布局 / 两栏：左定宽，右自由拉伸 / flex",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/实现常见的两栏布局--9af58565/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/9af58565f7d34084b54c4cc518d36f76"
+  },
+  {
+    "noteId": 1774000895397,
+    "cardId": "e1fb3230-d0e8-4fe1-a328-c44ad9436a9e#01",
+    "title": "实现常见的三栏布局 / 常见方案回顾",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/实现常见的三栏布局--e1fb3230/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/e1fb3230d0e84fe1a328c44ad9436a9e"
+  },
+  {
+    "noteId": 1774000895402,
+    "cardId": "e1fb3230-d0e8-4fe1-a328-c44ad9436a9e#03",
+    "title": "实现常见的三栏布局 / 三栏：**左右两栏宽度固定，中间自适应的布局** / 利用浮动：左右浮动，中间一栏必须放到最后",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/实现常见的三栏布局--e1fb3230/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/e1fb3230d0e84fe1a328c44ad9436a9e"
+  },
+  {
+    "noteId": 1774000895411,
+    "cardId": "e1fb3230-d0e8-4fe1-a328-c44ad9436a9e#04",
+    "title": "实现常见的三栏布局 / 三栏：**左右两栏宽度固定，中间自适应的布局** / 圣杯",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/实现常见的三栏布局--e1fb3230/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/e1fb3230d0e84fe1a328c44ad9436a9e"
+  },
+  {
+    "noteId": 1774000895413,
+    "cardId": "e1fb3230-d0e8-4fe1-a328-c44ad9436a9e#05",
+    "title": "实现常见的三栏布局 / 三栏：**左右两栏宽度固定，中间自适应的布局** / 双飞翼：和圣杯非常类似",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/实现常见的三栏布局--e1fb3230/05.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/e1fb3230d0e84fe1a328c44ad9436a9e"
+  },
+  {
+    "noteId": 1774000895414,
+    "cardId": "e1fb3230-d0e8-4fe1-a328-c44ad9436a9e#02",
+    "title": "实现常见的三栏布局 / 三栏：**左右两栏宽度固定，中间自适应的布局** / flex",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/实现常见的三栏布局--e1fb3230/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/e1fb3230d0e84fe1a328c44ad9436a9e"
+  },
+  {
+    "noteId": 1774000895416,
+    "cardId": "bfb4244b-8de6-4c43-860e-28030874a755#01",
+    "title": "实现一个三角形",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/实现一个三角形--bfb4244b/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/bfb4244b8de64c43860e28030874a755"
+  },
+  {
+    "noteId": 1774000895418,
+    "cardId": "3f22a78e-2c8f-41ec-b497-ab04de737107#01",
+    "title": "实现一个扇形",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/实现一个扇形--3f22a78e/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/3f22a78e2c8f41ecb497ab04de737107"
+  },
+  {
+    "noteId": 1774000895419,
+    "cardId": "4fe5cda4-8cc8-4e97-b1ea-0855e149c84c#01",
+    "title": "实现一个随着父元素缩放的正方形",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/实现一个随着父元素缩放的正方形--4fe5cda4/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/4fe5cda48cc84e97b1ea0855e149c84c"
+  },
+  {
+    "noteId": 1774000895421,
+    "cardId": "f71af20a-8a3f-4e17-9f2d-f43c7048c910#01",
+    "title": "说说常见的transform",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/说说常见的transform--f71af20a/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/transform-f71af20a8a3f4e179f2df43c7048c910"
+  },
+  {
+    "noteId": 1774000895422,
+    "cardId": "9f64c512-daf1-4ed4-86b2-b369b542bfde#01",
+    "title": "说说全屏滚动和视差滚动的思路",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/说说全屏滚动和视差滚动的思路--9f64c512/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/9f64c512daf14ed486b2b369b542bfde"
+  },
+  {
+    "noteId": 1774000895423,
+    "cardId": "67a38cc6-c512-4d35-8c32-1e36b6ce5f8b#01",
+    "title": "说说文本换行",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/说说文本换行--67a38cc6/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/67a38cc6c5124d358c321e36b6ce5f8b"
+  },
+  {
+    "noteId": 1774000895427,
+    "cardId": "ef8b2428-beb0-4ac4-ace0-3778a0113ecc#04",
+    "title": "说说flex / **[Flexbox](https://www.notion.so/mcmichael/Flex-55117d92fcd241d4aadb969e2f7db57e)****：任何一个容器都可以指定为Flex布局** / 容器属性 / **align-items**",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/说说flex--ef8b2428/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/flex-ef8b2428beb04ac4ace03778a0113ecc"
+  },
+  {
+    "noteId": 1774000895429,
+    "cardId": "ef8b2428-beb0-4ac4-ace0-3778a0113ecc#03",
+    "title": "说说flex / **[Flexbox](https://www.notion.so/mcmichael/Flex-55117d92fcd241d4aadb969e2f7db57e)****：任何一个容器都可以指定为Flex布局** / 容器属性 / **flex-flow",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/说说flex--ef8b2428/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/flex-ef8b2428beb04ac4ace03778a0113ecc"
+  },
+  {
+    "noteId": 1774000895430,
+    "cardId": "ef8b2428-beb0-4ac4-ace0-3778a0113ecc#02",
+    "title": "说说flex / **[Flexbox](https://www.notion.so/mcmichael/Flex-55117d92fcd241d4aadb969e2f7db57e)****：任何一个容器都可以指定为Flex布局** / 容器属性 / **flex-wrap**",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/说说flex--ef8b2428/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/flex-ef8b2428beb04ac4ace03778a0113ecc"
+  },
+  {
+    "noteId": 1774000895432,
+    "cardId": "ef8b2428-beb0-4ac4-ace0-3778a0113ecc#05",
+    "title": "说说flex / **[Flexbox](https://www.notion.so/mcmichael/Flex-55117d92fcd241d4aadb969e2f7db57e)****：任何一个容器都可以指定为Flex布局** / 容器属性 / align-content",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/说说flex--ef8b2428/05.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/flex-ef8b2428beb04ac4ace03778a0113ecc"
+  },
+  {
+    "noteId": 1774000895433,
+    "cardId": "ef8b2428-beb0-4ac4-ace0-3778a0113ecc#07",
+    "title": "说说flex / **[Flexbox](https://www.notion.so/mcmichael/Flex-55117d92fcd241d4aadb969e2f7db57e)****：任何一个容器都可以指定为Flex布局** / Properties apply to **each item** / **align-self**",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/说说flex--ef8b2428/07.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/flex-ef8b2428beb04ac4ace03778a0113ecc"
+  },
+  {
+    "noteId": 1774000895434,
+    "cardId": "ef8b2428-beb0-4ac4-ace0-3778a0113ecc#09",
+    "title": "说说flex / **[Flexbox](https://www.notion.so/mcmichael/Flex-55117d92fcd241d4aadb969e2f7db57e)****：任何一个容器都可以指定为Flex布局** / Properties apply to **each item** / **flex-basis",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/说说flex--ef8b2428/09.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/flex-ef8b2428beb04ac4ace03778a0113ecc"
+  },
+  {
+    "noteId": 1774000895436,
+    "cardId": "ef8b2428-beb0-4ac4-ace0-3778a0113ecc#08",
+    "title": "说说flex / **[Flexbox](https://www.notion.so/mcmichael/Flex-55117d92fcd241d4aadb969e2f7db57e)****：任何一个容器都可以指定为Flex布局** / Properties apply to **each item** / **Grow or shrink**",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/说说flex--ef8b2428/08.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/flex-ef8b2428beb04ac4ace03778a0113ecc"
+  },
+  {
+    "noteId": 1774000895438,
+    "cardId": "ef8b2428-beb0-4ac4-ace0-3778a0113ecc#06",
+    "title": "说说flex / **[Flexbox](https://www.notion.so/mcmichael/Flex-55117d92fcd241d4aadb969e2f7db57e)****：任何一个容器都可以指定为Flex布局** / Properties apply to **each item** / **order**",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/说说flex--ef8b2428/06.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/flex-ef8b2428beb04ac4ace03778a0113ecc"
+  },
+  {
+    "noteId": 1774000895440,
+    "cardId": "ef8b2428-beb0-4ac4-ace0-3778a0113ecc#10",
+    "title": "说说flex / **[Flexbox](https://www.notion.so/mcmichael/Flex-55117d92fcd241d4aadb969e2f7db57e)****：任何一个容器都可以指定为Flex布局** / Properties apply to **each item** / flex",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/说说flex--ef8b2428/10.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/flex-ef8b2428beb04ac4ace03778a0113ecc"
+  },
+  {
+    "noteId": 1774000895441,
+    "cardId": "ef8b2428-beb0-4ac4-ace0-3778a0113ecc#01",
+    "title": "说说flex / Flex 容器与方向控制",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/说说flex--ef8b2428/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/flex-ef8b2428beb04ac4ace03778a0113ecc"
+  },
+  {
+    "noteId": 1774000895443,
+    "cardId": "f7602541-718a-4c1b-b05b-de52559581a5#01",
+    "title": "说一说float，以及与position的关系",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/说一说float-以及与position的关系--f7602541/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/float-position-f7602541718a4c1bb05bde52559581a5"
+  },
+  {
+    "noteId": 1774000895445,
+    "cardId": "9a69eee9-20bd-47db-8abc-cea3502e4447#01",
+    "title": "说一下盒子模型与box-sizing",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/说一下盒子模型与box-sizing--9a69eee9/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/box-sizing-9a69eee920bd47db8abccea3502e4447"
+  },
+  {
+    "noteId": 1774000895446,
+    "cardId": "4685fdc1-dab7-4009-a631-ae7303dd6b3d#01",
+    "title": "说一下CSS中的选择器优先级",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/说一下css中的选择器优先级--4685fdc1/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/CSS-4685fdc1dab74009a631ae7303dd6b3d"
+  },
+  {
+    "noteId": 1774000895447,
+    "cardId": "e15dc2db-73f9-4d7f-9df5-ef630193d35a#01",
+    "title": "说一下line-height",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/说一下line-height--e15dc2db/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/line-height-e15dc2db73f94d7f9df5ef630193d35a"
+  },
+  {
+    "noteId": 1774000895449,
+    "cardId": "2028ecfd-a1d5-442c-92fb-cad89eafe430#01",
+    "title": "特性查询的语法",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/特性查询的语法--2028ecfd/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/2028ecfda1d5442c92fbcad89eafe430"
+  },
+  {
+    "noteId": 1774000895451,
+    "cardId": "471ad8b0-c138-4afa-a68d-c045ceb67512#01",
+    "title": "伪类和伪元素的区别",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/伪类和伪元素的区别--471ad8b0/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/471ad8b0c1384afaa68dc045ceb67512"
+  },
+  {
+    "noteId": 1774000895452,
+    "cardId": "dcdb8c6f-1a2e-4ccd-b541-fd4dbc9c8427#02",
+    "title": "为什么要浮动清除，有哪些办法？ / [浮动清除](https://juejin.im/post/59e7190bf265da4307025d91) / 方法 / 添加空白元素并设置`clear",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/为什么要浮动清除-有哪些办法--dcdb8c6f/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/dcdb8c6f1a2e4ccdb541fd4dbc9c8427"
+  },
+  {
+    "noteId": 1774000895454,
+    "cardId": "dcdb8c6f-1a2e-4ccd-b541-fd4dbc9c8427#03",
+    "title": "为什么要浮动清除，有哪些办法？ / [浮动清除](https://juejin.im/post/59e7190bf265da4307025d91) / 方法 / 同上述方案，使用伪元素",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/为什么要浮动清除-有哪些办法--dcdb8c6f/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/dcdb8c6f1a2e4ccdb541fd4dbc9c8427"
+  },
+  {
+    "noteId": 1774000895457,
+    "cardId": "dcdb8c6f-1a2e-4ccd-b541-fd4dbc9c8427#01",
+    "title": "为什么要浮动清除，有哪些办法？ / [浮动清除](https://juejin.im/post/59e7190bf265da4307025d91) / 原因为父元素坍塌",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/为什么要浮动清除-有哪些办法--dcdb8c6f/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/dcdb8c6f1a2e4ccdb541fd4dbc9c8427"
+  },
+  {
+    "noteId": 1774000895459,
+    "cardId": "626820eb-d66b-42e9-9b0f-a3accaefe920#01",
+    "title": "物理像素与逻辑像素，以及CSS像素",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/物理像素与逻辑像素-以及css像素--626820eb/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/CSS-626820ebd66b42e99b0fa3accaefe920"
+  },
+  {
+    "noteId": 1774000895461,
+    "cardId": "6112e605-4a74-44a4-93a0-2fa34eb3de93#01",
+    "title": "颜色表示方法",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/颜色表示方法--6112e605/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/6112e6054a7444a493a02fa34eb3de93"
+  },
+  {
+    "noteId": 1774000895463,
+    "cardId": "75c653d3-6f81-464f-a5e1-c770f4f47374#01",
+    "title": "优化CSS性能的思路",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/优化css性能的思路--75c653d3/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/CSS-75c653d36f81464fa5e1c770f4f47374"
+  },
+  {
+    "noteId": 1774000895464,
+    "cardId": "0d432ad0-2742-44d1-aff3-dc04b5998eae#01",
+    "title": "在HTML中使用CSS",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/在html中使用css--0d432ad0/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/HTML-CSS-0d432ad0274244d1aff3dc04b5998eae"
+  },
+  {
+    "noteId": 1774000895466,
+    "cardId": "ebc86be7-de44-4233-8010-5b83992ee9f0#01",
+    "title": "css3有哪些新增的属性",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/css3有哪些新增的属性--ebc86be7/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/css3-ebc86be7de44423380105b83992ee9f0"
+  },
+  {
+    "noteId": 1774000895468,
+    "cardId": "517a17cd-e240-4132-9ab2-2d18e44db97e#01",
+    "title": "CSS的组成",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/css的组成--517a17cd/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/CSS-517a17cde24041329ab22d18e44db97e"
+  },
+  {
+    "noteId": 1774000895469,
+    "cardId": "f148a3b2-c19e-48c5-819c-1710841ccd7b#01",
+    "title": "CSS选择器的类型",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/css选择器的类型--f148a3b2/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/CSS-f148a3b2c19e48c5819c1710841ccd7b"
+  },
+  {
+    "noteId": 1774000895471,
+    "cardId": "5e382b73-8429-41ce-aa12-d5de853399d7#01",
+    "title": "CSS元素的层叠顺序",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/css元素的层叠顺序--5e382b73/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/CSS-5e382b73842941ceaa12d5de853399d7"
+  },
+  {
+    "noteId": 1774000895472,
+    "cardId": "6fa8429a-f990-4630-bbee-beaecf1e1395#01",
+    "title": "display:none和visibility:hidden的区别",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/display-none和visibility-hidden的区别--6fa8429a/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/display-none-visibility-hidden-6fa8429af9904630bbeebeaecf1e1395"
+  },
+  {
+    "noteId": 1774000895475,
+    "cardId": "e7283177-1104-42ce-8562-8006b0a06dc6#06",
+    "title": "display的属性 / display / advance",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/display的属性--e7283177/06.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/display-e7283177110442ce85628006b0a06dc6"
+  },
+  {
+    "noteId": 1774000895487,
+    "cardId": "e7283177-1104-42ce-8562-8006b0a06dc6#01",
+    "title": "display的属性 / display / block",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/display的属性--e7283177/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/display-e7283177110442ce85628006b0a06dc6"
+  },
+  {
+    "noteId": 1774000895488,
+    "cardId": "e7283177-1104-42ce-8562-8006b0a06dc6#02",
+    "title": "display的属性 / display / inline",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/display的属性--e7283177/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/display-e7283177110442ce85628006b0a06dc6"
+  },
+  {
+    "noteId": 1774000895489,
+    "cardId": "e7283177-1104-42ce-8562-8006b0a06dc6#03",
+    "title": "display的属性 / display / inline-block",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/display的属性--e7283177/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/display-e7283177110442ce85628006b0a06dc6"
+  },
+  {
+    "noteId": 1774000895491,
+    "cardId": "e7283177-1104-42ce-8562-8006b0a06dc6#05",
+    "title": "display的属性 / display / list-item",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/display的属性--e7283177/05.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/display-e7283177110442ce85628006b0a06dc6"
+  },
+  {
+    "noteId": 1774000895492,
+    "cardId": "e7283177-1104-42ce-8562-8006b0a06dc6#04",
+    "title": "display的属性 / display / none",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/display的属性--e7283177/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/display-e7283177110442ce85628006b0a06dc6"
+  },
+  {
+    "noteId": 1774000895494,
+    "cardId": "e7283177-1104-42ce-8562-8006b0a06dc6#07",
+    "title": "display的属性 / display / others",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/display的属性--e7283177/07.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/display-e7283177110442ce85628006b0a06dc6"
+  },
+  {
+    "noteId": 1774000895496,
+    "cardId": "93127217-f463-4cb7-9485-6497a1a6933c#01",
+    "title": "duration的属性，常用的时间函数",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/duration的属性-常用的时间函数--93127217/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/duration-93127217f4634cb794856497a1a6933c"
+  },
+  {
+    "noteId": 1774000895497,
+    "cardId": "2b66bf21-df0b-4061-8e2b-b64ddb19d474#01",
+    "title": "import的使用方法，局限",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/import的使用方法-局限--2b66bf21/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/import-2b66bf21df0b40618e2bb64ddb19d474"
+  },
+  {
+    "noteId": 1774000895498,
+    "cardId": "b105dba7-ff0c-4eef-9bcf-0ae830c40c31#01",
+    "title": "position、display和float的优先级",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/position-display和float的优先级--b105dba7/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/position-display-float-b105dba7ff0c4eef9bcf0ae830c40c31"
+  },
+  {
+    "noteId": 1774000895500,
+    "cardId": "08f59bab-7cfe-44ea-ac43-3d2c764e1d4f#01",
+    "title": "position的几个选项",
+    "module": "css",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "css/position的几个选项--08f59bab/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/position-08f59bab7cfe44eaac433d2c764e1d4f"
+  },
+  {
+    "noteId": 1774000895502,
+    "cardId": "dec417eb-1999-4a8c-ba17-d583b3a07560#01",
+    "title": "transition的语法",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/transition的语法--dec417eb/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/transition-dec417eb19994a8cba17d583b3a07560"
+  },
+  {
+    "noteId": 1774000895504,
+    "cardId": "06337c69-90bb-4a83-a86d-143c267a6c60#01",
+    "title": "transition与animation的区别",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/transition与animation的区别--06337c69/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/transition-animation-06337c6990bb4a83a86d143c267a6c60"
+  },
+  {
+    "noteId": 1774000895506,
+    "cardId": "6e200087-cc38-4849-b7ba-f5a2d4e14b12#01",
+    "title": "translate和绝对定位有什么区别",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/translate和绝对定位有什么区别--6e200087/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/translate-6e200087cc384849b7baf5a2d4e14b12"
+  },
+  {
+    "noteId": 1774000895508,
+    "cardId": "289ea939-8875-4946-a97e-1ed9554361db#01",
+    "title": "z-index生效的条件？什么时候会失效？",
+    "module": "css",
+    "warnings": [],
+    "relativePath": "css/z-index生效的条件-什么时候会失效--289ea939/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/z-index-289ea93988754946a97e1ed9554361db"
+  },
+  {
+    "noteId": 1774000895509,
+    "cardId": "6d03b28c-1211-4f33-8ed6-14eae5c4a761#01",
+    "title": "常⽤的meta标签",
+    "module": "html",
+    "warnings": [],
+    "relativePath": "html/常-的meta标签--6d03b28c/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/meta-6d03b28c12114f338ed614eae5c4a761"
+  },
+  {
+    "noteId": 1774000895511,
+    "cardId": "e8fddd00-80a8-4e82-8d68-90a9fc5d5ffa#01",
+    "title": "行内元素，块元素与空元素",
+    "module": "html",
+    "warnings": [],
+    "relativePath": "html/行内元素-块元素与空元素--e8fddd00/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/e8fddd0080a84e828d6890a9fc5d5ffa"
+  },
+  {
+    "noteId": 1774000895513,
+    "cardId": "29a5c535-8cde-4d53-896d-94e430299e5d#01",
+    "title": "HTML5有哪些新特性",
+    "module": "html",
+    "warnings": [],
+    "relativePath": "html/html5有哪些新特性--29a5c535/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/HTML5-29a5c5358cde4d53896d94e430299e5d"
+  },
+  {
+    "noteId": 1774000895514,
+    "cardId": "72f9a0d6-146a-4028-982b-e3858b5fffc8#01",
+    "title": "iframe有哪些优点与缺点",
+    "module": "html",
+    "warnings": [],
+    "relativePath": "html/iframe有哪些优点与缺点--72f9a0d6/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/iframe-72f9a0d6146a4028982be3858b5fffc8"
+  },
+  {
+    "noteId": 1774000895515,
+    "cardId": "015411bb-7002-4a1f-a13b-a52174b284bd#01",
+    "title": "img的srcset属性的作⽤",
+    "module": "html",
+    "warnings": [],
+    "relativePath": "html/img的srcset属性的作--015411bb/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/img-srcset-015411bb70024a1fa13ba52174b284bd"
+  },
+  {
+    "noteId": 1774000895516,
+    "cardId": "64cefbd0-5f47-4192-b698-aed3ec5e05a6#01",
+    "title": "label的使用方法",
+    "module": "html",
+    "warnings": [],
+    "relativePath": "html/label的使用方法--64cefbd0/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/label-64cefbd05f474192b698aed3ec5e05a6"
+  },
+  {
+    "noteId": 1774000895518,
+    "cardId": "309a0104-29ab-4ab1-9fac-f4a33337fb0a#01",
+    "title": "src和href的区别",
+    "module": "html",
+    "warnings": [],
+    "relativePath": "html/src和href的区别--309a0104/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/src-href-309a010429ab4ab19facf4a33337fb0a"
+  },
+  {
+    "noteId": 1774000895519,
+    "cardId": "7c928d7f-8c2e-4b25-8106-fbf0fe734ae4#01",
+    "title": "闭包 / 闭包=能够访问自由变量的函数",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/闭包--7c928d7f/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7c928d7f8c2e4b258106fbf0fe734ae4"
+  },
+  {
+    "noteId": 1774000895521,
+    "cardId": "7c928d7f-8c2e-4b25-8106-fbf0fe734ae4#03",
+    "title": "闭包 / 解析",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/闭包--7c928d7f/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7c928d7f8c2e4b258106fbf0fe734ae4"
+  },
+  {
+    "noteId": 1774000895522,
+    "cardId": "7c928d7f-8c2e-4b25-8106-fbf0fe734ae4#02",
+    "title": "闭包 / 例子",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/闭包--7c928d7f/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7c928d7f8c2e4b258106fbf0fe734ae4"
+  },
+  {
+    "noteId": 1774000895524,
+    "cardId": "6cbd6531-1a3c-4fc8-a6c2-761d1ce72db9#01",
+    "title": "常见 JS 操作符与类型交互",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/各种操作符针对不同类型数据的计算--6cbd6531/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/6cbd65311a3c4fc8a6c2761d1ce72db9"
+  },
+  {
+    "noteId": 1774000895526,
+    "cardId": "79c40e8a-cc5e-46e3-91e2-76925bfd3e7e#01",
+    "title": "除了ajax外的即时通讯方法",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/除了ajax外的即时通讯方法--79c40e8a/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/ajax-79c40e8acc5e46e391e276925bfd3e7e"
+  },
+  {
+    "noteId": 1774000895527,
+    "cardId": "f4077970-22e8-4ab8-a0a7-368c81507f28#01",
+    "title": "创建对象的方法",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/创建对象的方法--f4077970/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/f407797022e84ab8a0a7368c81507f28"
+  },
+  {
+    "noteId": 1774000895528,
+    "cardId": "3ecb5064-b308-4981-9266-bbf51d27f9c4#01",
+    "title": "堆和栈的区别",
+    "module": "JS",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "js/堆和栈的区别--3ecb5064/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/3ecb5064b30849819266bbf51d27f9c4"
+  },
+  {
+    "noteId": 1774000895530,
+    "cardId": "0b8d835f-35ca-430f-9b3d-010b083d5450#01",
+    "title": "服务端有哪些模块化方案？",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/服务端有哪些模块化方案--0b8d835f/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/0b8d835f35ca430f9b3d010b083d5450"
+  },
+  {
+    "noteId": 1774000895532,
+    "cardId": "6e83216d-fe7d-4662-bf58-e290f325889e#01",
+    "title": "函数声明与函数表达式",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/函数声明与函数表达式--6e83216d/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/6e83216dfe7d4662bf58e290f325889e"
+  },
+  {
+    "noteId": 1774000895534,
+    "cardId": "93b43aee-64c1-4f85-9204-607d21cb9d09#01",
+    "title": "基本包装类型",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/基本包装类型--93b43aee/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/93b43aee64c14f859204607d21cb9d09"
+  },
+  {
+    "noteId": 1774000895535,
+    "cardId": "7741a19b-5201-4f8b-9d15-7b14ab173ddf#01",
+    "title": "箭头函数与普通函数的区别",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/箭头函数与普通函数的区别--7741a19b/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7741a19b52014f8b9d157b14ab173ddf"
+  },
+  {
+    "noteId": 1774000895537,
+    "cardId": "b171095e-84c6-400e-ac1f-f98c41f3f2e0#01",
+    "title": "跨页通信的方案",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/跨页通信的方案--b171095e/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/b171095e84c6400eac1ff98c41f3f2e0"
+  },
+  {
+    "noteId": 1774000895538,
+    "cardId": "580e85d8-28bc-4890-beda-9fea3d9e5443#01",
+    "title": "离线存储的方法有哪些？",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/离线存储的方法有哪些--580e85d8/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/580e85d828bc4890beda9fea3d9e5443"
+  },
+  {
+    "noteId": 1774000895540,
+    "cardId": "4aa2fb5f-13f3-4c31-97e1-46ee2cb41ec1#01",
+    "title": "浏览器事件循环与回调队列要点",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/浏览器中的事件循环与回调队列--4aa2fb5f/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/4aa2fb5f13f34c3197e146ee2cb41ec1"
+  },
+  {
+    "noteId": 1774000895542,
+    "cardId": "87df5b5d-40c0-4eac-87ea-c3ff25d818c2#01",
+    "title": "浏览器有哪些模块化的方法？",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/浏览器有哪些模块化的方法--87df5b5d/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/87df5b5d40c04eac87eac3ff25d818c2"
+  },
+  {
+    "noteId": 1774000895546,
+    "cardId": "13216ff7-633b-46d5-8345-65df6f31828b#01",
+    "title": "判断相等",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/判断相等--13216ff7/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/13216ff7633b46d5834565df6f31828b"
+  },
+  {
+    "noteId": 1774000895547,
+    "cardId": "b9cee10e-9f1b-49c2-8fe2-5300eb6adfc7#01",
+    "title": "如何判断元素是否到达可视区域",
+    "module": "JS",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "js/如何判断元素是否到达可视区域--b9cee10e/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/b9cee10e9f1b49c28fe25300eb6adfc7"
+  },
+  {
+    "noteId": 1774000895549,
+    "cardId": "421ef801-ee17-493a-944f-42f3699f903a#01",
+    "title": "如何让不支持es6的浏览器支持import",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/如何让不支持es6的浏览器支持import--421ef801/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/es6-import-421ef801ee17493a944f42f3699f903a"
+  },
+  {
+    "noteId": 1774000895554,
+    "cardId": "03520672-c78c-45e5-89a6-10fa0a3af121#01",
+    "title": "如何手写偏函数（Bind 部分语义）",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/手写偏函数：相当于bind的部分功能--03520672/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/bind-03520672c78c45e589a610fa0a3af121"
+  },
+  {
+    "noteId": 1774000895557,
+    "cardId": "bde48fbf-1144-4e8a-9b53-cd348e233eed#01",
+    "title": "如何在webpack实现按需加载",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/如何在webpack实现按需加载--bde48fbf/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-bde48fbf11444e8a9b53cd348e233eed"
+  },
+  {
+    "noteId": 1774000895561,
+    "cardId": "e8a43ef4-f596-4795-a30e-50db0c0a1dc7#01",
+    "title": "深浅拷贝",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/深浅拷贝--e8a43ef4/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/e8a43ef4f5964795a30e50db0c0a1dc7"
+  },
+  {
+    "noteId": 1774000895563,
+    "cardId": "3f143827-c88b-45c3-b287-431bf416921e#01",
+    "title": "什么是标签模板？",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/什么是标签模板--3f143827/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/3f143827c88b45c3b287431bf416921e"
+  },
+  {
+    "noteId": 1774000895564,
+    "cardId": "36e909ed-71bf-4412-912f-af6e80465fd5#01",
+    "title": "什么是跨域，解决方案",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/什么是跨域-解决方案--36e909ed/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/36e909ed71bf4412912faf6e80465fd5"
+  },
+  {
+    "noteId": 1774000895566,
+    "cardId": "d900e6bf-10b9-41d5-b7e9-f30506d4bfcc#01",
+    "title": "什么是weakmap？有什么作用",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/什么是weakmap-有什么作用--d900e6bf/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/weakmap-d900e6bf10b941d5b7e9f30506d4bfcc"
+  },
+  {
+    "noteId": 1774000895568,
+    "cardId": "7a28b48f-4528-40be-a500-1992153f662c#01",
+    "title": "手写防抖",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/手写防抖--7a28b48f/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7a28b48f452840bea5001992153f662c"
+  },
+  {
+    "noteId": 1774000895570,
+    "cardId": "221eb914-0f17-4d89-85e2-90d087edef2f#01",
+    "title": "手写函数记忆",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/手写函数记忆--221eb914/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/221eb9140f174d8985e290d087edef2f"
+  },
+  {
+    "noteId": 1774000895578,
+    "cardId": "2e7f6f35-6b02-4d71-bbc3-75ee4f8104c7#01",
+    "title": "手写函数组合",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/手写函数组合--2e7f6f35/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/2e7f6f356b024d71bbc375ee4f8104c7"
+  },
+  {
+    "noteId": 1774000895581,
+    "cardId": "1f6a55a3-32a4-4a51-aa26-cb5490c01082#01",
+    "title": "手写截流 / 使用定时器",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/手写截流--1f6a55a3/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/1f6a55a332a44a51aa26cb5490c01082"
+  },
+  {
+    "noteId": 1774000895584,
+    "cardId": "1f6a55a3-32a4-4a51-aa26-cb5490c01082#02",
+    "title": "手写截流 / 使用时间戳",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/手写截流--1f6a55a3/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/1f6a55a332a44a51aa26cb5490c01082"
+  },
+  {
+    "noteId": 1774000895599,
+    "cardId": "e2e2520f-9ea9-425f-a5f4-822744ad3db8#01",
+    "title": "手写懒惰函数：只执行一次",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/手写懒惰函数-只执行一次--e2e2520f/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/e2e2520f9ea9425fa5f4822744ad3db8"
+  },
+  {
+    "noteId": 1774000895601,
+    "cardId": "53b67542-3a27-4858-a879-68c1c120f551#01",
+    "title": "手写类装饰器与方法装饰器",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/手写类装饰器与方法装饰器--53b67542/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/53b675423a274858a87968c1c120f551"
+  },
+  {
+    "noteId": 1774000895603,
+    "cardId": "7690dbf1-a784-49fc-ab4c-7760219ee938#01",
+    "title": "手写数组扁平",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/手写数组扁平--7690dbf1/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/7690dbf1a78449fcab4c7760219ee938"
+  },
+  {
+    "noteId": 1774000895605,
+    "cardId": "bf06b911-05b7-40f0-ace8-dfffe4cef8dd#01",
+    "title": "手写尾调用（递归）",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/手写尾调用-递归--bf06b911/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/bf06b91105b740f0ace8dfffe4cef8dd"
+  },
+  {
+    "noteId": 1774000895610,
+    "cardId": "56e7abe3-6842-4e07-b2d4-5f66b06a2902#01",
+    "title": "手写阻塞性的sleep函数",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/手写阻塞性的sleep函数--56e7abe3/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/sleep-56e7abe368424e07b2d45f66b06a2902"
+  },
+  {
+    "noteId": 1774000895613,
+    "cardId": "f11d16ef-da26-480c-a267-d9192ca04c4f#01",
+    "title": "手写ajax",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/手写ajax--f11d16ef/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/ajax-f11d16efda26480ca267d9192ca04c4f"
+  },
+  {
+    "noteId": 1774000895615,
+    "cardId": "04c2d735-377e-4040-ab64-469eff35d2f8#01",
+    "title": "手写apply",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/手写apply--04c2d735/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/apply-04c2d735377e4040ab64469eff35d2f8"
+  },
+  {
+    "noteId": 1774000895616,
+    "cardId": "eee147bd-7d99-4ab5-a49f-9f1d96d12567#01",
+    "title": "手写bind",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/手写bind--eee147bd/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/bind-eee147bd7d994ab5a49f9f1d96d12567"
+  },
+  {
+    "noteId": 1774000895618,
+    "cardId": "f3f57a88-caf2-46f7-9fa5-bb787c8e61a0#01",
+    "title": "手写call",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/手写call--f3f57a88/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/call-f3f57a88caf246f79fa5bb787c8e61a0"
+  },
+  {
+    "noteId": 1774000895619,
+    "cardId": "ada1ad36-6b9b-4472-b1ea-7658a7b2a8f3#01",
+    "title": "手写curry化: 一个参数变为一个函数",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/手写curry化-一个参数变为一个函数--ada1ad36/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/curry-ada1ad366b9b4472b1ea7658a7b2a8f3"
+  },
+  {
+    "noteId": 1774000895622,
+    "cardId": "27199b9f-bb38-4aaa-8895-89039dac1a7d#01",
+    "title": "手写ES6迭代器",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/手写es6迭代器--27199b9f/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/ES6-27199b9fbb384aaa889589039dac1a7d"
+  },
+  {
+    "noteId": 1774000895625,
+    "cardId": "ed50b3e2-18a4-406a-b215-b570826a2ba8#01",
+    "title": "手写let经过babel转换为es5的写法",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/手写let经过babel转换为es5的写法--ed50b3e2/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/let-babel-es5-ed50b3e218a4406ab215b570826a2ba8"
+  },
+  {
+    "noteId": 1774000895627,
+    "cardId": "8330b88f-d69f-4003-a67f-c8d22e72334f#01",
+    "title": "手写new",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/手写new--8330b88f/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/new-8330b88fd69f4003a67fc8d22e72334f"
+  },
+  {
+    "noteId": 1774000895629,
+    "cardId": "8f866f90-fec7-4c3b-bd7a-67c3b777b91d#01",
+    "title": "属性类型",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/属性类型--8f866f90/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/8f866f90fec74c3bbd7a67c3b777b91d"
+  },
+  {
+    "noteId": 1774000895632,
+    "cardId": "62c49912-41e5-4189-ad73-e4c72e14c03a#01",
+    "title": "数据类型常用的方法",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/数据类型常用的方法--62c49912/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/62c4991241e54189ad73e4c72e14c03a"
+  },
+  {
+    "noteId": 1774000895638,
+    "cardId": "2de174a3-5475-4c63-91ff-e1532df1a27c#01",
+    "title": "数据类型与判断方法",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/数据类型与判断方法--2de174a3/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/2de174a354754c6391ffe1532df1a27c"
+  },
+  {
+    "noteId": 1774000895642,
+    "cardId": "5c07389a-2a15-48f5-bd4d-f4fed74fe65d#02",
+    "title": "位操作符的识别与计算 / 位操作符 / `&`：按位与",
+    "module": "JS",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "js/位操作符的识别与计算--5c07389a/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/5c07389a2a1548f5bd4df4fed74fe65d"
+  },
+  {
+    "noteId": 1774000895643,
+    "cardId": "5c07389a-2a15-48f5-bd4d-f4fed74fe65d#04",
+    "title": "位操作符的识别与计算 / 位操作符 / `^`：XOR，不一样才是一",
+    "module": "JS",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "js/位操作符的识别与计算--5c07389a/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/5c07389a2a1548f5bd4df4fed74fe65d"
+  },
+  {
+    "noteId": 1774000895645,
+    "cardId": "5c07389a-2a15-48f5-bd4d-f4fed74fe65d#07",
+    "title": "位操作符的识别与计算 / 位操作符 / `>>>`",
+    "module": "JS",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "js/位操作符的识别与计算--5c07389a/07.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/5c07389a2a1548f5bd4df4fed74fe65d"
+  },
+  {
+    "noteId": 1774000895648,
+    "cardId": "5c07389a-2a15-48f5-bd4d-f4fed74fe65d#03",
+    "title": "位操作符的识别与计算 / 位操作符 / `|` ：按位或",
+    "module": "JS",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "js/位操作符的识别与计算--5c07389a/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/5c07389a2a1548f5bd4df4fed74fe65d"
+  },
+  {
+    "noteId": 1774000895669,
+    "cardId": "5c07389a-2a15-48f5-bd4d-f4fed74fe65d#01",
+    "title": "位操作符的识别与计算 / 位操作符 / `～`：按位取非",
+    "module": "JS",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "js/位操作符的识别与计算--5c07389a/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/5c07389a2a1548f5bd4df4fed74fe65d"
+  },
+  {
+    "noteId": 1774000895672,
+    "cardId": "5c07389a-2a15-48f5-bd4d-f4fed74fe65d#08",
+    "title": "位操作符的识别与计算 / 位操作符 / 负数位移",
+    "module": "JS",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "js/位操作符的识别与计算--5c07389a/08.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/5c07389a2a1548f5bd4df4fed74fe65d"
+  },
+  {
+    "noteId": 1774000895674,
+    "cardId": "5c07389a-2a15-48f5-bd4d-f4fed74fe65d#06",
+    "title": "位操作符的识别与计算 / 位操作符 / 算术右移`>>`",
+    "module": "JS",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "js/位操作符的识别与计算--5c07389a/06.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/5c07389a2a1548f5bd4df4fed74fe65d"
+  },
+  {
+    "noteId": 1774000895676,
+    "cardId": "5c07389a-2a15-48f5-bd4d-f4fed74fe65d#05",
+    "title": "位操作符的识别与计算 / 位操作符 / 左移`<<`",
+    "module": "JS",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "js/位操作符的识别与计算--5c07389a/05.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/5c07389a2a1548f5bd4df4fed74fe65d"
+  },
+  {
+    "noteId": 1774000895677,
+    "cardId": "355b470e-c46d-4bfe-b64e-83ffe945bc89#02",
+    "title": "异步编程的四种方案 / 什么是Generator？",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/异步编程的四种方案--355b470e/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/355b470ec46d4bfeb64e83ffe945bc89"
+  },
+  {
+    "noteId": 1774000895680,
+    "cardId": "355b470e-c46d-4bfe-b64e-83ffe945bc89#01",
+    "title": "异步编程的四种方案 / 四种方案",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/异步编程的四种方案--355b470e/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/355b470ec46d4bfeb64e83ffe945bc89"
+  },
+  {
+    "noteId": 1774000895682,
+    "cardId": "8ed6e867-ca21-49f6-aa39-1c75a82237a9#01",
+    "title": "原型链",
+    "module": "JS",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "js/原型链--8ed6e867/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/8ed6e867ca2149f6aa391c75a82237a9"
+  },
+  {
+    "noteId": 1774000895685,
+    "cardId": "8bd66f99-2187-440a-ab90-e9d6747e23ed#01",
+    "title": "在循环场景使用let与const的原理",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/在循环场景使用let与const的原理--8bd66f99/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/let-const-8bd66f992187440aab90e9d6747e23ed"
+  },
+  {
+    "noteId": 1774000895689,
+    "cardId": "49487d54-85f1-4e46-8d97-63f77ba4a5c5#01",
+    "title": "正则表达式 / 基本用法",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/正则表达式--49487d54/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/49487d5485f14e468d9763f77ba4a5c5"
+  },
+  {
+    "noteId": 1774000895691,
+    "cardId": "49487d54-85f1-4e46-8d97-63f77ba4a5c5#02",
+    "title": "正则表达式 / 经典题目 / 反向引用：匹配字符串最多的字母",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/正则表达式--49487d54/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/49487d5485f14e468d9763f77ba4a5c5"
+  },
+  {
+    "noteId": 1774000895721,
+    "cardId": "49487d54-85f1-4e46-8d97-63f77ba4a5c5#03",
+    "title": "正则表达式 / 经典题目 / 字符串与数字之间的转换问题：将一串包含数字的字符串转换成数字",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/正则表达式--49487d54/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/49487d5485f14e468d9763f77ba4a5c5"
+  },
+  {
+    "noteId": 1774000895723,
+    "cardId": "1456f47d-659b-4fec-b27e-a8069f5f29ae#01",
+    "title": "执行上下文 / 基础",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/执行上下文--1456f47d/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/1456f47d659b4fecb27ea8069f5f29ae"
+  },
+  {
+    "noteId": 1774000895727,
+    "cardId": "1456f47d-659b-4fec-b27e-a8069f5f29ae#02",
+    "title": "执行上下文 / 执行的过程",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/执行上下文--1456f47d/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/1456f47d659b4fecb27ea8069f5f29ae"
+  },
+  {
+    "noteId": 1774000895730,
+    "cardId": "63c5118c-4f6d-44b2-85e4-b18cef8c7c4b#01",
+    "title": "作用域与变量提升",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/作用域与变量提升--63c5118c/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/63c5118c4f6d44b285e4b18cef8c7c4b"
+  },
+  {
+    "noteId": 1774000895732,
+    "cardId": "d604ad90-d545-46b7-b081-a3f20f91c1ca#01",
+    "title": "arguments",
+    "module": "JS",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "js/arguments--d604ad90/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/arguments-d604ad90d54546b7b081a3f20f91c1ca"
+  },
+  {
+    "noteId": 1774000895733,
+    "cardId": "7baa0f2f-e07f-4cc0-9ea3-20d64ff60aed#01",
+    "title": "BOM是什么？有哪些对象？",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/bom是什么-有哪些对象--7baa0f2f/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/BOM-7baa0f2fe07f4cc09ea320d64ff60aed"
+  },
+  {
+    "noteId": 1774000895735,
+    "cardId": "0f3704e0-cb25-4180-b883-2282258403d3#01",
+    "title": "commonjs的加载原理",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/commonjs的加载原理--0f3704e0/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/commonjs-0f3704e0cb254180b8832282258403d3"
+  },
+  {
+    "noteId": 1774000895736,
+    "cardId": "0bb88762-0e0e-4b44-9a19-46c798156101#01",
+    "title": "commonjs与es6有什么区别？",
+    "module": "JS",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "js/commonjs与es6有什么区别--0bb88762/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/commonjs-es6-0bb887620e0e4b449a1946c798156101"
+  },
+  {
+    "noteId": 1774000895738,
+    "cardId": "c193ae88-3dbd-4fd7-bb74-6a7d9d46ead7#01",
+    "title": "DOM常见的节点类型，与他们的方法",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/dom常见的节点类型-与他们的方法--c193ae88/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/DOM-c193ae883dbd4fd7bb746a7d9d46ead7"
+  },
+  {
+    "noteId": 1774000895739,
+    "cardId": "5311ab9f-3917-4b03-95b5-6f7116b4ae35#01",
+    "title": "DOM常用的获取大小的方法",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/dom常用的获取大小的方法--5311ab9f/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/DOM-5311ab9f39174b0395b56f7116b4ae35"
+  },
+  {
+    "noteId": 1774000895741,
+    "cardId": "041f8876-922c-490d-9d12-bea8cfa361b6#01",
+    "title": "DOM事件的分类与三个阶段",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/dom事件的分类与三个阶段--041f8876/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/DOM-041f8876922c490d9d12bea8cfa361b6"
+  },
+  {
+    "noteId": 1774000895742,
+    "cardId": "06d2c057-7d73-4a07-acee-87e6c43e4381#01",
+    "title": "encodeURI vs encodeURIComponent",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/encodeURI和encodeURIComponent的区别--06d2c057/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/encodeURI-encodeURIComponent-06d2c0577d734a07acee87e6c43e4381"
+  },
+  {
+    "noteId": 1774000895743,
+    "cardId": "74e67c09-9710-4472-b575-20521d211ae4#01",
+    "title": "es6会存在循环加载吗",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/es6会存在循环加载吗--74e67c09/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/es6-74e67c0997104472b57520521d211ae4"
+  },
+  {
+    "noteId": 1774000895746,
+    "cardId": "d945f2cd-7ed4-4b59-9be7-ae089189f935#01",
+    "title": "ES6内置的迭代器有哪些？",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/es6内置的迭代器有哪些--d945f2cd/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/ES6-d945f2cd7ed44b599be7ae089189f935"
+  },
+  {
+    "noteId": 1774000895749,
+    "cardId": "e0ead43b-f820-48cb-8190-97fb30cfb9c7#01",
+    "title": "HTML中的引入",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/html中的引入--e0ead43b/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/HTML-e0ead43bf82048cb819097fb30cfb9c7"
+  },
+  {
+    "noteId": 1774000895750,
+    "cardId": "db7c937c-865f-4043-8e04-ac4dea37e9c7#01",
+    "title": "JavaScript 的类型转换逻辑",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/类型转换--db7c937c/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/db7c937c865f40438e04ac4dea37e9c7"
+  },
+  {
+    "noteId": 1774000895752,
+    "cardId": "84e71fdb-83ff-4305-9224-d702b54d1a63#01",
+    "title": "JS变量命名规则",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/js变量命名规则--84e71fdb/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/JS-84e71fdb83ff43059224d702b54d1a63"
+  },
+  {
+    "noteId": 1774000895753,
+    "cardId": "a8a5a4ac-4602-4463-8a05-a1fe0f6f380b#01",
+    "title": "JS从代码开始执行的过程",
+    "module": "JS",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "js/js从代码开始执行的过程--a8a5a4ac/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/JS-a8a5a4ac460244638a05a1fe0f6f380b"
+  },
+  {
+    "noteId": 1774000895754,
+    "cardId": "170c643f-0e65-4434-9716-3c702c877dd8#01",
+    "title": "JS垃圾回收机制",
+    "module": "JS",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "js/js垃圾回收机制--170c643f/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/JS-170c643f0e65443497163c702c877dd8"
+  },
+  {
+    "noteId": 1774000895755,
+    "cardId": "727da676-8f21-46c9-b8e9-7f73e3e7a904#02",
+    "title": "JS内存泄漏场景与优化策略 / 技巧",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/js内存泄漏场景与优化策略--727da676/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/JS-727da6768f2146c9b8e97f73e3e7a904"
+  },
+  {
+    "noteId": 1774000895757,
+    "cardId": "727da676-8f21-46c9-b8e9-7f73e3e7a904#01",
+    "title": "JS内存泄漏场景与优化策略 / 内存泄漏的场景",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/js内存泄漏场景与优化策略--727da676/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/JS-727da6768f2146c9b8e97f73e3e7a904"
+  },
+  {
+    "noteId": 1774000895758,
+    "cardId": "11aa4129-fa50-49a3-b146-ce5b6d6e4f90#02",
+    "title": "JS推荐的与不推荐的继承方法 / 不推荐的方式 / 构造函数继承",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/js推荐的与不推荐的继承方法--11aa4129/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/JS-11aa4129fa5049a3b146ce5b6d6e4f90"
+  },
+  {
+    "noteId": 1774000895759,
+    "cardId": "11aa4129-fa50-49a3-b146-ce5b6d6e4f90#03",
+    "title": "JS推荐的与不推荐的继承方法 / 不推荐的方式 / 组合继承：注意要将prototype中的constructor改回来",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/js推荐的与不推荐的继承方法--11aa4129/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/JS-11aa4129fa5049a3b146ce5b6d6e4f90"
+  },
+  {
+    "noteId": 1774000895761,
+    "cardId": "11aa4129-fa50-49a3-b146-ce5b6d6e4f90#01",
+    "title": "JS推荐的与不推荐的继承方法 / 不推荐的方式 / prototype继承",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/js推荐的与不推荐的继承方法--11aa4129/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/JS-11aa4129fa5049a3b146ce5b6d6e4f90"
+  },
+  {
+    "noteId": 1774000895762,
+    "cardId": "11aa4129-fa50-49a3-b146-ce5b6d6e4f90#06",
+    "title": "JS推荐的与不推荐的继承方法 / 推荐的方法 / 深拷贝继承：另一种使用Object.create的方法",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/js推荐的与不推荐的继承方法--11aa4129/06.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/JS-11aa4129fa5049a3b146ce5b6d6e4f90"
+  },
+  {
+    "noteId": 1774000895763,
+    "cardId": "11aa4129-fa50-49a3-b146-ce5b6d6e4f90#05",
+    "title": "JS推荐的与不推荐的继承方法 / 推荐的方法 / 优雅的原型继承：使用Object.create",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/js推荐的与不推荐的继承方法--11aa4129/05.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/JS-11aa4129fa5049a3b146ce5b6d6e4f90"
+  },
+  {
+    "noteId": 1774000895764,
+    "cardId": "11aa4129-fa50-49a3-b146-ce5b6d6e4f90#04",
+    "title": "JS推荐的与不推荐的继承方法 / 推荐的方法 / ES6",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/js推荐的与不推荐的继承方法--11aa4129/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/JS-11aa4129fa5049a3b146ce5b6d6e4f90"
+  },
+  {
+    "noteId": 1774000895765,
+    "cardId": "aa6cbb5e-ea5c-493f-aa1b-6d5ccaf5ce5d#01",
+    "title": "let和const与var的区别",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/let和const与var的区别--aa6cbb5e/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/let-const-var-aa6cbb5eea5c493faa1b6d5ccaf5ce5d"
+  },
+  {
+    "noteId": 1774000895766,
+    "cardId": "3c7d43d7-9092-4891-b9f8-898fdb09f9a2#01",
+    "title": "module.exports 与 exports 的关系",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/module-exports-与-exports-的关系--3c7d43d7/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/module-exports-exports-3c7d43d790924891b9f8898fdb09f9a2"
+  },
+  {
+    "noteId": 1774000895767,
+    "cardId": "8a485bd1-bbd8-43ef-a526-b257bade4878#01",
+    "title": "NodeJS运行原理",
+    "module": "JS",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "js/nodejs运行原理--8a485bd1/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/NodeJS-8a485bd1bbd843efa526b257bade4878"
+  },
+  {
+    "noteId": 1774000895768,
+    "cardId": "30460757-74ec-4a97-9238-c31cc808208f#01",
+    "title": "Promise.resolve的作用",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/promise-resolve的作用--30460757/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Promise-resolve-3046075774ec4a979238c31cc808208f"
+  },
+  {
+    "noteId": 1774000895769,
+    "cardId": "81658351-e5e0-434a-b98a-0a4cd914115f#01",
+    "title": "set与map有哪些遍历的方法？",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/set与map有哪些遍历的方法--81658351/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/set-map-81658351e5e0434ab98a0a4cd914115f"
+  },
+  {
+    "noteId": 1774000895771,
+    "cardId": "f145006b-5ef9-4949-8035-29a69c40f0e9#01",
+    "title": "symbol的使用场景",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/symbol的使用场景--f145006b/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/symbol-f145006b5ef94949803529a69c40f0e9"
+  },
+  {
+    "noteId": 1774000895772,
+    "cardId": "ce0b567b-8c4f-48a0-acc6-aa2bad4b9b47#01",
+    "title": "then第二个参数和catch的区别",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/then第二个参数和catch的区别--ce0b567b/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/then-catch-ce0b567b8c4f48a0acc6aa2bad4b9b47"
+  },
+  {
+    "noteId": 1774000895773,
+    "cardId": "710d7200-ff5a-4f80-a40b-21d00c724a4e#01",
+    "title": "then里面的三种情况",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/then里面的三种情况--710d7200/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/then-710d7200ff5a4f80a40b21d00c724a4e"
+  },
+  {
+    "noteId": 1774000895774,
+    "cardId": "cdb9acab-456b-4000-9941-bf67d3568b38#01",
+    "title": "V8的内存限制",
+    "module": "JS",
+    "warnings": [],
+    "relativePath": "js/v8的内存限制--cdb9acab/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/V8-cdb9acab456b40009941bf67d3568b38"
+  },
+  {
+    "noteId": 1774000895776,
+    "cardId": "8702837f-9640-40d7-a0db-865b68230ef6#01",
+    "title": "并行和并发的区别",
+    "module": "node",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "node/并行和并发的区别--8702837f/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/8702837f964040d7a0db865b68230ef6"
+  },
+  {
+    "noteId": 1774000895783,
+    "cardId": "05f594e8-abc1-4446-899e-290f56874cd7#01",
+    "title": "不同平台如何识别换行符",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/不同设备的换行符--05f594e8/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/05f594e8abc14446899e290f56874cd7"
+  },
+  {
+    "noteId": 1774000895785,
+    "cardId": "84f12cd5-8bdb-40fc-9a85-aa58ecf28a84#03",
+    "title": "操作系统I/O模型的演进 / 操作系统I/O模型演进 / 多路复用（multiplexing）",
+    "module": "node",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "node/操作系统i-o模型的演进--84f12cd5/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/I-O-84f12cd58bdb40fc9a85aa58ecf28a84"
+  },
+  {
+    "noteId": 1774000895786,
+    "cardId": "84f12cd5-8bdb-40fc-9a85-aa58ecf28a84#02",
+    "title": "操作系统I/O模型的演进 / 操作系统I/O模型演进 / 同步非阻塞",
+    "module": "node",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "node/操作系统i-o模型的演进--84f12cd5/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/I-O-84f12cd58bdb40fc9a85aa58ecf28a84"
+  },
+  {
+    "noteId": 1774000895788,
+    "cardId": "84f12cd5-8bdb-40fc-9a85-aa58ecf28a84#01",
+    "title": "操作系统I/O模型的演进 / 操作系统I/O模型演进 / 同步阻塞",
+    "module": "node",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "node/操作系统i-o模型的演进--84f12cd5/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/I-O-84f12cd58bdb40fc9a85aa58ecf28a84"
+  },
+  {
+    "noteId": 1774000895789,
+    "cardId": "84f12cd5-8bdb-40fc-9a85-aa58ecf28a84#04",
+    "title": "操作系统I/O模型的演进 / 操作系统I/O模型演进 / 异步IO模型：通过signal通知应用程序就绪，几乎不用",
+    "module": "node",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "node/操作系统i-o模型的演进--84f12cd5/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/I-O-84f12cd58bdb40fc9a85aa58ecf28a84"
+  },
+  {
+    "noteId": 1774000895791,
+    "cardId": "ee3c7a4b-66d1-45c0-9b3a-d9498546026d#04",
+    "title": "简单说一下koa与express的区别 / koa与express对比 / 响应机制",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/简单说一下koa与express的区别--ee3c7a4b/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/koa-express-ee3c7a4b66d145c09b3ad9498546026d"
+  },
+  {
+    "noteId": 1774000895793,
+    "cardId": "ee3c7a4b-66d1-45c0-9b3a-d9498546026d#03",
+    "title": "简单说一下koa与express的区别 / koa与express对比 / 中间件执行机制 / express",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/简单说一下koa与express的区别--ee3c7a4b/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/koa-express-ee3c7a4b66d145c09b3ad9498546026d"
+  },
+  {
+    "noteId": 1774000895794,
+    "cardId": "ee3c7a4b-66d1-45c0-9b3a-d9498546026d#02",
+    "title": "简单说一下koa与express的区别 / koa与express对比 / 中间件执行机制 / koa",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/简单说一下koa与express的区别--ee3c7a4b/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/koa-express-ee3c7a4b66d145c09b3ad9498546026d"
+  },
+  {
+    "noteId": 1774000895796,
+    "cardId": "ee3c7a4b-66d1-45c0-9b3a-d9498546026d#01",
+    "title": "简单说一下koa与express的区别 / koa与express对比 / handler处理方法",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/简单说一下koa与express的区别--ee3c7a4b/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/koa-express-ee3c7a4b66d145c09b3ad9498546026d"
+  },
+  {
+    "noteId": 1774000895797,
+    "cardId": "3cd9578b-eefb-4786-a000-5c5b57462fd3#01",
+    "title": "简述pipe的原理",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/简述pipe的原理--3cd9578b/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/pipe-3cd9578beefb4786a0005c5b57462fd3"
+  },
+  {
+    "noteId": 1774000895799,
+    "cardId": "23e03319-ef29-41b8-b839-0f7767898c70#01",
+    "title": "进程守护 / [进程守护](https://www.nodejs.red/#/nodejs/process-threads?id=%e5%ae%88%e6%8a%a4%e8%bf%9b%e7%a8%8b) / 基础：使用detached模式退出父进程",
+    "module": "node",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "node/进程守护--23e03319/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/23e03319ef2941b8b8390f7767898c70"
+  },
+  {
+    "noteId": 1774000895800,
+    "cardId": "23e03319-ef29-41b8-b839-0f7767898c70#02",
+    "title": "进程守护 / [进程守护](https://www.nodejs.red/#/nodejs/process-threads?id=%e5%ae%88%e6%8a%a4%e8%bf%9b%e7%a8%8b) / 进阶",
+    "module": "node",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "node/进程守护--23e03319/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/23e03319ef2941b8b8390f7767898c70"
+  },
+  {
+    "noteId": 1774000895802,
+    "cardId": "064b5878-cd4b-4b53-a1a7-341c311aa85d#01",
+    "title": "请分析一下nodejs的setTimeOut为何不准时？",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/请分析一下nodejs的settimeout为何不准时--064b5878/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/nodejs-setTimeOut-064b5878cd4b4b53a1a7341c311aa85d"
+  },
+  {
+    "noteId": 1774000895804,
+    "cardId": "de293a55-aa28-4993-b87a-719b440d9ea1#01",
+    "title": "如何同步获取用户的输入？",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/如何同步获取用户的输入--de293a55/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/de293a55aa284993b87a719b440d9ea1"
+  },
+  {
+    "noteId": 1774000895805,
+    "cardId": "d6e7d97a-05b8-4e45-9dc3-030ff8ed8ebe#01",
+    "title": "如何预防缓存失效导致的雪崩",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/如何预防缓存失效导致的雪崩--d6e7d97a/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/d6e7d97a05b84e459dc3030ff8ed8ebe"
+  },
+  {
+    "noteId": 1774000895807,
+    "cardId": "d341b2b6-5b76-4c70-8fb6-ac453514de9c#01",
+    "title": "如何在node中正确处理错误",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/如何在node中正确处理错误--d341b2b6/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/node-d341b2b65b764c708fb6ac453514de9c"
+  },
+  {
+    "noteId": 1774000895809,
+    "cardId": "18ac1937-61d8-47f4-b643-425cf311e189#01",
+    "title": "什么是孤儿进程",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/什么是孤儿进程--18ac1937/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/18ac193761d847f4b643425cf311e189"
+  },
+  {
+    "noteId": 1774000895812,
+    "cardId": "a31747c5-23fe-42be-8575-432db106fc13#01",
+    "title": "什么是僵尸进程，如何清理？",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/什么是僵尸进程-如何清理--a31747c5/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/a31747c523fe42be8575432db106fc13"
+  },
+  {
+    "noteId": 1774000895814,
+    "cardId": "528acaf7-9fed-4943-a006-e15606247849#01",
+    "title": "什么是ECONNRESET",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/什么是econnreset--528acaf7/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/ECONNRESET-528acaf79fed4943a006e15606247849"
+  },
+  {
+    "noteId": 1774000895816,
+    "cardId": "08d5bbb3-edc5-48e0-847c-e6a2cb586b60#01",
+    "title": "什么是process.nextTick()；与setTimeout(0)的区别",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/什么是process-nexttick-与settimeout-0-的区别--08d5bbb3/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/process-nextTick-setTimeout-0-08d5bbb3edc548e0847ce6a2cb586b60"
+  },
+  {
+    "noteId": 1774000895819,
+    "cardId": "3f25bd3e-c6db-4550-b74e-143fe536bde5#01",
+    "title": "什么是socket hang up",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/什么是socket-hang-up--3f25bd3e/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/socket-hang-up-3f25bd3ec6db4550b74e143fe536bde5"
+  },
+  {
+    "noteId": 1774000895821,
+    "cardId": "78807c6b-5a7c-44b8-abe4-11aa8d58ebe5#01",
+    "title": "什么是Stream",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/什么是stream--78807c6b/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Stream-78807c6b5a7c44b8abe411aa8d58ebe5"
+  },
+  {
+    "noteId": 1774000895823,
+    "cardId": "281ac440-8455-4b77-82e0-fd2819a35fae#01",
+    "title": "什么是TTY?",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/什么是tty--281ac440/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/TTY-281ac44084554b7782e0fd2819a35fae"
+  },
+  {
+    "noteId": 1774000895825,
+    "cardId": "a08d4b9e-553e-49fe-8ea5-dd145c3a357b#01",
+    "title": "什么是worker thread? 场景是什么？",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/什么是worker-thread-场景是什么--a08d4b9e/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/worker-thread-a08d4b9e553e49fe8ea5dd145c3a357b"
+  },
+  {
+    "noteId": 1774000895827,
+    "cardId": "30126f9d-f860-4af2-a7be-19142cb778c1#01",
+    "title": "事件循环与同步代码的关系",
+    "module": "node",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "node/事件循环与同步代码的关系--30126f9d/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/30126f9df8604af2a7be19142cb778c1"
+  },
+  {
+    "noteId": 1774000895829,
+    "cardId": "ff33554d-d746-4a04-a589-b27ee71aec3e#01",
+    "title": "手写一个console.log",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/手写一个console-log--ff33554d/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/console-log-ff33554dd7464a04a589b27ee71aec3e"
+  },
+  {
+    "noteId": 1774000895833,
+    "cardId": "5bfa8662-f808-4d2e-9439-2ce09aec1622#01",
+    "title": "手写http服务",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/手写http服务--5bfa8662/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/http-5bfa8662f8084d2e94392ce09aec1622"
+  },
+  {
+    "noteId": 1774000895837,
+    "cardId": "65aafb7a-ae2a-4655-92e3-754f196a1827#01",
+    "title": "手写koa的compose",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/手写koa的compose--65aafb7a/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/koa-compose-65aafb7aae2a465592e3754f196a1827"
+  },
+  {
+    "noteId": 1774000895839,
+    "cardId": "ac040407-238e-4320-9f26-56df68994264#01",
+    "title": "手写util.promisify",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/手写util-promisify--ac040407/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/util-promisify-ac040407238e43209f2656df68994264"
+  },
+  {
+    "noteId": 1774000895842,
+    "cardId": "2c45e026-08b6-4c6e-a5f6-aa68f802d036#01",
+    "title": "说说Buffer的内存机制与分配原理",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/说说buffer的内存机制与分配原理--2c45e026/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Buffer-2c45e02608b64c6ea5f6aa68f802d036"
+  },
+  {
+    "noteId": 1774000895844,
+    "cardId": "17a5eaf3-d310-47ad-9eaa-a785dc98a83d#01",
+    "title": "说一下阻塞/异步等概念的区别",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/说一下阻塞-异步等概念的区别--17a5eaf3/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/17a5eaf3d31047ad9eaaa785dc98a83d"
+  },
+  {
+    "noteId": 1774000895846,
+    "cardId": "0dc7fd92-671d-4598-9492-a1f8b1fa656e#01",
+    "title": "说一下Stream的四种类型",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/说一下stream的四种类型--0dc7fd92/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Stream-0dc7fd92671d45989492a1f8b1fa656e"
+  },
+  {
+    "noteId": 1774000895847,
+    "cardId": "b694320c-eb17-45c9-a2f9-fbaecc6a0a36#01",
+    "title": "说一下uncaughtexception和unhandledRejection",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/说一下uncaughtexception和unhandledrejection--b694320c/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/uncaughtexception-unhandledRejection-b694320ceb1745c9a2f9fbaecc6a0a36"
+  },
+  {
+    "noteId": 1774000895851,
+    "cardId": "45b15fc3-323e-44b6-8638-e32e1c676f22#01",
+    "title": "用net模块手写简单的TCP客户端与服务端 / 服务端",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/用net模块手写简单的tcp客户端与服务端--45b15fc3/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/net-TCP-45b15fc3323e44b68638e32e1c676f22"
+  },
+  {
+    "noteId": 1774000895854,
+    "cardId": "45b15fc3-323e-44b6-8638-e32e1c676f22#02",
+    "title": "用net模块手写简单的TCP客户端与服务端 / 客户端",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/用net模块手写简单的tcp客户端与服务端--45b15fc3/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/net-TCP-45b15fc3323e44b68638e32e1c676f22"
+  },
+  {
+    "noteId": 1774000895855,
+    "cardId": "03fddb7b-3ce0-47b3-b4e3-87cc904a5165#01",
+    "title": "用Stream从a.js复制内容到b.js",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/用stream从a-js复制内容到b-js--03fddb7b/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Stream-a-js-b-js-03fddb7b3ce047b3b4e387cc904a5165"
+  },
+  {
+    "noteId": 1774000895857,
+    "cardId": "172e8dff-2cfd-4c82-acd6-0773115316eb#01",
+    "title": "在koa与express中如何返回二进制文件？",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/在koa与express中如何返回二进制文件--172e8dff/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/koa-express-172e8dff2cfd4c82acd60773115316eb"
+  },
+  {
+    "noteId": 1774000895860,
+    "cardId": "78075204-80c4-4a0d-8ec2-b202f005cbcb#01",
+    "title": "Buffer是什么？有什么作用？",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/buffer是什么-有什么作用--78075204/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Buffer-7807520480c44a0d8ec2b202f005cbcb"
+  },
+  {
+    "noteId": 1774000895861,
+    "cardId": "b52e0752-2e60-4563-8bfa-1e6be330b36e#01",
+    "title": "console.log是异步还是同步",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/console-log是异步还是同步--b52e0752/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/console-log-b52e07522e6045638bfa1e6be330b36e"
+  },
+  {
+    "noteId": 1774000895862,
+    "cardId": "379fd91e-d033-4c57-aa31-bca34c480ee1#01",
+    "title": "dns解析的两种办法",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/dns解析的两种办法--379fd91e/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/dns-379fd91ed0334c57aa31bca34c480ee1"
+  },
+  {
+    "noteId": 1774000895865,
+    "cardId": "91885abb-576f-4108-818b-bfd6b090646b#01",
+    "title": "eventemitter是否同步？",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/eventemitter是否同步--91885abb/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/eventemitter-91885abb576f4108818bbfd6b090646b"
+  },
+  {
+    "noteId": 1774000895867,
+    "cardId": "6b351b52-49d7-4379-a93c-5893354b8e37#01",
+    "title": "exports, require等是如何成为全局变量的？",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/exports-require等是如何成为全局变量的--6b351b52/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/exports-require-6b351b5249d74379a93c5893354b8e37"
+  },
+  {
+    "noteId": 1774000895869,
+    "cardId": "6ed5ef0d-94c8-407a-b5a4-118cb6b5b1ab#01",
+    "title": "JavaScript 的 Set 解决什么问题",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/set--6ed5ef0d-94c8-407a-b5a4-118cb6b5b1ab/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895871,
+    "cardId": "a7894449-be1c-46fc-a3fe-f33c553f8afe#04",
+    "title": "Node的错误类型 / 错误类型 / assertion errors: assert模块触发",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/node的错误类型--a7894449/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Node-a7894449be1c46fca3fef33c553f8afe"
+  },
+  {
+    "noteId": 1774000895872,
+    "cardId": "a7894449-be1c-46fc-a3fe-f33c553f8afe#01",
+    "title": "Node的错误类型 / 错误类型 / JS errors",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/node的错误类型--a7894449/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Node-a7894449be1c46fca3fef33c553f8afe"
+  },
+  {
+    "noteId": 1774000895874,
+    "cardId": "a7894449-be1c-46fc-a3fe-f33c553f8afe#02",
+    "title": "Node的错误类型 / 错误类型 / system errors：操作系统触发",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/node的错误类型--a7894449/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Node-a7894449be1c46fca3fef33c553f8afe"
+  },
+  {
+    "noteId": 1774000895876,
+    "cardId": "a7894449-be1c-46fc-a3fe-f33c553f8afe#03",
+    "title": "Node的错误类型 / 错误类型 / user-specific errors",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/node的错误类型--a7894449/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Node-a7894449be1c46fca3fef33c553f8afe"
+  },
+  {
+    "noteId": 1774000895878,
+    "cardId": "69d3a47c-61fa-4c85-82b5-78c4c1464a83#02",
+    "title": "Node的多进程是如何解决端口问题的？ / 方式 / 解决多进程监听同一端口的问题：[通过句柄（sendHandler) ](https://nodejs.org/dist/latest-v16.x/docs/api/child_process.html#subprocesssendmessage-sendhandle-options-callback)传输server对象。[[参考]](https://www.nodejs.red/#/nodejs/process-threads?id=nodejs%e5%a4%9a%e8%bf%9b%e7%a8%8b%e6%9e%b6%e6%9e%84%e6%a8%a1%e5%9e%8b)",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/node的多进程是如何解决端口问题的--69d3a47c/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Node-69d3a47c61fa4c8582b578c4c1464a83"
+  },
+  {
+    "noteId": 1774000895880,
+    "cardId": "69d3a47c-61fa-4c85-82b5-78c4c1464a83#01",
+    "title": "Node的多进程是如何解决端口问题的？ / 两种思路",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/node的多进程是如何解决端口问题的--69d3a47c/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Node-69d3a47c61fa4c8582b578c4c1464a83"
+  },
+  {
+    "noteId": 1774000895881,
+    "cardId": "53ef80b2-f6b5-4a54-ae39-ad90aecf9095#03",
+    "title": "Node的异步I/O原理 / 操作系统I/O模型演进 / 多路复用（multiplexing）",
+    "module": "node",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "node/node的异步i-o原理--53ef80b2/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Node-I-O-53ef80b2f6b54a54ae39ad90aecf9095"
+  },
+  {
+    "noteId": 1774000895883,
+    "cardId": "53ef80b2-f6b5-4a54-ae39-ad90aecf9095#02",
+    "title": "Node的异步I/O原理 / 操作系统I/O模型演进 / 同步非阻塞",
+    "module": "node",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "node/node的异步i-o原理--53ef80b2/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Node-I-O-53ef80b2f6b54a54ae39ad90aecf9095"
+  },
+  {
+    "noteId": 1774000895885,
+    "cardId": "53ef80b2-f6b5-4a54-ae39-ad90aecf9095#01",
+    "title": "Node的异步I/O原理 / 操作系统I/O模型演进 / 同步阻塞",
+    "module": "node",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "node/node的异步i-o原理--53ef80b2/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Node-I-O-53ef80b2f6b54a54ae39ad90aecf9095"
+  },
+  {
+    "noteId": 1774000895886,
+    "cardId": "53ef80b2-f6b5-4a54-ae39-ad90aecf9095#04",
+    "title": "Node的异步I/O原理 / 操作系统I/O模型演进 / 异步IO模型：通过signal通知应用程序就绪，几乎不用",
+    "module": "node",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "node/node的异步i-o原理--53ef80b2/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Node-I-O-53ef80b2f6b54a54ae39ad90aecf9095"
+  },
+  {
+    "noteId": 1774000895888,
+    "cardId": "d2f2d654-4195-4af8-b276-323d6bab0faf#01",
+    "title": "Node多进程的两种模式",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/node多进程的两种模式--d2f2d654/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Node-d2f2d65441954af8b276323d6bab0faf"
+  },
+  {
+    "noteId": 1774000895889,
+    "cardId": "ca49a978-4f6c-4d8d-adf3-c3b2e0472e76#01",
+    "title": "Node多进程的目的",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/node多进程的目的--ca49a978/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Node-ca49a9784f6c4d8dadf3c3b2e0472e76"
+  },
+  {
+    "noteId": 1774000895890,
+    "cardId": "1decded1-991b-4d38-847f-0ec5b56ed9bf#01",
+    "title": "Node多进程是如何通信的？",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/node多进程是如何通信的--1decded1/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Node-1decded1991b4d38847f0ec5b56ed9bf"
+  },
+  {
+    "noteId": 1774000895892,
+    "cardId": "74910ac8-a9c9-4365-ba39-024b6fb19453#01",
+    "title": "node事件循环的各个阶段",
+    "module": "node",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "node/node事件循环的各个阶段--74910ac8/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/node-74910ac8a9c94365ba39024b6fb19453"
+  },
+  {
+    "noteId": 1774000895893,
+    "cardId": "85000063-61b5-4ea3-8a04-fcfc5fe3a1e4#01",
+    "title": "NodeJS的优缺点",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/nodejs的优缺点--85000063/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/NodeJS-8500006361b54ea38a04fcfc5fe3a1e4"
+  },
+  {
+    "noteId": 1774000895895,
+    "cardId": "9d0a3f1c-8a09-49eb-bd6d-25d3329c7619#01",
+    "title": "NodeJS是单线程吗？",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/nodejs是单线程吗--9d0a3f1c/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/NodeJS-9d0a3f1c8a0949ebbd6d25d3329c7619"
+  },
+  {
+    "noteId": 1774000895896,
+    "cardId": "4012325e-3f22-459d-aabc-26c38653f445#01",
+    "title": "rpc的三种方法",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/rpc的三种方法--4012325e/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/rpc-4012325e3f22459daabc26c38653f445"
+  },
+  {
+    "noteId": 1774000895897,
+    "cardId": "8463b52f-3720-4f97-9ae7-399cb4d31e13#01",
+    "title": "setTimeout和setImmediate哪个先执行？",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/settimeout和setimmediate哪个先执行--8463b52f/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/setTimeout-setImmediate-8463b52f37204f979ae7399cb4d31e13"
+  },
+  {
+    "noteId": 1774000895898,
+    "cardId": "7e1ad934-dcbf-4109-9865-13afed898b54#01",
+    "title": "StringDecoder和buf.toString()的区别",
+    "module": "node",
+    "warnings": [],
+    "relativePath": "node/stringdecoder和buf-tostring-的区别--7e1ad934/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/StringDecoder-buf-toString-7e1ad934dcbf4109986513afed898b54"
+  },
+  {
+    "noteId": 1774000895900,
+    "cardId": "003422a2-4fd9-4261-9299-295ad3e00d56#01",
+    "title": "简单介绍一下redux",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/简单介绍一下redux--003422a2/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/redux-003422a24fd942619299295ad3e00d56"
+  },
+  {
+    "noteId": 1774000895901,
+    "cardId": "798910de-5a61-4492-b9a7-9ffe94ca1206#01",
+    "title": "简述对MVVM的理解",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/简述对mvvm的理解--798910de/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/MVVM-798910de5a614492b9a79ffe94ca1206"
+  },
+  {
+    "noteId": 1774000895903,
+    "cardId": "93d92eef-47b6-47ef-8745-92eeb8dc1b8c#01",
+    "title": "简述immutable是什么",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/简述immutable是什么--93d92eef/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/immutable-93d92eef47b647ef874592eeb8dc1b8c"
+  },
+  {
+    "noteId": 1774000895904,
+    "cardId": "cd6c992f-32d7-4938-8eae-c733d426841f#01",
+    "title": "简述react逻辑抽象演变",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/简述react逻辑抽象演变--cd6c992f/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/react-cd6c992f32d749388eaec733d426841f"
+  },
+  {
+    "noteId": 1774000895906,
+    "cardId": "5d48a8d9-df4e-4adf-bb13-8bebbd898c05#01",
+    "title": "如何优化redux的性能",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/如何优化redux的性能--5d48a8d9/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/redux-5d48a8d9df4e4adfbb138bebbd898c05"
+  },
+  {
+    "noteId": 1774000895908,
+    "cardId": "97c9814d-960b-4529-9d87-d31efc44d9f7#01",
+    "title": "什么是合成事件？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/什么是合成事件--97c9814d/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/97c9814d960b45299d87d31efc44d9f7"
+  },
+  {
+    "noteId": 1774000895910,
+    "cardId": "e89015a3-0c0d-4681-a5fc-d645ad5ec1db#01",
+    "title": "什么是forwardRef",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/什么是forwardref--e89015a3/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/forwardRef-e89015a30c0d4681a5fcd645ad5ec1db"
+  },
+  {
+    "noteId": 1774000895911,
+    "cardId": "11ca6fa9-0363-4692-b241-2c9ee551f2ec#01",
+    "title": "什么是portals?",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/什么是portals--11ca6fa9/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/portals-11ca6fa903634692b2412c9ee551f2ec"
+  },
+  {
+    "noteId": 1774000895912,
+    "cardId": "be9a5864-b3e1-4227-8b02-be71164240b3#02",
+    "title": "什么是Ref，如何获取？ / 如何获取",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/什么是ref-如何获取--be9a5864/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Ref-be9a5864b3e142278b02be71164240b3"
+  },
+  {
+    "noteId": 1774000895914,
+    "cardId": "be9a5864-b3e1-4227-8b02-be71164240b3#01",
+    "title": "什么是Ref，如何获取？ / 什么是Ref",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/什么是ref-如何获取--be9a5864/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Ref-be9a5864b3e142278b02be71164240b3"
+  },
+  {
+    "noteId": 1774000895915,
+    "cardId": "7b9d0020-20b5-476b-aca8-336371f82730#01",
+    "title": "说说redux中间件的原理",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/说说redux中间件的原理--7b9d0020/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/redux-7b9d002020b5476baca8336371f82730"
+  },
+  {
+    "noteId": 1774000895916,
+    "cardId": "ecf8ded7-2541-4e9c-9f9a-52f3394dd5e9#02",
+    "title": "说一下react hooks的原理 / 常见问题",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/说一下react-hooks的原理--ecf8ded7/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/react-hooks-ecf8ded725414e9c9f9a52f3394dd5e9"
+  },
+  {
+    "noteId": 1774000895917,
+    "cardId": "ecf8ded7-2541-4e9c-9f9a-52f3394dd5e9#01",
+    "title": "说一下react hooks的原理 / 核心原理",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/说一下react-hooks的原理--ecf8ded7/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/react-hooks-ecf8ded725414e9c9f9a52f3394dd5e9"
+  },
+  {
+    "noteId": 1774000895918,
+    "cardId": "d952bdc5-b1a2-4ab0-9d5d-ef0a3f5ccc14#01",
+    "title": "为什么 Context 容易引发无效渲染？怎么优化？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/context-render-optimization--d952bdc5/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895919,
+    "cardId": "6f2172a4-5c15-4b66-95b7-9e7c7be5b8c2#01",
+    "title": "为什么 Hooks 不能放在条件、循环或嵌套函数里？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/hooks-placement-rules--6f2172a4/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895921,
+    "cardId": "46b3c9f2-1c44-4d73-8c0a-3bce6b7a4f6e#01",
+    "title": "为什么 useEffect 会拿到旧值（stale closure），怎么排查",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/useeffect-stale-closure--46b3c9f2/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895922,
+    "cardId": "0a2b3c4d-0b1c-4d2e-8f90-a1b2c3d4e5f6#01",
+    "title": "为什么有些 SSR/SSG 页面看起来已经出来了，但暂时点不动",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/为什么页面出来了但点不动--0a2b3c4d/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895923,
+    "cardId": "a215c921-b8a1-4d95-b132-4a40a46f1821#01",
+    "title": "CSR/SSR/SSG/ISR 在渲染流程上有什么区别？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/rendering-strategies--a215c921/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895924,
+    "cardId": "1f5780b1-1cb0-4a1c-86d6-a484ca3c1abb#01",
+    "title": "dispatch的本质",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/dispatch的本质--1f5780b1/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/dispatch-1f5780b11cb04a1c86d6a484ca3c1abb"
+  },
+  {
+    "noteId": 1774000895925,
+    "cardId": "c19a81d2-0583-41d4-a3aa-8ad0a42b542d#01",
+    "title": "Error Boundary 能捕获哪些错误？哪些不能？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/error-boundary-scope--c19a81d2/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895927,
+    "cardId": "8682fc81-5b89-4cb2-8c56-5e3fe34602b4#02",
+    "title": "hoc的两种实现方法 / 反向继承：继承子组件",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/hoc的两种实现方法--8682fc81/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/hoc-8682fc815b894cb28c565e3fe34602b4"
+  },
+  {
+    "noteId": 1774000895928,
+    "cardId": "8682fc81-5b89-4cb2-8c56-5e3fe34602b4#01",
+    "title": "hoc的两种实现方法 / 属性代理：直接调用子组件",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/hoc的两种实现方法--8682fc81/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/hoc-8682fc815b894cb28c565e3fe34602b4"
+  },
+  {
+    "noteId": 1774000895930,
+    "cardId": "4e9b5c3a-0730-4cce-bbbb-72d1b9f2aee4#01",
+    "title": "Hydration mismatch 产生原因与排查方法？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/hydration-mismatch-debug--4e9b5c3a/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895932,
+    "cardId": "2ca11533-7737-43e8-a77e-ea9b761451e3#01",
+    "title": "React 16.8+ 引入的新生命周期及其用途",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/16-8版本后的生命周期-新增的生命周期的作用--2ca11533/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/16-8-2ca11533773743e8a77eea9b761451e3"
+  },
+  {
+    "noteId": 1774000895933,
+    "cardId": "bb4f996c-4c36-4f41-bb2a-7a8ad73e6b16#01",
+    "title": "React 18 的自动批处理、startTransition、useDeferredValue 各自解决什么问题？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/react-18-concurrent-features--bb4f996c/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895935,
+    "cardId": "cbaf5cc1-8eb8-46c6-b084-1a230c5d1a52#01",
+    "title": "React Diff 算法：Reconciliation 原理",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/react-diff算法--cbaf5cc1/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/React-diff-cbaf5cc18eb846c6b0841a230c5d1a52"
+  },
+  {
+    "noteId": 1774000895936,
+    "cardId": "e837772f-0432-4928-96d4-502edf0ead18#01",
+    "title": "React Fiber 的核心架构和调度流程",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/说一下什么是fiber--e837772f/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/fiber-e837772f0432492896d4502edf0ead18"
+  },
+  {
+    "noteId": 1774000895938,
+    "cardId": "6f265bb0-418a-438c-a7d3-dda1e364752d#01",
+    "title": "react router的模式与原理",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/react-router的模式与原理--6f265bb0/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/react-router-6f265bb0418a438ca7d3dda1e364752d"
+  },
+  {
+    "noteId": 1774000895939,
+    "cardId": "8c5d2e7f-bb9e-48cf-8fdf-1b58b5fc6f4a#01",
+    "title": "React Server Components 解决了哪些痛点？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/server-components--8c5d2e7f/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895940,
+    "cardId": "f092fc99-9979-42e8-9566-bea4b4081dc0#01",
+    "title": "React的理念",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/react的理念--f092fc99/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/React-f092fc99997942e89566bea4b4081dc0"
+  },
+  {
+    "noteId": 1774000895942,
+    "cardId": "12866379-3bc7-481e-8cf3-80b8be2e0f72#01",
+    "title": "React有哪些性能优化的手段",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/react有哪些性能优化的手段--12866379/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/React-128663793bc7481e8cf380b8be2e0f72"
+  },
+  {
+    "noteId": 1774000895943,
+    "cardId": "ea06c033-5c57-4b17-89a0-f8ca7bcf2d88#01",
+    "title": "setState 的执行模型与同步/异步行为",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/说一下setstate的--ea06c033/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/setState-ea06c0335c574b1789a0f8ca7bcf2d88"
+  },
+  {
+    "noteId": 1774000895944,
+    "cardId": "e08192a3-8192-43a4-8567-8899aabbccdd#01",
+    "title": "SSR 页面为什么也可能白屏",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/ssr为什么也会白屏--e08192a3/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895945,
+    "cardId": "f192a3b4-92a3-44b5-8678-99aabbccddee#01",
+    "title": "Streaming SSR 配合 Suspense 的价值是什么",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/streaming-ssr与suspense价值--f192a3b4/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895947,
+    "cardId": "f5d1a7b9-4efc-455d-97a7-123b4d1a9b7b#01",
+    "title": "Suspense 解决什么问题？有什么边界？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/suspense-boundaries--f5d1a7b9/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895949,
+    "cardId": "3b7f8a21-9f2d-4f9c-9913-8f0e9e3a1ad0#01",
+    "title": "useEffect 和 useLayoutEffect 有什么区别？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/useeffect-vs-uselayouteffect--3b7f8a21/01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000895952,
+    "cardId": "d7f9249a-c306-4599-bb31-c1a66261136d#01",
+    "title": "Vue vs React: 数据、渲染、生态的核心差别",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/vue和react的对比--d7f9249a/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/Vue-React-d7f9249ac3064599bb31c1a66261136d"
+  },
+  {
+    "noteId": 1774000895954,
+    "cardId": "0807a31b-845d-4fc5-9e90-35987eed773d#01",
+    "title": "`unknown` 类型的作用",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/unkown的作用--0807a31b/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/unkown-0807a31b845d4fc59e9035987eed773d"
+  },
+  {
+    "noteId": 1774000895956,
+    "cardId": "c3eb7aa5-73f9-47f1-83a7-f392765f83b7#01",
+    "title": "范型的应用",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/范型的应用--c3eb7aa5/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/c3eb7aa573f947f183a7f392765f83b7"
+  },
+  {
+    "noteId": 1774000895958,
+    "cardId": "c1a00df7-a0c9-48a5-b39a-539cea46c32a#01",
+    "title": "回答以下类型兼容性的问题",
+    "module": "ts",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "ts/回答以下类型兼容性的问题--c1a00df7/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/c1a00df7a0c948a5b39a539cea46c32a"
+  },
+  {
+    "noteId": 1774000895960,
+    "cardId": "464da2a6-182d-42ad-afb0-77d8d43c1af6#01",
+    "title": "解析+? 和 -?",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/解析-和--464da2a6/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/464da2a6182d42adafb077d8d43c1af6"
+  },
+  {
+    "noteId": 1774000895962,
+    "cardId": "dc7eed54-576e-42eb-89fb-bba166005a3b#01",
+    "title": "空间别名的作用",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/空间别名的作用--dc7eed54/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/dc7eed54576e42eb89fbbba166005a3b"
+  },
+  {
+    "noteId": 1774000895963,
+    "cardId": "1a7a9792-d3a3-4d67-829e-886fb42d09fb#01",
+    "title": "类型别名与interface的区别",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/类型别名与interface的区别--1a7a9792/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/interface-1a7a9792d3a34d67829e886fb42d09fb"
+  },
+  {
+    "noteId": 1774000895964,
+    "cardId": "90da0046-47c9-409b-bbc4-c6cf2ba2184c#01",
+    "title": "类型递归：把一个object的所有字段都变成可选",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/类型递归-把一个object的所有字段都变成可选--90da0046/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/object-90da004647c9409bbbc4c6cf2ba2184c"
+  },
+  {
+    "noteId": 1774000895966,
+    "cardId": "ad8f72cc-f46c-4114-be45-00409c0017b6#01",
+    "title": "枚举的本质",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/枚举的本质--ad8f72cc/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/ad8f72ccf46c4114be4500409c0017b6"
+  },
+  {
+    "noteId": 1774000895967,
+    "cardId": "1d1a87eb-aa2f-4326-9ef1-aca06c389107#01",
+    "title": "命名空间的本质",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/命名空间的本质--1d1a87eb/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/1d1a87ebaa2f43269ef1aca06c389107"
+  },
+  {
+    "noteId": 1774000895969,
+    "cardId": "f6473ee0-5059-4783-bea0-ab0a5b11b7bb#01",
+    "title": "如何拓展外部模块的声明信息？",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/如何拓展外部模块的声明信息--f6473ee0/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/f6473ee050594783bea0ab0a5b11b7bb"
+  },
+  {
+    "noteId": 1774000895971,
+    "cardId": "e541ade3-d53c-490c-94d8-ba888dd6de8c#01",
+    "title": "如何为枚举添加方法？",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/如何为枚举添加方法--e541ade3/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/e541ade3d53c490c94d8ba888dd6de8c"
+  },
+  {
+    "noteId": 1774000895972,
+    "cardId": "baa8c367-6ca2-4735-96d9-b67db5340c2c#01",
+    "title": "如何约束范型？如何约束为构造函数？",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/如何约束范型-如何约束为构造函数--baa8c367/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/baa8c3676ca2473596d9b67db5340c2c"
+  },
+  {
+    "noteId": 1774000895974,
+    "cardId": "ad84f511-19b0-4675-88d7-6ba9aa0d489b#01",
+    "title": "设计⼀个类型⼯具 Diff<T, U> ,我们要找出 T 类型中 U 不包含的部分",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/设计-个类型-具-diff-t-u-我们要找出-t-类型中-u-不包含的部分--ad84f511/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Diff-T-U-T-U-ad84f51119b0467588d76ba9aa0d489b"
+  },
+  {
+    "noteId": 1774000895976,
+    "cardId": "5a3e3463-8118-4d48-aba0-711b5c3c9121#01",
+    "title": "什么是抽象类",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/什么是抽象类--5a3e3463/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/5a3e346381184d48aba0711b5c3c9121"
+  },
+  {
+    "noteId": 1774000895978,
+    "cardId": "f090db8f-f197-490e-8010-ccb0a1d55422#01",
+    "title": "什么是函数重载",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/什么是函数重载--f090db8f/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/f090db8ff197490e8010ccb0a1d55422"
+  },
+  {
+    "noteId": 1774000895980,
+    "cardId": "abe3d81a-a402-4881-98ad-040227f78e87#01",
+    "title": "什么是字面量类型？什么是类型字面量？",
+    "module": "ts",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "ts/什么是字面量类型-什么是类型字面量--abe3d81a/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/abe3d81aa402488198ad040227f78e87"
+  },
+  {
+    "noteId": 1774000895982,
+    "cardId": "0b785822-e487-4aaf-a0e7-88188d514506#01",
+    "title": "什么是TS",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/什么是ts--0b785822/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/TS-0b785822e4874aafa0e788188d514506"
+  },
+  {
+    "noteId": 1774000895984,
+    "cardId": "4bb0e13b-c123-4c67-bbe6-bb1ee0b1a0d5#01",
+    "title": "手写从一个interface中提取所有函数的名称",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/手写从一个interface中提取所有函数的名称--4bb0e13b/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/interface-4bb0e13bc1234c67bbe6bb1ee0b1a0d5"
+  },
+  {
+    "noteId": 1774000895985,
+    "cardId": "b47bfa33-c0fe-4a50-9243-593133d76557#01",
+    "title": "手写获取函数返回类型的工具类型ReturnType<T>",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/手写获取函数返回类型的工具类型returntype-t--b47bfa33/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/ReturnType-T-b47bfa33c0fe4a509243593133d76557"
+  },
+  {
+    "noteId": 1774000895987,
+    "cardId": "d06c1414-cbac-466c-8487-8cec67e64434#01",
+    "title": "手写Exclude的实现",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/手写exclude的实现--d06c1414/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Exclude-d06c1414cbac466c84878cec67e64434"
+  },
+  {
+    "noteId": 1774000895989,
+    "cardId": "05d7a10d-3f00-483a-90c3-155c225e08a6#01",
+    "title": "手写merge类型",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/手写merge类型--05d7a10d/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/merge-05d7a10d3f00483a90c3155c225e08a6"
+  },
+  {
+    "noteId": 1774000895990,
+    "cardId": "04fc04c9-97c4-4049-af03-006169790a98#01",
+    "title": "手写Omit",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/手写omit--04fc04c9/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Omit-04fc04c997c44049af03006169790a98"
+  },
+  {
+    "noteId": 1774000895992,
+    "cardId": "237daf0f-5210-49fa-8eeb-5b1bac910da7#01",
+    "title": "手写partial",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/手写partial--237daf0f/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/partial-237daf0f521049fa8eeb5b1bac910da7"
+  },
+  {
+    "noteId": 1774000895993,
+    "cardId": "914928b1-90b4-4aba-a0ec-68bbd9fa8c5c#01",
+    "title": "手写pick函数的签名",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/手写pick函数的签名--914928b1/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/pick-914928b190b44abaa0ec68bbd9fa8c5c"
+  },
+  {
+    "noteId": 1774000895994,
+    "cardId": "ce59ca56-e4a8-40f2-a17d-d75f8a887b9d#01",
+    "title": "说一下类型守护的方法",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/说一下类型守护的方法--ce59ca56/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/ce59ca56e4a840f2a17dd75f8a887b9d"
+  },
+  {
+    "noteId": 1774000895995,
+    "cardId": "b3c18ae6-d21a-4f2e-b5f1-13fdc9050a3c#01",
+    "title": "说一下下面的计算结果",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/说一下下面的计算结果--b3c18ae6/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/b3c18ae6d21a4f2eb5f113fdc9050a3c"
+  },
+  {
+    "noteId": 1774000895997,
+    "cardId": "934654bb-5518-4e14-afb0-78224e52d48b#01",
+    "title": "说一下ts有哪些独特的类型",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/说一下ts有哪些独特的类型--934654bb/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/ts-934654bb55184e14afb078224e52d48b"
+  },
+  {
+    "noteId": 1774000895998,
+    "cardId": "4c5b69f5-5c76-4c1e-8d40-6a0b48992f8b#01",
+    "title": "any、unknown、never 的区别",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/any-unknown-never--01.md",
+    "curated": true,
+    "sourceUrl": ""
+  },
+  {
+    "noteId": 1774000896000,
+    "cardId": "ef0a6b15-a7dd-4c54-b952-6142f5d6cfb5#01",
+    "title": "infer 的最核心用法",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/infer--01.md",
+    "curated": true,
+    "sourceUrl": null
+  },
+  {
+    "noteId": 1774000896002,
+    "cardId": "3b62c5dc-e609-4819-a1a0-89f3b1756d3d#01",
+    "title": "is关键字的用法",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/is关键字的用法--3b62c5dc/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/is-3b62c5dce6094819a1a089f3b1756d3d"
+  },
+  {
+    "noteId": 1774000896004,
+    "cardId": "53a8fc4e-74d0-4db8-8a34-59282ec8f43e#01",
+    "title": "never的作用",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/never的作用--53a8fc4e/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/never-53a8fc4e74d04db88a3459282ec8f43e"
+  },
+  {
+    "noteId": 1774000896007,
+    "cardId": "b030fb2c-cef7-43ed-bfb0-8620a2dbf015#01",
+    "title": "protected和private的区别",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/protected和private的区别--b030fb2c/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/protected-private-b030fb2ccef743edbfb08620a2dbf015"
+  },
+  {
+    "noteId": 1774000896010,
+    "cardId": "cc76f2e0-3307-4028-a456-c8854585b813#01",
+    "title": "Reflect Metadata的基本使用",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/reflect-metadata的基本使用--cc76f2e0/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Reflect-Metadata-cc76f2e033074028a456c8854585b813"
+  },
+  {
+    "noteId": 1774000896012,
+    "cardId": "a96f4039-d0fb-4034-81cb-c80912892d58#01",
+    "title": "TS的组成部分",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/ts的组成部分--a96f4039/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/TS-a96f4039d0fb403481cbc80912892d58"
+  },
+  {
+    "noteId": 1774000896013,
+    "cardId": "77e4d33e-717c-498a-b0b5-cbc7741702a2#01",
+    "title": "tuple转union",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/tuple转union--77e4d33e/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/tuple-union-77e4d33e717c498ab0b5cbc7741702a2"
+  },
+  {
+    "noteId": 1774000896015,
+    "cardId": "c8fe0f61-0335-47e9-b9f0-93786cb30ac4#01",
+    "title": "union转intersection",
+    "module": "ts",
+    "warnings": [],
+    "relativePath": "ts/union转intersection--c8fe0f61/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/union-intersection-c8fe0f61033547e9b9f093786cb30ac4"
+  },
+  {
+    "noteId": 1774000896017,
+    "cardId": "f336511f-5c91-44d0-8b22-ebc2eb909776#02",
+    "title": "简述webpack的运行流程 / webpack运行流程 / 编译",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/简述webpack的运行流程--f336511f/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-f336511f5c9144d08b22ebc2eb909776"
+  },
+  {
+    "noteId": 1774000896020,
+    "cardId": "f336511f-5c91-44d0-8b22-ebc2eb909776#01",
+    "title": "简述webpack的运行流程 / webpack运行流程 / 初始化",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/简述webpack的运行流程--f336511f/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-f336511f5c9144d08b22ebc2eb909776"
+  },
+  {
+    "noteId": 1774000896021,
+    "cardId": "f336511f-5c91-44d0-8b22-ebc2eb909776#03",
+    "title": "简述webpack的运行流程 / webpack运行流程 / 输出",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/简述webpack的运行流程--f336511f/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-f336511f5c9144d08b22ebc2eb909776"
+  },
+  {
+    "noteId": 1774000896024,
+    "cardId": "3d71e66c-9665-43d9-9328-0c6068a2cb2f#01",
+    "title": "简述webpack是如何解析模块路径的",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/简述webpack是如何解析模块路径的--3d71e66c/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-3d71e66c966543d993280c6068a2cb2f"
+  },
+  {
+    "noteId": 1774000896026,
+    "cardId": "fd9a1afc-df60-439a-821b-c29eb11f3754#02",
+    "title": "如何通过优化配置提升构建速度 / 核心是让webpack少干点活 / **把loader引用的文件范围缩小**",
+    "module": "webpack",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "webpack/如何通过优化配置提升构建速度--fd9a1afc/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/fd9a1afcdf60439a821bc29eb11f3754"
+  },
+  {
+    "noteId": 1774000896029,
+    "cardId": "fd9a1afc-df60-439a-821b-c29eb11f3754#04",
+    "title": "如何通过优化配置提升构建速度 / 核心是让webpack少干点活 / **换种方式处理图片**",
+    "module": "webpack",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "webpack/如何通过优化配置提升构建速度--fd9a1afc/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/fd9a1afcdf60439a821bc29eb11f3754"
+  },
+  {
+    "noteId": 1774000896031,
+    "cardId": "fd9a1afc-df60-439a-821b-c29eb11f3754#03",
+    "title": "如何通过优化配置提升构建速度 / 核心是让webpack少干点活 / **减少plugin的耗损**",
+    "module": "webpack",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "webpack/如何通过优化配置提升构建速度--fd9a1afc/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/fd9a1afcdf60439a821bc29eb11f3754"
+  },
+  {
+    "noteId": 1774000896034,
+    "cardId": "fd9a1afc-df60-439a-821b-c29eb11f3754#01",
+    "title": "如何通过优化配置提升构建速度 / 核心是让webpack少干点活 / **减少resolve的解析**",
+    "module": "webpack",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "webpack/如何通过优化配置提升构建速度--fd9a1afc/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/fd9a1afcdf60439a821bc29eb11f3754"
+  },
+  {
+    "noteId": 1774000896036,
+    "cardId": "fd9a1afc-df60-439a-821b-c29eb11f3754#08",
+    "title": "如何通过优化配置提升构建速度 / 核心是让webpack少干点活 / 缓存构建 / 使用 DLLPlugin / 局限性",
+    "module": "webpack",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "webpack/如何通过优化配置提升构建速度--fd9a1afc/08.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/fd9a1afcdf60439a821bc29eb11f3754"
+  },
+  {
+    "noteId": 1774000896038,
+    "cardId": "fd9a1afc-df60-439a-821b-c29eb11f3754#05",
+    "title": "如何通过优化配置提升构建速度 / 核心是让webpack少干点活 / 缓存构建 / 使用 DLLPlugin / 使用流程 / 创建提前编译dll的配置",
+    "module": "webpack",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "webpack/如何通过优化配置提升构建速度--fd9a1afc/05.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/fd9a1afcdf60439a821bc29eb11f3754"
+  },
+  {
+    "noteId": 1774000896039,
+    "cardId": "fd9a1afc-df60-439a-821b-c29eb11f3754#06",
+    "title": "如何通过优化配置提升构建速度 / 核心是让webpack少干点活 / 缓存构建 / 使用 DLLPlugin / 使用流程 / 提前编译",
+    "module": "webpack",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "webpack/如何通过优化配置提升构建速度--fd9a1afc/06.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/fd9a1afcdf60439a821bc29eb11f3754"
+  },
+  {
+    "noteId": 1774000896041,
+    "cardId": "fd9a1afc-df60-439a-821b-c29eb11f3754#07",
+    "title": "如何通过优化配置提升构建速度 / 核心是让webpack少干点活 / 缓存构建 / 使用 DLLPlugin / 使用流程 / 修改原本的webpack配置",
+    "module": "webpack",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "webpack/如何通过优化配置提升构建速度--fd9a1afc/07.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/fd9a1afcdf60439a821bc29eb11f3754"
+  },
+  {
+    "noteId": 1774000896043,
+    "cardId": "fd9a1afc-df60-439a-821b-c29eb11f3754#09",
+    "title": "如何通过优化配置提升构建速度 / 核心是让webpack少干点活 / 缓存构建 / hard-source",
+    "module": "webpack",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "webpack/如何通过优化配置提升构建速度--fd9a1afc/09.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/fd9a1afcdf60439a821bc29eb11f3754"
+  },
+  {
+    "noteId": 1774000896044,
+    "cardId": "fd9a1afc-df60-439a-821b-c29eb11f3754#10",
+    "title": "如何通过优化配置提升构建速度 / 核心是让webpack少干点活 / 缓存构建 / nx",
+    "module": "webpack",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "webpack/如何通过优化配置提升构建速度--fd9a1afc/10.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/fd9a1afcdf60439a821bc29eb11f3754"
+  },
+  {
+    "noteId": 1774000896046,
+    "cardId": "054c0ea3-9468-488e-9a1a-99dd3a0c0509#03",
+    "title": "如何优化webpack配置提升页面性能 / 代码 / 按需加载代码模块: `import()`",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/如何优化webpack配置提升页面性能--054c0ea3/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-054c0ea39468488e9a1a99dd3a0c0509"
+  },
+  {
+    "noteId": 1774000896048,
+    "cardId": "054c0ea3-9468-488e-9a1a-99dd3a0c0509#01",
+    "title": "如何优化webpack配置提升页面性能 / 代码 / 代码压缩",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/如何优化webpack配置提升页面性能--054c0ea3/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-054c0ea39468488e9a1a99dd3a0c0509"
+  },
+  {
+    "noteId": 1774000896050,
+    "cardId": "054c0ea3-9468-488e-9a1a-99dd3a0c0509#02",
+    "title": "如何优化webpack配置提升页面性能 / 代码 / 分离代码文件",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/如何优化webpack配置提升页面性能--054c0ea3/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-054c0ea39468488e9a1a99dd3a0c0509"
+  },
+  {
+    "noteId": 1774000896052,
+    "cardId": "054c0ea3-9468-488e-9a1a-99dd3a0c0509#07",
+    "title": "如何优化webpack配置提升页面性能 / 代码 / tree shaking / `sideEffects`",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/如何优化webpack配置提升页面性能--054c0ea3/07.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-054c0ea39468488e9a1a99dd3a0c0509"
+  },
+  {
+    "noteId": 1774000896055,
+    "cardId": "054c0ea3-9468-488e-9a1a-99dd3a0c0509#05",
+    "title": "如何优化webpack配置提升页面性能 / 代码 / tree shaking / 如果你在项目中使用了 Babel 的话，要把 Babel 解析模块语法的功能关掉，在...",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/如何优化webpack配置提升页面性能--054c0ea3/05.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-054c0ea39468488e9a1a99dd3a0c0509"
+  },
+  {
+    "noteId": 1774000896057,
+    "cardId": "054c0ea3-9468-488e-9a1a-99dd3a0c0509#06",
+    "title": "如何优化webpack配置提升页面性能 / 代码 / tree shaking / 为什么有时会失败？[[知乎解析](https",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/如何优化webpack配置提升页面性能--054c0ea3/06.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-054c0ea39468488e9a1a99dd3a0c0509"
+  },
+  {
+    "noteId": 1774000896059,
+    "cardId": "054c0ea3-9468-488e-9a1a-99dd3a0c0509#04",
+    "title": "如何优化webpack配置提升页面性能 / 代码 / tree shaking / 在 webpack 中，只有启动了 JS 代码压缩功能（即使用 uglify）时，会...",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/如何优化webpack配置提升页面性能--054c0ea3/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-054c0ea39468488e9a1a99dd3a0c0509"
+  },
+  {
+    "noteId": 1774000896060,
+    "cardId": "efd56b0c-9d1a-4d83-afda-744a277477a2#01",
+    "title": "什么是entry point",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/什么是entry-point--efd56b0c/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/entry-point-efd56b0c9d1a4d83afda744a277477a2"
+  },
+  {
+    "noteId": 1774000896062,
+    "cardId": "eb5098c5-a4da-4657-88ee-042c5cb3487c#01",
+    "title": "什么是loader",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/什么是loader--eb5098c5/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/loader-eb5098c5a4da465788ee042c5cb3487c"
+  },
+  {
+    "noteId": 1774000896063,
+    "cardId": "d815f593-fc57-4122-9692-24c782089115#01",
+    "title": "什么是output",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/什么是output--d815f593/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/output-d815f593fc574122969224c782089115"
+  },
+  {
+    "noteId": 1774000896065,
+    "cardId": "37835bc1-3a65-4aec-a1b8-c345d0c5dd38#01",
+    "title": "什么是plugin",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/什么是plugin--37835bc1/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/plugin-37835bc13a654aeca1b8c345d0c5dd38"
+  },
+  {
+    "noteId": 1774000896067,
+    "cardId": "d88cb819-2ab0-4d84-a265-2ba95283523c#01",
+    "title": "什么是webpack-dev-server，HMR的使用与基本原理",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/什么是webpack-dev-server-hmr的使用与基本原理--d88cb819/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-dev-server-HMR-d88cb8192ab04d84a2652ba95283523c"
+  },
+  {
+    "noteId": 1774000896069,
+    "cardId": "cd1aff8c-f2fc-48c9-b80a-f8a4a2414d50#02",
+    "title": "说一下常见文件类型对应的loader / 不同资源 / 构建CSS",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/说一下常见文件类型对应的loader--cd1aff8c/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/loader-cd1aff8cf2fc48c9b80af8a4a2414d50"
+  },
+  {
+    "noteId": 1774000896070,
+    "cardId": "cd1aff8c-f2fc-48c9-b80a-f8a4a2414d50#01",
+    "title": "说一下常见文件类型对应的loader / 不同资源 / 关联HTML",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/说一下常见文件类型对应的loader--cd1aff8c/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/loader-cd1aff8cf2fc48c9b80af8a4a2414d50"
+  },
+  {
+    "noteId": 1774000896072,
+    "cardId": "cd1aff8c-f2fc-48c9-b80a-f8a4a2414d50#04",
+    "title": "说一下常见文件类型对应的loader / 不同资源 / 静态文件: file-loader",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/说一下常见文件类型对应的loader--cd1aff8c/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/loader-cd1aff8cf2fc48c9b80af8a4a2414d50"
+  },
+  {
+    "noteId": 1774000896074,
+    "cardId": "cd1aff8c-f2fc-48c9-b80a-f8a4a2414d50#05",
+    "title": "说一下常见文件类型对应的loader / 不同资源 / babel: babel-loader",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/说一下常见文件类型对应的loader--cd1aff8c/05.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/loader-cd1aff8cf2fc48c9b80af8a4a2414d50"
+  },
+  {
+    "noteId": 1774000896076,
+    "cardId": "cd1aff8c-f2fc-48c9-b80a-f8a4a2414d50#03",
+    "title": "说一下常见文件类型对应的loader / 不同资源 / CSS预处理器",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/说一下常见文件类型对应的loader--cd1aff8c/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/loader-cd1aff8cf2fc48c9b80af8a4a2414d50"
+  },
+  {
+    "noteId": 1774000896078,
+    "cardId": "cd1aff8c-f2fc-48c9-b80a-f8a4a2414d50#06",
+    "title": "说一下常见文件类型对应的loader / 不同资源 / typescript",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/说一下常见文件类型对应的loader--cd1aff8c/06.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/loader-cd1aff8cf2fc48c9b80af8a4a2414d50"
+  },
+  {
+    "noteId": 1774000896080,
+    "cardId": "dd942775-c43a-4986-95b9-2e3d7e75e758#01",
+    "title": "说一下loader的调用顺序",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/说一下loader的调用顺序--dd942775/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/loader-dd942775c43a498695b92e3d7e75e758"
+  },
+  {
+    "noteId": 1774000896082,
+    "cardId": "3b0c30ed-0b4e-4451-a432-19236158d207#01",
+    "title": "一些常用的plugin",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/一些常用的plugin--3b0c30ed/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/plugin-3b0c30ed0b4e4451a43219236158d207"
+  },
+  {
+    "noteId": 1774000896084,
+    "cardId": "7034e3a7-ecaa-482e-81a3-1e17dc51cad5#01",
+    "title": "在webpack配置中resolve与module分别配置的内容是？",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/在webpack配置中resolve与module分别配置的内容是--7034e3a7/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-resolve-module-7034e3a7ecaa482e81a31e17dc51cad5"
+  },
+  {
+    "noteId": 1774000896086,
+    "cardId": "d8d594b3-9c8f-43ce-be74-16eaca09164f#01",
+    "title": "自定义loader / 自定义：本质上是一个函数 / loader 函数接受的参数 / `content` 是模块内容，但不仅限于字符串，也可以是 buffffer，例如一...",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/自定义loader--d8d594b3/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/loader-d8d594b39c8f43cebe7416eaca09164f"
+  },
+  {
+    "noteId": 1774000896087,
+    "cardId": "d8d594b3-9c8f-43ce-be74-16eaca09164f#02",
+    "title": "自定义loader / 自定义：本质上是一个函数 / loader 函数接受的参数 / `map` 则是 sourcemap 对象",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/自定义loader--d8d594b3/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/loader-d8d594b39c8f43cebe7416eaca09164f"
+  },
+  {
+    "noteId": 1774000896089,
+    "cardId": "d8d594b3-9c8f-43ce-be74-16eaca09164f#03",
+    "title": "自定义loader / 自定义：本质上是一个函数 / loader 函数接受的参数 / `meta` 是其他的一些元数据",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/自定义loader--d8d594b3/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/loader-d8d594b39c8f43cebe7416eaca09164f"
+  },
+  {
+    "noteId": 1774000896091,
+    "cardId": "d8d594b3-9c8f-43ce-be74-16eaca09164f#04",
+    "title": "自定义loader / 自定义：本质上是一个函数 / loader上下文",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/自定义loader--d8d594b3/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/loader-d8d594b39c8f43cebe7416eaca09164f"
+  },
+  {
+    "noteId": 1774000896093,
+    "cardId": "b19ccf1f-d5a0-4916-92d0-ffaf2d251968#01",
+    "title": "自定义plugin",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/自定义plugin--b19ccf1f/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/plugin-b19ccf1fd5a0491692d0ffaf2d251968"
+  },
+  {
+    "noteId": 1774000896095,
+    "cardId": "2f78ec4c-c34a-4f32-bc6c-b1abba972279#01",
+    "title": "bundle, chunk 和 module有什么区别",
+    "module": "webpack",
+    "warnings": [
+      "expiring_image_assets"
+    ],
+    "relativePath": "webpack/bundle-chunk-和-module有什么区别--2f78ec4c/01.md",
+    "curated": true,
+    "sourceUrl": "https://www.notion.so/bundle-chunk-module-2f78ec4cc34a4f32bc6cb1abba972279"
+  },
+  {
+    "noteId": 1774000896096,
+    "cardId": "b57c06d1-6a3f-4f86-907b-cf35b8f66ae4#01",
+    "title": "css-loader和style-loader的区别",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/css-loader和style-loader的区别--b57c06d1/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/css-loader-style-loader-b57c06d16a3f4f86907bcf35b8f66ae4"
+  },
+  {
+    "noteId": 1774000896098,
+    "cardId": "073cc77b-0fe9-4f30-8949-c1207de8358b#04",
+    "title": "Import 和 CommonJS 在 webpack 打包过程中有什么不同 / Import 和 CommonJS 在 webpack 打包过程中有什么不同 / commonJs 模块调用 commonJs 模块",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/import-和-commonjs-在-webpack-打包过程中有什么不同--073cc77b/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Import-CommonJS-webpack-073cc77b0fe94f308949c1207de8358b"
+  },
+  {
+    "noteId": 1774000896099,
+    "cardId": "073cc77b-0fe9-4f30-8949-c1207de8358b#03",
+    "title": "Import 和 CommonJS 在 webpack 打包过程中有什么不同 / Import 和 CommonJS 在 webpack 打包过程中有什么不同 / commonJs 模块引用 es6 模块",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/import-和-commonjs-在-webpack-打包过程中有什么不同--073cc77b/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Import-CommonJS-webpack-073cc77b0fe94f308949c1207de8358b"
+  },
+  {
+    "noteId": 1774000896101,
+    "cardId": "073cc77b-0fe9-4f30-8949-c1207de8358b#01",
+    "title": "Import 和 CommonJS 在 webpack 打包过程中有什么不同 / Import 和 CommonJS 在 webpack 打包过程中有什么不同 / Es6 模块调用 commonJs 模块",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/import-和-commonjs-在-webpack-打包过程中有什么不同--073cc77b/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Import-CommonJS-webpack-073cc77b0fe94f308949c1207de8358b"
+  },
+  {
+    "noteId": 1774000896103,
+    "cardId": "073cc77b-0fe9-4f30-8949-c1207de8358b#02",
+    "title": "Import 和 CommonJS 在 webpack 打包过程中有什么不同 / Import 和 CommonJS 在 webpack 打包过程中有什么不同 / Es6 模块调用 es6 模块",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/import-和-commonjs-在-webpack-打包过程中有什么不同--073cc77b/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/Import-CommonJS-webpack-073cc77b0fe94f308949c1207de8358b"
+  },
+  {
+    "noteId": 1774000896105,
+    "cardId": "064c9bd8-6f6c-4fc7-9860-cf99c2035a9d#02",
+    "title": "webpack的本质 / JS Bundler: webpack 本质上就是一个 JS Module Bundler / 然后将依赖的代码模块组合在一起，提供一些胶水代码让多个代码模块可以协同工作，相互引用",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/webpack的本质--064c9bd8/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-064c9bd86f6c4fc79860cf99c2035a9d"
+  },
+  {
+    "noteId": 1774000896108,
+    "cardId": "064c9bd8-6f6c-4fc7-9860-cf99c2035a9d#01",
+    "title": "webpack的本质 / JS Bundler: webpack 本质上就是一个 JS Module Bundler / bundler 从一个构建入口出发，解析代码，分析出代码模块依赖关系",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/webpack的本质--064c9bd8/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-064c9bd86f6c4fc79860cf99c2035a9d"
+  },
+  {
+    "noteId": 1774000896109,
+    "cardId": "1973adf2-8ac0-46d2-95b6-71f9819f1189#03",
+    "title": "webpack的一些重要概念 / 重要概念 / Chunk，即用于表示 chunk 的类，对于构建时需要的 chunk 对象由 Co...",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/webpack的一些重要概念--1973adf2/03.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-1973adf28ac046d295b671f9819f1189"
+  },
+  {
+    "noteId": 1774000896111,
+    "cardId": "1973adf2-8ac0-46d2-95b6-71f9819f1189#02",
+    "title": "webpack的一些重要概念 / 重要概念 / Compilation，由 Compiler 实例化，**存储构建过程中各流程使用到...",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/webpack的一些重要概念--1973adf2/02.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-1973adf28ac046d295b671f9819f1189"
+  },
+  {
+    "noteId": 1774000896112,
+    "cardId": "1973adf2-8ac0-46d2-95b6-71f9819f1189#01",
+    "title": "webpack的一些重要概念 / 重要概念 / Compiler，webpack 的运行入口，实例化时**定义 webpack 构建...",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/webpack的一些重要概念--1973adf2/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-1973adf28ac046d295b671f9819f1189"
+  },
+  {
+    "noteId": 1774000896113,
+    "cardId": "1973adf2-8ac0-46d2-95b6-71f9819f1189#06",
+    "title": "webpack的一些重要概念 / 重要概念 / Dependency，**解析时用于保存代码模块对应的依赖使用的对象**",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/webpack的一些重要概念--1973adf2/06.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-1973adf28ac046d295b671f9819f1189"
+  },
+  {
+    "noteId": 1774000896115,
+    "cardId": "1973adf2-8ac0-46d2-95b6-71f9819f1189#04",
+    "title": "webpack的一些重要概念 / 重要概念 / Module，用于表示代码模块的类，衍生出很多子类用于处理不同的情况，**关于代码模...",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/webpack的一些重要概念--1973adf2/04.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-1973adf28ac046d295b671f9819f1189"
+  },
+  {
+    "noteId": 1774000896117,
+    "cardId": "1973adf2-8ac0-46d2-95b6-71f9819f1189#05",
+    "title": "webpack的一些重要概念 / 重要概念 / Parser，其中相对复杂的一个部分，**基于 acorn 来分析 AST 语法树，...",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/webpack的一些重要概念--1973adf2/05.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-1973adf28ac046d295b671f9819f1189"
+  },
+  {
+    "noteId": 1774000896119,
+    "cardId": "1973adf2-8ac0-46d2-95b6-71f9819f1189#07",
+    "title": "webpack的一些重要概念 / 重要概念 / Template，**生成最终代码要使用到的代码模板**，像上述提到的**胶水代码*...",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/webpack的一些重要概念--1973adf2/07.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-1973adf28ac046d295b671f9819f1189"
+  },
+  {
+    "noteId": 1774000896120,
+    "cardId": "afcf734c-923c-4a19-89d0-781f19ed1f24#01",
+    "title": "webpack配置常见的环境差异",
+    "module": "webpack",
+    "warnings": [],
+    "relativePath": "webpack/webpack配置常见的环境差异--afcf734c/01.md",
+    "curated": false,
+    "sourceUrl": "https://www.notion.so/webpack-afcf734c923c4a1989d0781f19ed1f24"
+  }
+]
