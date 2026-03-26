@@ -16,6 +16,24 @@ pnpm dev
 pnpm build
 pnpm check
 pnpm pull:notion -- 'https://www.notion.so/...'
+pnpm audio:prepare
+```
+
+## Review Audio
+
+Generate theme-based review scripts from the active staging card set:
+
+```bash
+pnpm audio:prepare
+pnpm audio:prepare -- --theme react
+pnpm audio:prepare -- --theme code --limit 20
+```
+
+Synthesize audio after valid TTS credentials are configured:
+
+```bash
+pnpm audio:synthesize -- --theme react
+pnpm audio:synthesize -- --theme code --overwrite
 ```
 
 ## Repository layout

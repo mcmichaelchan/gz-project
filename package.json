@@ -9,6 +9,8 @@
     "node": ">=20"
   },
   "scripts": {
+    "audio:prepare": "tsx src/review-audio.ts",
+    "audio:synthesize": "tsx src/review-audio.ts --synthesize",
     "build": "tsc -p tsconfig.json",
     "check": "tsc --noEmit -p tsconfig.json",
     "dev": "tsx src/index.ts",
