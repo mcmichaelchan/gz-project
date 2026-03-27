@@ -6,7 +6,8 @@ dist/
 .env
 .env.*
 !.env.example
-output/review-audio/
+output/review-audio/**/*.wav
+output/review-audio/**/*.mp3
 
 # Upstream repositories kept as separate checkouts.
 anki-connect/

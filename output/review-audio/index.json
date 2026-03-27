@@ -1,0 +1,79 @@
+[
+  {
+    "theme": "code",
+    "title": "代码题",
+    "description": "所有 knowledge_type=编程 的卡片，答案只播报思路，不读代码。",
+    "cardCount": 67,
+    "manifest": "code/manifest.json"
+  },
+  {
+    "theme": "react",
+    "title": "React",
+    "description": "React 概念、高频问答、渲染和并发相关卡片。",
+    "cardCount": 37,
+    "manifest": "react/manifest.json"
+  },
+  {
+    "theme": "performance",
+    "title": "性能优化",
+    "description": "性能指标、白屏、长列表、渲染和加载优化。",
+    "cardCount": 49,
+    "manifest": "performance/manifest.json"
+  },
+  {
+    "theme": "engineering",
+    "title": "工程化",
+    "description": "工程化与 webpack 构建、发布治理、监控与稳定性。",
+    "cardCount": 70,
+    "manifest": "engineering/manifest.json"
+  },
+  {
+    "theme": "network-browser",
+    "title": "网络与浏览器",
+    "description": "浏览器、网络协议、安全、缓存与鉴权。",
+    "cardCount": 88,
+    "manifest": "network-browser/manifest.json"
+  },
+  {
+    "theme": "javascript",
+    "title": "JavaScript",
+    "description": "JS 概念题，不包含编程题。",
+    "cardCount": 69,
+    "manifest": "javascript/manifest.json"
+  },
+  {
+    "theme": "typescript",
+    "title": "TypeScript",
+    "description": "TS 核心概念题，不包含编程题。",
+    "cardCount": 25,
+    "manifest": "typescript/manifest.json"
+  },
+  {
+    "theme": "css",
+    "title": "CSS",
+    "description": "CSS 概念题，不包含编程题。",
+    "cardCount": 68,
+    "manifest": "css/manifest.json"
+  },
+  {
+    "theme": "html",
+    "title": "HTML",
+    "description": "HTML 主题卡片。",
+    "cardCount": 7,
+    "manifest": "html/manifest.json"
+  },
+  {
+    "theme": "node",
+    "title": "Node",
+    "description": "Node 概念题，不包含编程题。",
+    "cardCount": 54,
+    "manifest": "node/manifest.json"
+  },
+  {
+    "theme": "testing",
+    "title": "测试",
+    "description": "测试分层、工具选型和 mock 相关卡片。",
+    "cardCount": 3,
+    "manifest": "testing/manifest.json"
+  }
+]

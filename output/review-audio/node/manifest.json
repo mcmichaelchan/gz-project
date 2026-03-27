@@ -1,0 +1,1629 @@
+{
+  "theme": "node",
+  "title": "Node",
+  "description": "Node 概念题，不包含编程题。",
+  "cardCount": 54,
+  "audioPattern": "question -> 5s pause -> answer -> 5s pause",
+  "cards": [
+    {
+      "cardId": "08d5bbb3-edc5-48e0-847c-e6a2cb586b60#01",
+      "title": "什么是process.nextTick()；与setTimeout(0)的区别",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/什么是process-nexttick-与settimeout-0-的区别--08d5bbb3/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "53ef80b2-f6b5-4a54-ae39-ad90aecf9095#03",
+      "title": "Node的异步I/O原理 / 操作系统I/O模型演进 / 多路复用（multiplexing）",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/node的异步i-o原理--53ef80b2/03.md",
+      "curated": false
+    },
+    {
+      "cardId": "53ef80b2-f6b5-4a54-ae39-ad90aecf9095#02",
+      "title": "Node的异步I/O原理 / 操作系统I/O模型演进 / 同步非阻塞",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/node的异步i-o原理--53ef80b2/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "53ef80b2-f6b5-4a54-ae39-ad90aecf9095#01",
+      "title": "Node的异步I/O原理 / 操作系统I/O模型演进 / 同步阻塞",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/node的异步i-o原理--53ef80b2/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "53ef80b2-f6b5-4a54-ae39-ad90aecf9095#04",
+      "title": "Node的异步I/O原理 / 操作系统I/O模型演进 / 异步IO模型：通过signal通知应用程序就绪，几乎不用",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/node的异步i-o原理--53ef80b2/04.md",
+      "curated": false
+    },
+    {
+      "cardId": "d2f2d654-4195-4af8-b276-323d6bab0faf#01",
+      "title": "Node多进程的两种模式",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/node多进程的两种模式--d2f2d654/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "1decded1-991b-4d38-847f-0ec5b56ed9bf#01",
+      "title": "Node多进程是如何通信的？",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/node多进程是如何通信的--1decded1/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "74910ac8-a9c9-4365-ba39-024b6fb19453#01",
+      "title": "node事件循环的各个阶段",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/node事件循环的各个阶段--74910ac8/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "9d0a3f1c-8a09-49eb-bd6d-25d3329c7619#01",
+      "title": "NodeJS是单线程吗？",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/nodejs是单线程吗--9d0a3f1c/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "8702837f-9640-40d7-a0db-865b68230ef6#01",
+      "title": "并行和并发的区别",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/并行和并发的区别--8702837f/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "ee3c7a4b-66d1-45c0-9b3a-d9498546026d#04",
+      "title": "简单说一下koa与express的区别 / koa与express对比 / 响应机制",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/简单说一下koa与express的区别--ee3c7a4b/04.md",
+      "curated": false
+    },
+    {
+      "cardId": "ee3c7a4b-66d1-45c0-9b3a-d9498546026d#03",
+      "title": "简单说一下koa与express的区别 / koa与express对比 / 中间件执行机制 / express",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/简单说一下koa与express的区别--ee3c7a4b/03.md",
+      "curated": false
+    },
+    {
+      "cardId": "ee3c7a4b-66d1-45c0-9b3a-d9498546026d#02",
+      "title": "简单说一下koa与express的区别 / koa与express对比 / 中间件执行机制 / koa",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/简单说一下koa与express的区别--ee3c7a4b/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "ee3c7a4b-66d1-45c0-9b3a-d9498546026d#01",
+      "title": "简单说一下koa与express的区别 / koa与express对比 / handler处理方法",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/简单说一下koa与express的区别--ee3c7a4b/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "3cd9578b-eefb-4786-a000-5c5b57462fd3#01",
+      "title": "简述pipe的原理",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/简述pipe的原理--3cd9578b/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "23e03319-ef29-41b8-b839-0f7767898c70#01",
+      "title": "进程守护 / [进程守护](https://www.nodejs.red/#/nodejs/process-threads?id=%e5%ae%88%e6%8a%a4%e8%bf%9b%e7%a8%8b) / 基础：使用detached模式退出父进程",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/进程守护--23e03319/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "23e03319-ef29-41b8-b839-0f7767898c70#02",
+      "title": "进程守护 / [进程守护](https://www.nodejs.red/#/nodejs/process-threads?id=%e5%ae%88%e6%8a%a4%e8%bf%9b%e7%a8%8b) / 进阶",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/进程守护--23e03319/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "064b5878-cd4b-4b53-a1a7-341c311aa85d#01",
+      "title": "请分析一下nodejs的setTimeOut为何不准时？",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/请分析一下nodejs的settimeout为何不准时--064b5878/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "d341b2b6-5b76-4c70-8fb6-ac453514de9c#01",
+      "title": "如何在node中正确处理错误",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/如何在node中正确处理错误--d341b2b6/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "78807c6b-5a7c-44b8-abe4-11aa8d58ebe5#01",
+      "title": "什么是Stream",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/什么是stream--78807c6b/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "a08d4b9e-553e-49fe-8ea5-dd145c3a357b#01",
+      "title": "什么是worker thread? 场景是什么？",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/什么是worker-thread-场景是什么--a08d4b9e/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "30126f9d-f860-4af2-a7be-19142cb778c1#01",
+      "title": "事件循环与同步代码的关系",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/事件循环与同步代码的关系--30126f9d/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "2c45e026-08b6-4c6e-a5f6-aa68f802d036#01",
+      "title": "说说Buffer的内存机制与分配原理",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/说说buffer的内存机制与分配原理--2c45e026/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "17a5eaf3-d310-47ad-9eaa-a785dc98a83d#01",
+      "title": "说一下阻塞/异步等概念的区别",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/说一下阻塞-异步等概念的区别--17a5eaf3/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "b694320c-eb17-45c9-a2f9-fbaecc6a0a36#01",
+      "title": "说一下uncaughtexception和unhandledRejection",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/说一下uncaughtexception和unhandledrejection--b694320c/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "78075204-80c4-4a0d-8ec2-b202f005cbcb#01",
+      "title": "Buffer是什么？有什么作用？",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/buffer是什么-有什么作用--78075204/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "b52e0752-2e60-4563-8bfa-1e6be330b36e#01",
+      "title": "console.log是异步还是同步",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/console-log是异步还是同步--b52e0752/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "379fd91e-d033-4c57-aa31-bca34c480ee1#01",
+      "title": "dns解析的两种办法",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/dns解析的两种办法--379fd91e/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "91885abb-576f-4108-818b-bfd6b090646b#01",
+      "title": "eventemitter是否同步？",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/eventemitter是否同步--91885abb/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "6b351b52-49d7-4379-a93c-5893354b8e37#01",
+      "title": "exports, require等是如何成为全局变量的？",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/exports-require等是如何成为全局变量的--6b351b52/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "6ed5ef0d-94c8-407a-b5a4-118cb6b5b1ab#01",
+      "title": "JavaScript 的 Set 解决什么问题",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/set--6ed5ef0d-94c8-407a-b5a4-118cb6b5b1ab/01.md",
+      "curated": true
+    },
+    {
+      "cardId": "a7894449-be1c-46fc-a3fe-f33c553f8afe#04",
+      "title": "Node的错误类型 / 错误类型 / assertion errors: assert模块触发",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/node的错误类型--a7894449/04.md",
+      "curated": false
+    },
+    {
+      "cardId": "a7894449-be1c-46fc-a3fe-f33c553f8afe#01",
+      "title": "Node的错误类型 / 错误类型 / JS errors",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/node的错误类型--a7894449/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "a7894449-be1c-46fc-a3fe-f33c553f8afe#02",
+      "title": "Node的错误类型 / 错误类型 / system errors：操作系统触发",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/node的错误类型--a7894449/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "a7894449-be1c-46fc-a3fe-f33c553f8afe#03",
+      "title": "Node的错误类型 / 错误类型 / user-specific errors",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/node的错误类型--a7894449/03.md",
+      "curated": false
+    },
+    {
+      "cardId": "69d3a47c-61fa-4c85-82b5-78c4c1464a83#02",
+      "title": "Node的多进程是如何解决端口问题的？ / 方式 / 解决多进程监听同一端口的问题：[通过句柄（sendHandler) ](https://nodejs.org/dist/latest-v16.x/docs/api/child_process.html#subprocesssendmessage-sendhandle-options-callback)传输server对象。[[参考]](https://www.nodejs.red/#/nodejs/process-threads?id=nodejs%e5%a4%9a%e8%bf%9b%e7%a8%8b%e6%9e%b6%e6%9e%84%e6%a8%a1%e5%9e%8b)",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/node的多进程是如何解决端口问题的--69d3a47c/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "69d3a47c-61fa-4c85-82b5-78c4c1464a83#01",
+      "title": "Node的多进程是如何解决端口问题的？ / 两种思路",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/node的多进程是如何解决端口问题的--69d3a47c/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "ca49a978-4f6c-4d8d-adf3-c3b2e0472e76#01",
+      "title": "Node多进程的目的",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/node多进程的目的--ca49a978/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "85000063-61b5-4ea3-8a04-fcfc5fe3a1e4#01",
+      "title": "NodeJS的优缺点",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/nodejs的优缺点--85000063/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "8463b52f-3720-4f97-9ae7-399cb4d31e13#01",
+      "title": "setTimeout和setImmediate哪个先执行？",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/settimeout和setimmediate哪个先执行--8463b52f/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "05f594e8-abc1-4446-899e-290f56874cd7#01",
+      "title": "不同平台如何识别换行符",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/不同设备的换行符--05f594e8/01.md",
+      "curated": true
+    },
+    {
+      "cardId": "84f12cd5-8bdb-40fc-9a85-aa58ecf28a84#03",
+      "title": "操作系统I/O模型的演进 / 操作系统I/O模型演进 / 多路复用（multiplexing）",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/操作系统i-o模型的演进--84f12cd5/03.md",
+      "curated": false
+    },
+    {
+      "cardId": "84f12cd5-8bdb-40fc-9a85-aa58ecf28a84#02",
+      "title": "操作系统I/O模型的演进 / 操作系统I/O模型演进 / 同步非阻塞",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/操作系统i-o模型的演进--84f12cd5/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "84f12cd5-8bdb-40fc-9a85-aa58ecf28a84#01",
+      "title": "操作系统I/O模型的演进 / 操作系统I/O模型演进 / 同步阻塞",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/操作系统i-o模型的演进--84f12cd5/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "84f12cd5-8bdb-40fc-9a85-aa58ecf28a84#04",
+      "title": "操作系统I/O模型的演进 / 操作系统I/O模型演进 / 异步IO模型：通过signal通知应用程序就绪，几乎不用",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/操作系统i-o模型的演进--84f12cd5/04.md",
+      "curated": false
+    },
+    {
+      "cardId": "18ac1937-61d8-47f4-b643-425cf311e189#01",
+      "title": "什么是孤儿进程",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/什么是孤儿进程--18ac1937/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "a31747c5-23fe-42be-8575-432db106fc13#01",
+      "title": "什么是僵尸进程，如何清理？",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/什么是僵尸进程-如何清理--a31747c5/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "528acaf7-9fed-4943-a006-e15606247849#01",
+      "title": "什么是ECONNRESET",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/什么是econnreset--528acaf7/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "3f25bd3e-c6db-4550-b74e-143fe536bde5#01",
+      "title": "什么是socket hang up",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/什么是socket-hang-up--3f25bd3e/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "281ac440-8455-4b77-82e0-fd2819a35fae#01",
+      "title": "什么是TTY?",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/什么是tty--281ac440/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "0dc7fd92-671d-4598-9492-a1f8b1fa656e#01",
+      "title": "说一下Stream的四种类型",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/说一下stream的四种类型--0dc7fd92/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "172e8dff-2cfd-4c82-acd6-0773115316eb#01",
+      "title": "在koa与express中如何返回二进制文件？",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/在koa与express中如何返回二进制文件--172e8dff/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "4012325e-3f22-459d-aabc-26c38653f445#01",
+      "title": "rpc的三种方法",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/rpc的三种方法--4012325e/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "7e1ad934-dcbf-4109-9865-13afed898b54#01",
+      "title": "StringDecoder和buf.toString()的区别",
+      "module": "node",
+      "knowledgeType": "记忆",
+      "relativePath": "node/stringdecoder和buf-tostring-的区别--7e1ad934/01.md",
+      "curated": false
+    }
+  ],
+  "segments": [
+    {
+      "kind": "speech",
+      "label": "question-1",
+      "text": "问题 1。什么是process.nextTick()；与setTimeout(0)的区别。",
+      "fileName": "0001-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-1",
+      "text": "答案 1。process.nextTick():不在event loop的任何阶段执行，而是在各个阶段切换的中间执行；process.nextTick()是node早期版本无setImmediate时的产物，node作者推荐我们尽量使用setImmediate。；process.nextTick与setTimeout递归调用区别【*参考】；nextTick: 是微任务，位于当前宏任务执行栈的尾部，是一次性执行完，相当于 while(true){}，主线程陷入了死循环，阻断IO操作；setTimeout：为宏任务，不会阻塞。",
+      "fileName": "0001-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-2",
+      "text": "问题 2。Node的异步I/O原理 / 操作系统I/O模型演进 / 多路复用（multiplexing）。",
+      "fileName": "0002-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-2",
+      "text": "答案 2。多路复用（multiplexing）: 多路指多个 Socket 链接，复用指操作系统进行运算调度的最小单位线程。整体意思也就是多个网络 I/O 复用一个或少量的线程来处理 Socket。；图片资源需从 Notion 本地导出补回；轮询：会不断的轮询所负责的所有socket，当某个socket有数据到达了，就通知用户进程；select：相当于在数据库中查找一条记录没有建立索引，对所有的 socket 进行全部遍历；小明电话相约妹子在校门口，委托门卫select大爷帮忙，select大爷很敬业每出去一个人都会进行询问，但是select大爷有个限制最多只能询问1024个。；poll：基于链表来实现。",
+      "fileName": "0002-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-3",
+      "text": "问题 3。Node的异步I/O原理 / 操作系统I/O模型演进 / 同步非阻塞。",
+      "fileName": "0003-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-3",
+      "text": "答案 3。同步非阻塞：相比于同步阻塞 I/O 模式，同步非阻塞 I/O 在每次调用之后，如果数据没有就绪就会立即返回，之后重复调用来检查 I/O 操作是否就绪，这对 CPU 资源是一个极其浪费的操作；小明电话相约妹子在校门口，妹子还没准备好（出门前化妆几小时。。。），这时候的小明很执着，每隔一会儿给妹子发个信息直到妹子准备好了。；图片资源需从 Notion 本地导出补回。",
+      "fileName": "0003-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-4",
+      "text": "问题 4。Node的异步I/O原理 / 操作系统I/O模型演进 / 同步阻塞。",
+      "fileName": "0004-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-4",
+      "text": "答案 4。小明电话相约妹子在校门口，然后小明很专一、不见到妹子不回家，期间没有做任何事情，一直在等待！；图片资源需从 Notion 本地导出补回。",
+      "fileName": "0004-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-5",
+      "text": "问题 5。Node的异步I/O原理 / 操作系统I/O模型演进 / 异步IO模型：通过signal通知应用程序就绪，几乎不用。",
+      "fileName": "0005-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-5",
+      "text": "答案 5。小明告诉妹子我们在校园门口相约，之后小明没有在那干等了，而是先回宿舍休息会或者和朋友在打会球等等，妹子到校门口之后电话通知小明，我已经来啦。；图片资源需从 Notion 本地导出补回；信号驱动IO(AIO)：仅在unix上支持，不常用；小明电话相约妹子在校门口，此时妹子回复说我还没准备好（出门前化妆几小时。。。），这个时候小明也没去，而是先去干其它事情了，等妹子准备好之后电话通知小明，我已经准备好了，小明这个时候才去校门口等着和妹子的约会。。",
+      "fileName": "0005-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-6",
+      "text": "问题 6。Node多进程的两种模式。",
+      "fileName": "0006-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-6",
+      "text": "答案 6。child_process；cluster模块；是child_process的封装版本，该模块提供了更完善的API，除了能够实现多进程充分利用CPU资源以外，还能够帮助我们更好地进行进程管理和处理进程的健壮性问题；特点；可以一份代码跑main与child。",
+      "fileName": "0006-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-7",
+      "text": "问题 7。Node多进程是如何通信的？。",
+      "fileName": "0007-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-7",
+      "text": "答案 7。IPC：master可以和worker直接通信，worker间通过master作为桥梁通信；实现 IPC 的方式有多种：管道、消息队列、信号量、Domain Socket，Node.js 通过 pipe 来实现。；在没有建立IPC前，可以通过创建子进程时候指定env来传输信息。",
+      "fileName": "0007-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-8",
+      "text": "问题 8。node事件循环的各个阶段。",
+      "fileName": "0008-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-8",
+      "text": "答案 8。图片资源需从 Notion 本地导出补回；各个阶段[参考]；timers阶段：这个阶段执行setTimeout(callback) and setInterval(callback)预定的callback;；I/O callback：会执行上次事件轮询中未执行的 I/O 回调；idle/prepare: 内部；poll：这一阶段被称为轮询阶段，它主要会检测新的 I/O 相关的回调（poll queue），然后执行回调；如果没有timer；如果poll queue不为空，event loop将同步的执行queue里的callback,直至queue为空。",
+      "fileName": "0008-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-9",
+      "text": "问题 9。NodeJS是单线程吗？。",
+      "fileName": "0009-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-9",
+      "text": "答案 9。Javascript 是单线程，但是做为宿主环境的 Node.js 并非是单线程的*。",
+      "fileName": "0009-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-10",
+      "text": "问题 10。并行和并发的区别。",
+      "fileName": "0010-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-10",
+      "text": "答案 10。并发：多个队列对应一个咖啡机（node的事件循环）；并行：多个队列对应多个咖啡机（在node中需要通过cluster实现）；图片资源需从 Notion 本地导出补回。",
+      "fileName": "0010-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-11",
+      "text": "问题 11。简单说一下koa与express的区别 / koa与express对比 / 响应机制。",
+      "fileName": "0011-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-11",
+      "text": "答案 11。koa: 在 Koa 中数据的响应是通过 ctx.body 进行设置，在所有的中间件结束之后做了响应；express: 直接 res.send() 之后就立即响应了。",
+      "fileName": "0011-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-12",
+      "text": "问题 12。简单说一下koa与express的区别 / koa与express对比 / 中间件执行机制 / express。",
+      "fileName": "0012-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-12",
+      "text": "答案 12。express：基于 Callback 回调函数同步的，它不会去等待异步（Promise）完成。",
+      "fileName": "0012-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-13",
+      "text": "问题 13。简单说一下koa与express的区别 / koa与express对比 / 中间件执行机制 / koa。",
+      "fileName": "0013-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-13",
+      "text": "答案 13。koa：洋葱模型，通过koa-compose来实现[redux-compose][参考链接]。",
+      "fileName": "0013-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-14",
+      "text": "问题 14。简单说一下koa与express的区别 / koa与express对比 / handler处理方法。",
+      "fileName": "0014-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-14",
+      "text": "答案 14。express: 使用回调函数，在同一个线程上完成所有的 HTTP 请求 。容易产生回调地狱。但是可以随时返回response。；koa1：利用 generator 函数生成器 + co 来实现的 “协程响应”；koa2: 使用 ES7 的 Async/Await 替换了原来的 Generator + co 的模式，也无需引入第三方库，底层原生支持，Async/Await 现在也称为 JS 异步的终极解决方案。除非抛出错误，否则无法提前返回response。。",
+      "fileName": "0014-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-15",
+      "text": "问题 15。简述pipe的原理。",
+      "fileName": "0015-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-15",
+      "text": "答案 15。实现原理 [参考2]；主动监听源可读流的data事件，在该事件的监听函数中，向目标可写流写入数据。；若目标可写流表示该写入操作需要进行缓冲，则立刻将源可读流切换至暂停模式。；监听目标可写流的drain事件，当目标可写流里所有需要缓冲的写入操作都完毕后，将流重新切换回流动模式。；监听源可读流的end事件，相应地结束目标可写流。。",
+      "fileName": "0015-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-16",
+      "text": "问题 16。进程守护 / 进程守护 / 基础：使用detached模式退出父进程。",
+      "fileName": "0016-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-16",
+      "text": "答案 16。调用child_process.spawn创建子进程；创建的时候，设置detatched为true（底层调用setsid创建新会话）；改变子进程工作目录（如：“/” 或 “/usr/ 等）；父进程终止；外部链接。",
+      "fileName": "0016-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-17",
+      "text": "问题 17。进程守护 / 进程守护 / 进阶。",
+      "fileName": "0017-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-17",
+      "text": "答案 17。未捕获异常：当Woker遇到未捕获异常的时候，要让他优雅推出；关闭异常 Worker 进程所有的 TCP Server（将已有的连接快速断开，且不再接收新的连接），断开和 Master 的 IPC 通道，不再接受新的用户请求。；Master 立刻 fork 一个新的 Worker 进程，保证在线的『工人』总数不变。；异常 Worker 等待一段时间，处理完已经接受的请求后退出。；图片资源需从 Notion 本地导出补回；OOM、系统异常：使用graceful让当前进程直接退出。",
+      "fileName": "0017-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-18",
+      "text": "问题 18。请分析一下nodejs的setTimeOut为何不准时？。",
+      "fileName": "0018-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-18",
+      "text": "答案 18。需要回答node的事件循环机制。。",
+      "fileName": "0018-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-19",
+      "text": "问题 19。如何在node中正确处理错误。",
+      "fileName": "0019-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-19",
+      "text": "答案 19。错误处理方式；传统的callback(err, data): 不是特别推荐；try/catch；事件捕获：如uncaughtException和 unhandledRejection等等。",
+      "fileName": "0019-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-20",
+      "text": "问题 20。什么是Stream。",
+      "fileName": "0020-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-20",
+      "text": "答案 20。对输入输出设备的抽象，这里的设备可以是文件、网络、内存等。有方向性。。",
+      "fileName": "0020-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-21",
+      "text": "问题 21。什么是worker thread? 场景是什么？。",
+      "fileName": "0021-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-21",
+      "text": "答案 21。一个进程，多个线程。目的是在独立的线程中运行复杂的函数。；Worker threads are a way for a single nodejs process to offload long-running functions to a separate thread, to avoid blocking its own main loop. [source]。",
+      "fileName": "0021-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-22",
+      "text": "问题 22。事件循环与同步代码的关系。",
+      "fileName": "0022-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-22",
+      "text": "答案 22。和同步代码的关系；在当前调用栈清空之后会立即清空所有 nextTick ，之后才会进入所谓的事件循环 EventLoop 中；图片资源需从 Notion 本地导出补回。",
+      "fileName": "0022-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-23",
+      "text": "问题 23。说说Buffer的内存机制与分配原理。",
+      "fileName": "0023-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-23",
+      "text": "答案 23。机制：一旦创建，大小无法调整；分配原理：预先申请，事后分配。；Node的C++层面会预先申请内存空间（堆外空间，非V8），然后JS动态分配；详细过程；细节[可以参考朴灵大佬的「深入浅出 Node.js」]；在初次加载时就会初始化 1 个 8KB 的内存空间，buffer.js 源码有体现；根据申请的内存大小分为 小 Buffer 对象 和 大 Buffer 对象；小 Buffer 情况，会继续判断这个 slab 空间是否足够。",
+      "fileName": "0023-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-24",
+      "text": "问题 24。说一下阻塞/异步等概念的区别。",
+      "fileName": "0024-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-24",
+      "text": "答案 24。阻塞与非阻塞 I/O：发生在等待资源阶段；同步与异步 I/O：发生在使用资源阶段。",
+      "fileName": "0024-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-25",
+      "text": "问题 25。说一下uncaughtexception和unhandledRejection。",
+      "fileName": "0025-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-25",
+      "text": "答案 25。错误处理方式；传统的callback(err, data): 不是特别推荐；try/catch；事件捕获：如uncaughtException和 unhandledRejection等等。",
+      "fileName": "0025-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-26",
+      "text": "问题 26。Buffer是什么？有什么作用？。",
+      "fileName": "0026-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-26",
+      "text": "答案 26。Buffer是NodeJS的一种数据类型：缓冲区；目的：nodejs很多场景需要处理大量的二进制数据，在引入 TypedArray 之前，JavaScript 语言没有用于读取或操作二进制数据流的机制（字符串不能满足）。；应用场景；I/O操作：Stream帮我们创建了缓冲区，用此方法可以安全地读取大文件（fs.readFile会直接加载到内存）；压缩zlib.js ：Node.js 的核心库之一，其利用了缓冲区（Buffer）的功能来操作二进制数据流，提供了压缩或解压功能；加解密crypto；crypto.createCipheriv 的第二个参数 key 为 String 或 Buffer 类型。",
+      "fileName": "0026-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-27",
+      "text": "问题 27。console.log是异步还是同步。",
+      "fileName": "0027-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-27",
+      "text": "答案 27。分情况，取决于宿主环境。；文件(Files): Windows 和 POSIX 平台下都是同步；终端(TTYs): 在 Windows 平台下同步，在 POSIX 平台下异步；管道(Pipes): 在 Windows 平台下同步，在 POSIX 平台下异步。",
+      "fileName": "0027-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-28",
+      "text": "问题 28。dns解析的两种办法。",
+      "fileName": "0028-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-28",
+      "text": "答案 28。DNS；使用底层操作系统的解析：如果本地 hosts 文件被修改过了，dns.lookup() 会拿本地 hosts 文件的域名映射；使用指定DNS服务器进行解析：每次都会使用在线DNS解析，本地改host没有效果。",
+      "fileName": "0028-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-29",
+      "text": "问题 29。eventemitter是否同步？。",
+      "fileName": "0029-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-29",
+      "text": "答案 29。EventEmitter 会按照监听器注册的顺序同步地调用所有监听器。。",
+      "fileName": "0029-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-30",
+      "text": "问题 30。exports, require等是如何成为全局变量的？。",
+      "fileName": "0030-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-30",
+      "text": "答案 30。通过在文件的首尾包装为一个函数然后注入。",
+      "fileName": "0030-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-31",
+      "text": "问题 31。JavaScript 的 Set 解决什么问题。",
+      "fileName": "0031-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-31",
+      "text": "答案 31。结构简介；Set 是 ECMAScript 6 引入的集合结构，保证元素唯一，使用严格相等 (===) 进行查重。；底层保留插入顺序，支持 for...of 迭代。；常用方法：add(value)、has(value)、delete(value)、clear() 和 size 属性。；典型用法；Set 适合去重数组、跟踪正在运行的任务（如 Set ）、或分析事件是否已经处理。；与 Array 的对比；Array 允许重复，常用 indexOf/includes 检查；Set 内部立即知道是否存在，是 O(1)。。",
+      "fileName": "0031-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-32",
+      "text": "问题 32。Node的错误类型 / 错误类型 / assertion errors: assert模块触发。",
+      "fileName": "0032-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-32",
+      "text": "答案 32。assertion errors: assert模块触发。",
+      "fileName": "0032-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-33",
+      "text": "问题 33。Node的错误类型 / 错误类型 / JS errors。",
+      "fileName": "0033-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-33",
+      "text": "答案 33。EvalError: 调用 eval() 出现错误时抛出该错误；SyntaxError: 代码不符合 JavaScript 语法规范时抛出该错误；RangeError: 数组越界时抛出该错误；ReferenceError: 引用未定义的变量时抛出该错误；TypeError: 参数类型错误时抛出该错误；URIError: 误用全局的 URI 处理函数时抛出该错误。",
+      "fileName": "0033-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-34",
+      "text": "问题 34。Node的错误类型 / 错误类型 / system errors：操作系统触发。",
+      "fileName": "0034-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-34",
+      "text": "答案 34。system errors：操作系统触发。",
+      "fileName": "0034-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-35",
+      "text": "问题 35。Node的错误类型 / 错误类型 / user-specific errors。",
+      "fileName": "0035-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-35",
+      "text": "答案 35。user-specific errors：用户主动throw error。",
+      "fileName": "0035-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-36",
+      "text": "问题 36。Node的多进程是如何解决端口问题的？ / 方式 / 解决多进程监听同一端口的问题：通过句柄（sendHandler) 传输server对象。[[参考]](https://www.nodejs.red/#/nodejs/process-threads?id=nodejs%e5%a4%9a%e8%bf%9b%e7%a8%8b%e6%9e%b6%e6%9e%84%e6%a8%a1%e5%9e%8b)。",
+      "fileName": "0036-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-36",
+      "text": "答案 36。这张卡内容较短，复习时可以重点回忆它的定义、适用场景和常见追问。",
+      "fileName": "0036-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-37",
+      "text": "问题 37。Node的多进程是如何解决端口问题的？ / 两种思路。",
+      "fileName": "0037-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-37",
+      "text": "答案 37。多个端口，负载均衡；一个端口，Node采取了这种策略。",
+      "fileName": "0037-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-38",
+      "text": "问题 38。Node多进程的目的。",
+      "fileName": "0038-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-38",
+      "text": "答案 38。提升CPU利用率：开启多进程不是为了解决高并发，主要是解决了单进程模式下 Node.js CPU 利用率不足的情况，充分利用多核 CPU 的性能。；提升稳定性：防止任意错误而导致整个服务不可用。。",
+      "fileName": "0038-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-39",
+      "text": "问题 39。NodeJS的优缺点。",
+      "fileName": "0039-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-39",
+      "text": "答案 39。优点；JS运行环境，前端同学也可以开发后端程序；事件驱动：通过单线程维护事件队列，没有多线程的资源占用和上下文切换，充分利用系统资源。；非阻塞IO：能处理高并发；生态丰富；缺点；因为JS是单进程且单线程，不适合处理CPU密集型的任务（但可以通过cluster等扩展为多个worker)；不适合大内存的应用：V8内存管理机制限制（64位位1.4G，如果人为增大会导致垃圾回收效率低下）。",
+      "fileName": "0039-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-40",
+      "text": "问题 40。setTimeout和setImmediate哪个先执行？。",
+      "fileName": "0040-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-40",
+      "text": "答案 40。答案：不一定。因为setTimeout有一个最小时间1ms，如果CPU执行过于快，在小于1ms就跳过了timmer阶段的话，就会先执行setImmediate。",
+      "fileName": "0040-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-41",
+      "text": "问题 41。不同平台如何识别换行符。",
+      "fileName": "0041-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-41",
+      "text": "答案 41。各系统默认规则；Windows 习惯用 CRLF（\\r\\n），在磁盘文件和很多编辑器里可见。；Linux/Unix/macOS（modern）只写 LF（\\n），也符合 POSIX 的 newline。；历史 macOS 早期版本使用 CR（\\r）作为唯一的换行字符。；Node 处理方式；os.EOL 反映当前运行系统的换行约定，便于写入本地文件。；读取跨平台文件时先 replace(/\\r\\n/g, \"\\n\")，再做逻辑判断，避免 CR 残留。；fs.readFile + String.normalize() 或 trimEnd() 可在网络数据流中去除混合格式。。",
+      "fileName": "0041-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-42",
+      "text": "问题 42。操作系统I/O模型的演进 / 操作系统I/O模型演进 / 多路复用（multiplexing）。",
+      "fileName": "0042-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-42",
+      "text": "答案 42。多路复用（multiplexing）: 多路指多个 Socket 链接，复用指操作系统进行运算调度的最小单位线程。整体意思也就是多个网络 I/O 复用一个或少量的线程来处理 Socket。；图片资源需从 Notion 本地导出补回；轮询：会不断的轮询所负责的所有socket，当某个socket有数据到达了，就通知用户进程；select：相当于在数据库中查找一条记录没有建立索引，对所有的 socket 进行全部遍历；小明电话相约妹子在校门口，委托门卫select大爷帮忙，select大爷很敬业每出去一个人都会进行询问，但是select大爷有个限制最多只能询问1024个。；poll：基于链表来实现。",
+      "fileName": "0042-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-43",
+      "text": "问题 43。操作系统I/O模型的演进 / 操作系统I/O模型演进 / 同步非阻塞。",
+      "fileName": "0043-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-43",
+      "text": "答案 43。同步非阻塞：相比于同步阻塞 I/O 模式，同步非阻塞 I/O 在每次调用之后，如果数据没有就绪就会立即返回，之后重复调用来检查 I/O 操作是否就绪，这对 CPU 资源是一个极其浪费的操作；小明电话相约妹子在校门口，妹子还没准备好（出门前化妆几小时。。。），这时候的小明很执着，每隔一会儿给妹子发个信息直到妹子准备好了。；图片资源需从 Notion 本地导出补回。",
+      "fileName": "0043-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-44",
+      "text": "问题 44。操作系统I/O模型的演进 / 操作系统I/O模型演进 / 同步阻塞。",
+      "fileName": "0044-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-44",
+      "text": "答案 44。小明电话相约妹子在校门口，然后小明很专一、不见到妹子不回家，期间没有做任何事情，一直在等待！；图片资源需从 Notion 本地导出补回。",
+      "fileName": "0044-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-45",
+      "text": "问题 45。操作系统I/O模型的演进 / 操作系统I/O模型演进 / 异步IO模型：通过signal通知应用程序就绪，几乎不用。",
+      "fileName": "0045-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-45",
+      "text": "答案 45。小明告诉妹子我们在校园门口相约，之后小明没有在那干等了，而是先回宿舍休息会或者和朋友在打会球等等，妹子到校门口之后电话通知小明，我已经来啦。；图片资源需从 Notion 本地导出补回；信号驱动IO(AIO)：仅在unix上支持，不常用；小明电话相约妹子在校门口，此时妹子回复说我还没准备好（出门前化妆几小时。。。），这个时候小明也没去，而是先去干其它事情了，等妹子准备好之后电话通知小明，我已经准备好了，小明这个时候才去校门口等着和妹子的约会。。",
+      "fileName": "0045-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-46",
+      "text": "问题 46。什么是孤儿进程。",
+      "fileName": "0046-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-46",
+      "text": "答案 46。父进程死亡，子进程还处于可运行状态时，会被init进程（对应的进程 ppid 为 1）收养，成为孤儿进城。",
+      "fileName": "0046-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-47",
+      "text": "问题 47。什么是僵尸进程，如何清理？。",
+      "fileName": "0047-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-47",
+      "text": "答案 47。什么是：子进程死亡，父进程没有处理妥善，会让子进程有一个PCB（进程的 PID、退出状态、运行时间等）残留在进程表，直到父进程调用 wait/waitpid 来获取子进程的状态信息时，这些资源才会释放。；如何清理：把父进程杀掉，这些僵尸进程会变成孤儿进程，init进程会调用wait/waitpid把这些进程清理干净。。",
+      "fileName": "0047-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-48",
+      "text": "问题 48。什么是ECONNRESET。",
+      "fileName": "0048-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-48",
+      "text": "答案 48。ECONNRESET：服务端先于客户端关闭TCP；在长连接的前提下，服务端先于客户端关闭了 TCP，而客户端此时还未同步状态，所以存在一个错误的暂态；解决办法：把客户端的 keep-alive超时时间设置得短一些 < 短于服务端的超时时间；。",
+      "fileName": "0048-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-49",
+      "text": "问题 49。什么是socket hang up。",
+      "fileName": "0049-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-49",
+      "text": "答案 49。socket hang up：客户端先于服务端关闭TCP；在 Node.js 中当你要 response 一个请求的时候, 发现该这个 socket 已经被 \"挂断\", 就会就会报 socket hang up 错误。典型的场景是用户使用浏览器, 请求的时间有点长, 然后用户简单的按了一下 F5 刷新页面。这个操作会让浏览器取消之前的请求, 然后导致服务端 throw 了一个 socket hang up。。",
+      "fileName": "0049-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-50",
+      "text": "问题 50。什么是TTY?。",
+      "fileName": "0050-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-50",
+      "text": "答案 50。tty：teletype，即打字机。在unix中，/dev/tty*是指任何表现像打字机的设备。；没有依赖TTY的进程，即守护进程；判断是否是TTY环境：process.stdout.isTTY。",
+      "fileName": "0050-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-51",
+      "text": "问题 51。说一下Stream的四种类型。",
+      "fileName": "0051-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-51",
+      "text": "答案 51。writable: 可以调用write方法直到缓存到达highWaterMark，此时只能等到drain事件触发才能继续写入；readable： 调用push方法向缓存推入数据到达highWaterMark, 调用read方法可以读取数据数；duplex: 可读可写；transform。",
+      "fileName": "0051-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-52",
+      "text": "问题 52。在koa与express中如何返回二进制文件？。",
+      "fileName": "0052-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-52",
+      "text": "答案 52。在后端框架中使用stream返回文件。",
+      "fileName": "0052-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-53",
+      "text": "问题 53。rpc的三种方法。",
+      "fileName": "0053-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-53",
+      "text": "答案 53。rpc；thrift：facebook开发；http：gRPC。使用与调试方便一些，但是性能会差一些。；MQ：还可以用于限流。",
+      "fileName": "0053-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-54",
+      "text": "问题 54。StringDecoder和buf.toString()的区别。",
+      "fileName": "0054-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-54",
+      "text": "答案 54。StringDecoder: 是一个用于将 Buffer 拿来 decode 到 string 的模块；和toString()最大的区别是，不会出现乱码，只有在凑齐字符后才会输出。",
+      "fileName": "0054-answer.mp3"
+    }
+  ],
+  "scriptTextFile": "script/node.txt",
+  "scriptMarkdownFile": "script/node.md",
+  "finalAudioFile": "audio/node.mp3"
+}

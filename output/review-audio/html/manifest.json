@@ -1,0 +1,219 @@
+{
+  "theme": "html",
+  "title": "HTML",
+  "description": "HTML 主题卡片。",
+  "cardCount": 7,
+  "audioPattern": "question -> 5s pause -> answer -> 5s pause",
+  "cards": [
+    {
+      "cardId": "e8fddd00-80a8-4e82-8d68-90a9fc5d5ffa#01",
+      "title": "行内元素，块元素与空元素",
+      "module": "html",
+      "knowledgeType": "记忆",
+      "relativePath": "html/行内元素-块元素与空元素--e8fddd00/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "29a5c535-8cde-4d53-896d-94e430299e5d#01",
+      "title": "HTML5有哪些新特性",
+      "module": "html",
+      "knowledgeType": "记忆",
+      "relativePath": "html/html5有哪些新特性--29a5c535/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "72f9a0d6-146a-4028-982b-e3858b5fffc8#01",
+      "title": "iframe有哪些优点与缺点",
+      "module": "html",
+      "knowledgeType": "记忆",
+      "relativePath": "html/iframe有哪些优点与缺点--72f9a0d6/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "309a0104-29ab-4ab1-9fac-f4a33337fb0a#01",
+      "title": "src和href的区别",
+      "module": "html",
+      "knowledgeType": "记忆",
+      "relativePath": "html/src和href的区别--309a0104/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "6d03b28c-1211-4f33-8ed6-14eae5c4a761#01",
+      "title": "常⽤的meta标签",
+      "module": "html",
+      "knowledgeType": "记忆",
+      "relativePath": "html/常-的meta标签--6d03b28c/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "015411bb-7002-4a1f-a13b-a52174b284bd#01",
+      "title": "img的srcset属性的作⽤",
+      "module": "html",
+      "knowledgeType": "记忆",
+      "relativePath": "html/img的srcset属性的作--015411bb/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "64cefbd0-5f47-4192-b698-aed3ec5e05a6#01",
+      "title": "label的使用方法",
+      "module": "html",
+      "knowledgeType": "记忆",
+      "relativePath": "html/label的使用方法--64cefbd0/01.md",
+      "curated": false
+    }
+  ],
+  "segments": [
+    {
+      "kind": "speech",
+      "label": "question-1",
+      "text": "问题 1。行内元素，块元素与空元素。",
+      "fileName": "0001-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-1",
+      "text": "答案 1。行内：input，文本相关；块：列表、标题、p；空元素（标签中间没有内容）：img、br、input、link等等。",
+      "fileName": "0001-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-2",
+      "text": "问题 2。HTML5有哪些新特性。",
+      "fileName": "0002-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-2",
+      "text": "答案 2。新标签；语义化：header、nav、footer、article、section、aside；新媒体：audio、video；canvas；存储；localStorage；sessionStorage；API更新。",
+      "fileName": "0002-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-3",
+      "text": "问题 3。iframe有哪些优点与缺点。",
+      "fileName": "0003-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-3",
+      "text": "答案 3。优点；可以快速嵌入内容，且可以模块化管理；加载缓慢的第三方广告等，可以使用iframe来解决（业内的广告一般采用JS代码的方式投放，然而JS的执行机制是顺序加载，这就造成网页内容的展示需要等待前面的广告加载。）；缺点；无法被一些搜索引擎索识别；会产生很多页面，不容易管理。",
+      "fileName": "0003-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-4",
+      "text": "问题 4。src和href的区别。",
+      "fileName": "0004-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-4",
+      "text": "答案 4。src：source，外部资源的位置。遇到时会暂停其他资源的下载和处理，直至该资源加载执行完毕。；href：表示超文本引用，它指向一些网络资源，不会阻塞文档处理。。",
+      "fileName": "0004-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-5",
+      "text": "问题 5。常⽤的meta标签。",
+      "fileName": "0005-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-5",
+      "text": "答案 5。charset；keywords；description；viewport。",
+      "fileName": "0005-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-6",
+      "text": "问题 6。img的srcset属性的作⽤。",
+      "fileName": "0006-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-6",
+      "text": "答案 6。用于自动加载不同质量的图片。",
+      "fileName": "0006-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-7",
+      "text": "问题 7。label的使用方法。",
+      "fileName": "0007-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-7",
+      "text": "答案 7。for；包裹。",
+      "fileName": "0007-answer.mp3"
+    }
+  ],
+  "scriptTextFile": "script/html.txt",
+  "scriptMarkdownFile": "script/html.md",
+  "finalAudioFile": "audio/html.mp3"
+}

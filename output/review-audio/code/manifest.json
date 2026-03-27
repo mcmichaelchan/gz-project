@@ -1,0 +1,2019 @@
+{
+  "theme": "code",
+  "title": "代码题",
+  "description": "所有 knowledge_type=编程 的卡片，答案只播报思路，不读代码。",
+  "cardCount": 67,
+  "audioPattern": "question -> 5s pause -> answer -> 5s pause",
+  "cards": [
+    {
+      "cardId": "e8a43ef4-f596-4795-a30e-50db0c0a1dc7#01",
+      "title": "深浅拷贝",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/深浅拷贝--e8a43ef4/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "7a28b48f-4528-40be-a500-1992153f662c#01",
+      "title": "手写防抖",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/手写防抖--7a28b48f/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "1f6a55a3-32a4-4a51-aa26-cb5490c01082#01",
+      "title": "手写截流 / 使用定时器",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/手写截流--1f6a55a3/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "1f6a55a3-32a4-4a51-aa26-cb5490c01082#02",
+      "title": "手写截流 / 使用时间戳",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/手写截流--1f6a55a3/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "04c2d735-377e-4040-ab64-469eff35d2f8#01",
+      "title": "手写apply",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/手写apply--04c2d735/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "eee147bd-7d99-4ab5-a49f-9f1d96d12567#01",
+      "title": "手写bind",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/手写bind--eee147bd/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "f3f57a88-caf2-46f7-9fa5-bb787c8e61a0#01",
+      "title": "手写call",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/手写call--f3f57a88/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "11aa4129-fa50-49a3-b146-ce5b6d6e4f90#02",
+      "title": "JS推荐的与不推荐的继承方法 / 不推荐的方式 / 构造函数继承",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/js推荐的与不推荐的继承方法--11aa4129/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "11aa4129-fa50-49a3-b146-ce5b6d6e4f90#03",
+      "title": "JS推荐的与不推荐的继承方法 / 不推荐的方式 / 组合继承：注意要将prototype中的constructor改回来",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/js推荐的与不推荐的继承方法--11aa4129/03.md",
+      "curated": false
+    },
+    {
+      "cardId": "11aa4129-fa50-49a3-b146-ce5b6d6e4f90#01",
+      "title": "JS推荐的与不推荐的继承方法 / 不推荐的方式 / prototype继承",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/js推荐的与不推荐的继承方法--11aa4129/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "11aa4129-fa50-49a3-b146-ce5b6d6e4f90#06",
+      "title": "JS推荐的与不推荐的继承方法 / 推荐的方法 / 深拷贝继承：另一种使用Object.create的方法",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/js推荐的与不推荐的继承方法--11aa4129/06.md",
+      "curated": false
+    },
+    {
+      "cardId": "11aa4129-fa50-49a3-b146-ce5b6d6e4f90#05",
+      "title": "JS推荐的与不推荐的继承方法 / 推荐的方法 / 优雅的原型继承：使用Object.create",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/js推荐的与不推荐的继承方法--11aa4129/05.md",
+      "curated": false
+    },
+    {
+      "cardId": "11aa4129-fa50-49a3-b146-ce5b6d6e4f90#04",
+      "title": "JS推荐的与不推荐的继承方法 / 推荐的方法 / ES6",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/js推荐的与不推荐的继承方法--11aa4129/04.md",
+      "curated": false
+    },
+    {
+      "cardId": "237daf0f-5210-49fa-8eeb-5b1bac910da7#01",
+      "title": "手写partial",
+      "module": "ts",
+      "knowledgeType": "编程",
+      "relativePath": "ts/手写partial--237daf0f/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "9af58565-f7d3-4084-b54c-4cc518d36f76#02",
+      "title": "实现常见的两栏布局 / 两栏：左定宽，右自由拉伸 / 浮动+宽度auto",
+      "module": "css",
+      "knowledgeType": "编程",
+      "relativePath": "css/实现常见的两栏布局--9af58565/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "9af58565-f7d3-4084-b54c-4cc518d36f76#03",
+      "title": "实现常见的两栏布局 / 两栏：左定宽，右自由拉伸 / 浮动+BFC",
+      "module": "css",
+      "knowledgeType": "编程",
+      "relativePath": "css/实现常见的两栏布局--9af58565/03.md",
+      "curated": false
+    },
+    {
+      "cardId": "9af58565-f7d3-4084-b54c-4cc518d36f76#04",
+      "title": "实现常见的两栏布局 / 两栏：左定宽，右自由拉伸 / 绝对定位",
+      "module": "css",
+      "knowledgeType": "编程",
+      "relativePath": "css/实现常见的两栏布局--9af58565/04.md",
+      "curated": false
+    },
+    {
+      "cardId": "9af58565-f7d3-4084-b54c-4cc518d36f76#01",
+      "title": "实现常见的两栏布局 / 两栏：左定宽，右自由拉伸 / flex",
+      "module": "css",
+      "knowledgeType": "编程",
+      "relativePath": "css/实现常见的两栏布局--9af58565/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "e1fb3230-d0e8-4fe1-a328-c44ad9436a9e#01",
+      "title": "实现常见的三栏布局 / 常见方案回顾",
+      "module": "css",
+      "knowledgeType": "编程",
+      "relativePath": "css/实现常见的三栏布局--e1fb3230/01.md",
+      "curated": true
+    },
+    {
+      "cardId": "e1fb3230-d0e8-4fe1-a328-c44ad9436a9e#03",
+      "title": "实现常见的三栏布局 / 三栏：**左右两栏宽度固定，中间自适应的布局** / 利用浮动：左右浮动，中间一栏必须放到最后",
+      "module": "css",
+      "knowledgeType": "编程",
+      "relativePath": "css/实现常见的三栏布局--e1fb3230/03.md",
+      "curated": false
+    },
+    {
+      "cardId": "e1fb3230-d0e8-4fe1-a328-c44ad9436a9e#04",
+      "title": "实现常见的三栏布局 / 三栏：**左右两栏宽度固定，中间自适应的布局** / 圣杯",
+      "module": "css",
+      "knowledgeType": "编程",
+      "relativePath": "css/实现常见的三栏布局--e1fb3230/04.md",
+      "curated": false
+    },
+    {
+      "cardId": "e1fb3230-d0e8-4fe1-a328-c44ad9436a9e#05",
+      "title": "实现常见的三栏布局 / 三栏：**左右两栏宽度固定，中间自适应的布局** / 双飞翼：和圣杯非常类似",
+      "module": "css",
+      "knowledgeType": "编程",
+      "relativePath": "css/实现常见的三栏布局--e1fb3230/05.md",
+      "curated": false
+    },
+    {
+      "cardId": "e1fb3230-d0e8-4fe1-a328-c44ad9436a9e#02",
+      "title": "实现常见的三栏布局 / 三栏：**左右两栏宽度固定，中间自适应的布局** / flex",
+      "module": "css",
+      "knowledgeType": "编程",
+      "relativePath": "css/实现常见的三栏布局--e1fb3230/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "b9cee10e-9f1b-49c2-8fe2-5300eb6adfc7#01",
+      "title": "如何判断元素是否到达可视区域",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/如何判断元素是否到达可视区域--b9cee10e/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "7690dbf1-a784-49fc-ab4c-7760219ee938#01",
+      "title": "手写数组扁平",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/手写数组扁平--7690dbf1/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "56e7abe3-6842-4e07-b2d4-5f66b06a2902#01",
+      "title": "手写阻塞性的sleep函数",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/手写阻塞性的sleep函数--56e7abe3/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "f11d16ef-da26-480c-a267-d9192ca04c4f#01",
+      "title": "手写ajax",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/手写ajax--f11d16ef/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "27199b9f-bb38-4aaa-8895-89039dac1a7d#01",
+      "title": "手写ES6迭代器",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/手写es6迭代器--27199b9f/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "8330b88f-d69f-4003-a67f-c8d22e72334f#01",
+      "title": "手写new",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/手写new--8330b88f/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "ad84f511-19b0-4675-88d7-6ba9aa0d489b#01",
+      "title": "设计⼀个类型⼯具 Diff<T, U> ,我们要找出 T 类型中 U 不包含的部分",
+      "module": "ts",
+      "knowledgeType": "编程",
+      "relativePath": "ts/设计-个类型-具-diff-t-u-我们要找出-t-类型中-u-不包含的部分--ad84f511/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "4bb0e13b-c123-4c67-bbe6-bb1ee0b1a0d5#01",
+      "title": "手写从一个interface中提取所有函数的名称",
+      "module": "ts",
+      "knowledgeType": "编程",
+      "relativePath": "ts/手写从一个interface中提取所有函数的名称--4bb0e13b/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "d06c1414-cbac-466c-8487-8cec67e64434#01",
+      "title": "手写Exclude的实现",
+      "module": "ts",
+      "knowledgeType": "编程",
+      "relativePath": "ts/手写exclude的实现--d06c1414/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "05d7a10d-3f00-483a-90c3-155c225e08a6#01",
+      "title": "手写merge类型",
+      "module": "ts",
+      "knowledgeType": "编程",
+      "relativePath": "ts/手写merge类型--05d7a10d/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "04fc04c9-97c4-4049-af03-006169790a98#01",
+      "title": "手写Omit",
+      "module": "ts",
+      "knowledgeType": "编程",
+      "relativePath": "ts/手写omit--04fc04c9/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "914928b1-90b4-4aba-a0ec-68bbd9fa8c5c#01",
+      "title": "手写pick函数的签名",
+      "module": "ts",
+      "knowledgeType": "编程",
+      "relativePath": "ts/手写pick函数的签名--914928b1/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "77e4d33e-717c-498a-b0b5-cbc7741702a2#01",
+      "title": "tuple转union",
+      "module": "ts",
+      "knowledgeType": "编程",
+      "relativePath": "ts/tuple转union--77e4d33e/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "bfb4244b-8de6-4c43-860e-28030874a755#01",
+      "title": "实现一个三角形",
+      "module": "css",
+      "knowledgeType": "编程",
+      "relativePath": "css/实现一个三角形--bfb4244b/01.md",
+      "curated": true
+    },
+    {
+      "cardId": "3f22a78e-2c8f-41ec-b497-ab04de737107#01",
+      "title": "实现一个扇形",
+      "module": "css",
+      "knowledgeType": "编程",
+      "relativePath": "css/实现一个扇形--3f22a78e/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "d6e7d97a-05b8-4e45-9dc3-030ff8ed8ebe#01",
+      "title": "如何预防缓存失效导致的雪崩",
+      "module": "node",
+      "knowledgeType": "编程",
+      "relativePath": "node/如何预防缓存失效导致的雪崩--d6e7d97a/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "ff33554d-d746-4a04-a589-b27ee71aec3e#01",
+      "title": "手写一个console.log",
+      "module": "node",
+      "knowledgeType": "编程",
+      "relativePath": "node/手写一个console-log--ff33554d/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "5bfa8662-f808-4d2e-9439-2ce09aec1622#01",
+      "title": "手写http服务",
+      "module": "node",
+      "knowledgeType": "编程",
+      "relativePath": "node/手写http服务--5bfa8662/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "ac040407-238e-4320-9f26-56df68994264#01",
+      "title": "手写util.promisify",
+      "module": "node",
+      "knowledgeType": "编程",
+      "relativePath": "node/手写util-promisify--ac040407/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "45b15fc3-323e-44b6-8638-e32e1c676f22#01",
+      "title": "用net模块手写简单的TCP客户端与服务端 / 服务端",
+      "module": "node",
+      "knowledgeType": "编程",
+      "relativePath": "node/用net模块手写简单的tcp客户端与服务端--45b15fc3/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "45b15fc3-323e-44b6-8638-e32e1c676f22#02",
+      "title": "用net模块手写简单的TCP客户端与服务端 / 客户端",
+      "module": "node",
+      "knowledgeType": "编程",
+      "relativePath": "node/用net模块手写简单的tcp客户端与服务端--45b15fc3/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "03fddb7b-3ce0-47b3-b4e3-87cc904a5165#01",
+      "title": "用Stream从a.js复制内容到b.js",
+      "module": "node",
+      "knowledgeType": "编程",
+      "relativePath": "node/用stream从a-js复制内容到b-js--03fddb7b/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "03520672-c78c-45e5-89a6-10fa0a3af121#01",
+      "title": "如何手写偏函数（Bind 部分语义）",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/手写偏函数：相当于bind的部分功能--03520672/01.md",
+      "curated": true
+    },
+    {
+      "cardId": "221eb914-0f17-4d89-85e2-90d087edef2f#01",
+      "title": "手写函数记忆",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/手写函数记忆--221eb914/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "2e7f6f35-6b02-4d71-bbc3-75ee4f8104c7#01",
+      "title": "手写函数组合",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/手写函数组合--2e7f6f35/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "e2e2520f-9ea9-425f-a5f4-822744ad3db8#01",
+      "title": "手写懒惰函数：只执行一次",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/手写懒惰函数-只执行一次--e2e2520f/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "53b67542-3a27-4858-a879-68c1c120f551#01",
+      "title": "手写类装饰器与方法装饰器",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/手写类装饰器与方法装饰器--53b67542/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "bf06b911-05b7-40f0-ace8-dfffe4cef8dd#01",
+      "title": "手写尾调用（递归）",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/手写尾调用-递归--bf06b911/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "ada1ad36-6b9b-4472-b1ea-7658a7b2a8f3#01",
+      "title": "手写curry化: 一个参数变为一个函数",
+      "module": "JS",
+      "knowledgeType": "编程",
+      "relativePath": "js/手写curry化-一个参数变为一个函数--ada1ad36/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "c8fe0f61-0335-47e9-b9f0-93786cb30ac4#01",
+      "title": "union转intersection",
+      "module": "ts",
+      "knowledgeType": "编程",
+      "relativePath": "ts/union转intersection--c8fe0f61/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "4fe5cda4-8cc8-4e97-b1ea-0855e149c84c#01",
+      "title": "实现一个随着父元素缩放的正方形",
+      "module": "css",
+      "knowledgeType": "编程",
+      "relativePath": "css/实现一个随着父元素缩放的正方形--4fe5cda4/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "65aafb7a-ae2a-4655-92e3-754f196a1827#01",
+      "title": "手写koa的compose",
+      "module": "node",
+      "knowledgeType": "编程",
+      "relativePath": "node/手写koa的compose--65aafb7a/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "9699a3ca-34d0-48cd-bb01-9d4fef080fc1#01",
+      "title": "二分查找 / 关联leetcode",
+      "module": "算法",
+      "knowledgeType": "编程",
+      "relativePath": "算法/二分查找--9699a3ca/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "9699a3ca-34d0-48cd-bb01-9d4fef080fc1#03",
+      "title": "二分查找 / 解法 / 递归",
+      "module": "算法",
+      "knowledgeType": "编程",
+      "relativePath": "算法/二分查找--9699a3ca/03.md",
+      "curated": false
+    },
+    {
+      "cardId": "9699a3ca-34d0-48cd-bb01-9d4fef080fc1#02",
+      "title": "二分查找 / 解法 / 非递归",
+      "module": "算法",
+      "knowledgeType": "编程",
+      "relativePath": "算法/二分查找--9699a3ca/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "ec5dddbe-86cb-4fd6-b9dc-255ace15c350#01",
+      "title": "双指针 / 适用场景",
+      "module": "算法",
+      "knowledgeType": "编程",
+      "relativePath": "算法/双指针--ec5dddbe/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "ec5dddbe-86cb-4fd6-b9dc-255ace15c350#02",
+      "title": "双指针 / 思路",
+      "module": "算法",
+      "knowledgeType": "编程",
+      "relativePath": "算法/双指针--ec5dddbe/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "ec5dddbe-86cb-4fd6-b9dc-255ace15c350#03",
+      "title": "双指针 / 相关题目",
+      "module": "算法",
+      "knowledgeType": "编程",
+      "relativePath": "算法/双指针--ec5dddbe/03.md",
+      "curated": false
+    },
+    {
+      "cardId": "9e8d93c7-ae2c-4d7a-9a23-3446a2a22ba3#01",
+      "title": "BFS/DFS / 解题模版",
+      "module": "算法",
+      "knowledgeType": "编程",
+      "relativePath": "算法/bfs-dfs--9e8d93c7/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "9e8d93c7-ae2c-4d7a-9a23-3446a2a22ba3#02",
+      "title": "BFS/DFS / 适用场景",
+      "module": "算法",
+      "knowledgeType": "编程",
+      "relativePath": "算法/bfs-dfs--9e8d93c7/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "9e8d93c7-ae2c-4d7a-9a23-3446a2a22ba3#03",
+      "title": "BFS/DFS / 题目",
+      "module": "算法",
+      "knowledgeType": "编程",
+      "relativePath": "算法/bfs-dfs--9e8d93c7/03.md",
+      "curated": false
+    },
+    {
+      "cardId": "90da0046-47c9-409b-bbc4-c6cf2ba2184c#01",
+      "title": "类型递归：把一个object的所有字段都变成可选",
+      "module": "ts",
+      "knowledgeType": "编程",
+      "relativePath": "ts/类型递归-把一个object的所有字段都变成可选--90da0046/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "b47bfa33-c0fe-4a50-9243-593133d76557#01",
+      "title": "手写获取函数返回类型的工具类型ReturnType<T>",
+      "module": "ts",
+      "knowledgeType": "编程",
+      "relativePath": "ts/手写获取函数返回类型的工具类型returntype-t--b47bfa33/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "de293a55-aa28-4993-b87a-719b440d9ea1#01",
+      "title": "如何同步获取用户的输入？",
+      "module": "node",
+      "knowledgeType": "编程",
+      "relativePath": "node/如何同步获取用户的输入--de293a55/01.md",
+      "curated": false
+    }
+  ],
+  "segments": [
+    {
+      "kind": "speech",
+      "label": "question-1",
+      "text": "问题 1。JS 模块。深浅拷贝。",
+      "fileName": "0001-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-1",
+      "text": "思路 1。这道题的思路是：浅拷贝；数组；使用slice/concat等方法；使用es6的…；obj：使用es6的…。",
+      "fileName": "0001-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-2",
+      "text": "问题 2。JS 模块。手写防抖。",
+      "fileName": "0002-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-2",
+      "text": "思路 2。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0002-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-3",
+      "text": "问题 3。JS 模块。手写截流 / 使用定时器。",
+      "fileName": "0003-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-3",
+      "text": "思路 3。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0003-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-4",
+      "text": "问题 4。JS 模块。手写截流 / 使用时间戳。",
+      "fileName": "0004-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-4",
+      "text": "思路 4。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0004-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-5",
+      "text": "问题 5。JS 模块。手写apply。",
+      "fileName": "0005-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-5",
+      "text": "思路 5。这道题的思路是：函数设置为ctx的属性；执行函数；从ctx中删除函数。",
+      "fileName": "0005-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-6",
+      "text": "问题 6。JS 模块。手写bind。",
+      "fileName": "0006-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-6",
+      "text": "思路 6。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0006-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-7",
+      "text": "问题 7。JS 模块。手写call。",
+      "fileName": "0007-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-7",
+      "text": "思路 7。这道题的思路是：函数设置为ctx的属性；执行函数；从ctx中删除函数。",
+      "fileName": "0007-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-8",
+      "text": "问题 8。JS 模块。JS推荐的与不推荐的继承方法 / 不推荐的方式 / 构造函数继承。",
+      "fileName": "0008-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-8",
+      "text": "思路 8。这道题的思路是：缺点：无法继承父类原型链的方法。",
+      "fileName": "0008-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-9",
+      "text": "问题 9。JS 模块。JS推荐的与不推荐的继承方法 / 不推荐的方式 / 组合继承：注意要将prototype中的constructor改回来。",
+      "fileName": "0009-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-9",
+      "text": "思路 9。这道题的思路是：缺点：要调用父类构造函数两次，效率低。",
+      "fileName": "0009-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-10",
+      "text": "问题 10。JS 模块。JS推荐的与不推荐的继承方法 / 不推荐的方式 / prototype继承。",
+      "fileName": "0010-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-10",
+      "text": "思路 10。这道题的思路是：缺点：不能给父构造函数传参。",
+      "fileName": "0010-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-11",
+      "text": "问题 11。JS 模块。JS推荐的与不推荐的继承方法 / 推荐的方法 / 深拷贝继承：另一种使用Object.create的方法。",
+      "fileName": "0011-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-11",
+      "text": "思路 11。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0011-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-12",
+      "text": "问题 12。JS 模块。JS推荐的与不推荐的继承方法 / 推荐的方法 / 优雅的原型继承：使用Object.create。",
+      "fileName": "0012-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-12",
+      "text": "思路 12。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0012-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-13",
+      "text": "问题 13。JS 模块。JS推荐的与不推荐的继承方法 / 推荐的方法 / ES6。",
+      "fileName": "0013-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-13",
+      "text": "思路 13。这道题的思路是：ES6。",
+      "fileName": "0013-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-14",
+      "text": "问题 14。ts 模块。手写partial。",
+      "fileName": "0014-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-14",
+      "text": "思路 14。这道题的思路是：使用映射类型语法[K in Keys]（相当于从keyof中拿到每一项）。",
+      "fileName": "0014-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-15",
+      "text": "问题 15。css 模块。实现常见的两栏布局 / 两栏：左定宽，右自由拉伸 / 浮动+宽度auto。",
+      "fileName": "0015-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-15",
+      "text": "思路 15。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0015-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-16",
+      "text": "问题 16。css 模块。实现常见的两栏布局 / 两栏：左定宽，右自由拉伸 / 浮动+BFC。",
+      "fileName": "0016-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-16",
+      "text": "思路 16。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0016-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-17",
+      "text": "问题 17。css 模块。实现常见的两栏布局 / 两栏：左定宽，右自由拉伸 / 绝对定位。",
+      "fileName": "0017-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-17",
+      "text": "思路 17。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0017-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-18",
+      "text": "问题 18。css 模块。实现常见的两栏布局 / 两栏：左定宽，右自由拉伸 / flex。",
+      "fileName": "0018-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-18",
+      "text": "思路 18。这道题的思路是：flex。",
+      "fileName": "0018-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-19",
+      "text": "问题 19。css 模块。实现常见的三栏布局 / 常见方案回顾。",
+      "fileName": "0019-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-19",
+      "text": "思路 19。这道题的思路是：Flexbox（推荐）；把容器设为 display: flex;；左右两栏设固定 width，中间设 flex: 1，就会自动拉伸占剩余空间。；浮动 + 负 Margin；左栏右栏浮动，各设定宽度；中栏使用 margin: 0 220px 拉开空间。。",
+      "fileName": "0019-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-20",
+      "text": "问题 20。css 模块。实现常见的三栏布局 / 三栏：左右两栏宽度固定，中间自适应的布局 / 利用浮动：左右浮动，中间一栏必须放到最后。",
+      "fileName": "0020-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-20",
+      "text": "思路 20。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0020-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-21",
+      "text": "问题 21。css 模块。实现常见的三栏布局 / 三栏：左右两栏宽度固定，中间自适应的布局 / 圣杯。",
+      "fileName": "0021-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-21",
+      "text": "思路 21。这道题的思路是：middle放在最前面，宽度100%，外容器设置padding（left和right）；所有元素都left浮动；通过margin移动左右两条和middle同一行（一个-100%，一个-200px）；通过相对定位移动左右两条；外部链接。",
+      "fileName": "0021-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-22",
+      "text": "问题 22。css 模块。实现常见的三栏布局 / 三栏：左右两栏宽度固定，中间自适应的布局 / 双飞翼：和圣杯非常类似。",
+      "fileName": "0022-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-22",
+      "text": "思路 22。这道题的思路是：图片资源需从 Notion 本地导出补回；外部链接。",
+      "fileName": "0022-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-23",
+      "text": "问题 23。css 模块。实现常见的三栏布局 / 三栏：左右两栏宽度固定，中间自适应的布局 / flex。",
+      "fileName": "0023-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-23",
+      "text": "思路 23。这道题的思路是：flex。",
+      "fileName": "0023-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-24",
+      "text": "问题 24。JS 模块。如何判断元素是否到达可视区域。",
+      "fileName": "0024-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-24",
+      "text": "思路 24。这道题的思路是：img.offsetTop < window.innerHeight + document.body.scrollTop;；图片资源需从 Notion 本地导出补回。",
+      "fileName": "0024-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-25",
+      "text": "问题 25。JS 模块。手写数组扁平。",
+      "fileName": "0025-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-25",
+      "text": "思路 25。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0025-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-26",
+      "text": "问题 26。JS 模块。手写阻塞性的sleep函数。",
+      "fileName": "0026-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-26",
+      "text": "思路 26。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0026-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-27",
+      "text": "问题 27。JS 模块。手写ajax。",
+      "fileName": "0027-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-27",
+      "text": "思路 27。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0027-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-28",
+      "text": "问题 28。JS 模块。手写ES6迭代器。",
+      "fileName": "0028-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-28",
+      "text": "思路 28。这道题的思路是：迭代器特点；有next方法，该方法执行后返回结果对象；结果对象包含done和value。",
+      "fileName": "0028-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-29",
+      "text": "问题 29。JS 模块。手写new。",
+      "fileName": "0029-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-29",
+      "text": "思路 29。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0029-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-30",
+      "text": "问题 30。ts 模块。设计⼀个类型⼯具 Diff ,我们要找出 T 类型中 U 不包含的部分。",
+      "fileName": "0030-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-30",
+      "text": "思路 30。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0030-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-31",
+      "text": "问题 31。ts 模块。手写从一个interface中提取所有函数的名称。",
+      "fileName": "0031-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-31",
+      "text": "思路 31。这道题的思路是：中括号内的类型如下，因此最后需要[keyof T]把函数名称拿出来(never代表什么都不是)。",
+      "fileName": "0031-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-32",
+      "text": "问题 32。ts 模块。手写Exclude的实现。",
+      "fileName": "0032-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-32",
+      "text": "思路 32。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0032-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-33",
+      "text": "问题 33。ts 模块。手写merge类型。",
+      "fileName": "0033-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-33",
+      "text": "思路 33。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0033-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-34",
+      "text": "问题 34。ts 模块。手写Omit。",
+      "fileName": "0034-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-34",
+      "text": "思路 34。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0034-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-35",
+      "text": "问题 35。ts 模块。手写pick函数的签名。",
+      "fileName": "0035-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-35",
+      "text": "思路 35。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0035-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-36",
+      "text": "问题 36。ts 模块。tuple转union。",
+      "fileName": "0036-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-36",
+      "text": "思路 36。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0036-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-37",
+      "text": "问题 37。css 模块。实现一个三角形。",
+      "fileName": "0037-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-37",
+      "text": "思路 37。这道题的思路是：border 技巧；Start with a zero-size box (width: 0; height: 0;) so only the borders remain visible.；Apply transparent borders on three sides and a solid border-top (or whichever edge should form the triangle).。",
+      "fileName": "0037-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-38",
+      "text": "问题 38。css 模块。实现一个扇形。",
+      "fileName": "0038-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-38",
+      "text": "思路 38。这道题的思路是：核心思路：0宽0高的盒子，配合border-radius。",
+      "fileName": "0038-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-39",
+      "text": "问题 39。node 模块。如何预防缓存失效导致的雪崩。",
+      "fileName": "0039-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-39",
+      "text": "思路 39。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0039-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-40",
+      "text": "问题 40。node 模块。手写一个console.log。",
+      "fileName": "0040-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-40",
+      "text": "思路 40。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0040-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-41",
+      "text": "问题 41。node 模块。手写http服务。",
+      "fileName": "0041-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-41",
+      "text": "思路 41。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0041-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-42",
+      "text": "问题 42。node 模块。手写util.promisify。",
+      "fileName": "0042-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-42",
+      "text": "思路 42。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0042-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-43",
+      "text": "问题 43。node 模块。用net模块手写简单的TCP客户端与服务端 / 服务端。",
+      "fileName": "0043-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-43",
+      "text": "思路 43。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0043-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-44",
+      "text": "问题 44。node 模块。用net模块手写简单的TCP客户端与服务端 / 客户端。",
+      "fileName": "0044-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-44",
+      "text": "思路 44。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0044-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-45",
+      "text": "问题 45。node 模块。用Stream从a.js复制内容到b.js。",
+      "fileName": "0045-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-45",
+      "text": "思路 45。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0045-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-46",
+      "text": "问题 46。JS 模块。如何手写偏函数（Bind 部分语义）。",
+      "fileName": "0046-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-46",
+      "text": "思路 46。这道题的思路是：目标；bind 创建一个新函数并把 this 与部分参数“固定住”，手写偏函数就是把这些步骤拆开。；核心实现；关键步骤；接收原始函数 func 和需要“预填”的 fixedArgs。。",
+      "fileName": "0046-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-47",
+      "text": "问题 47。JS 模块。手写函数记忆。",
+      "fileName": "0047-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-47",
+      "text": "思路 47。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0047-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-48",
+      "text": "问题 48。JS 模块。手写函数组合。",
+      "fileName": "0048-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-48",
+      "text": "思路 48。这道题的思路是：什么是组合？；实现。",
+      "fileName": "0048-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-49",
+      "text": "问题 49。JS 模块。手写懒惰函数：只执行一次。",
+      "fileName": "0049-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-49",
+      "text": "思路 49。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0049-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-50",
+      "text": "问题 50。JS 模块。手写类装饰器与方法装饰器。",
+      "fileName": "0050-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-50",
+      "text": "思路 50。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0050-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-51",
+      "text": "问题 51。JS 模块。手写尾调用（递归）。",
+      "fileName": "0051-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-51",
+      "text": "思路 51。这道题的思路是：尾部调用: 这样子上一个函数的上下文就销毁了；非尾部调用：上一个函数的上下文仍然存在。",
+      "fileName": "0051-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-52",
+      "text": "问题 52。JS 模块。手写curry化: 一个参数变为一个函数。",
+      "fileName": "0052-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-52",
+      "text": "思路 52。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0052-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-53",
+      "text": "问题 53。ts 模块。union转intersection。",
+      "fileName": "0053-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-53",
+      "text": "思路 53。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0053-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-54",
+      "text": "问题 54。css 模块。实现一个随着父元素缩放的正方形。",
+      "fileName": "0054-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-54",
+      "text": "思路 54。这道题的思路是：核心思路：0高度，利用padding-bottom撑开。。",
+      "fileName": "0054-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-55",
+      "text": "问题 55。node 模块。手写koa的compose。",
+      "fileName": "0055-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-55",
+      "text": "思路 55。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0055-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-56",
+      "text": "问题 56。算法 模块。二分查找 / 关联leetcode。",
+      "fileName": "0056-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-56",
+      "text": "思路 56。这道题的思路是：https://leetcode.cn/problems/binary-search/；https://leetcode.cn/problems/first-bad-version/；https://leetcode.cn/problems/search-insert-position/。",
+      "fileName": "0056-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-57",
+      "text": "问题 57。算法 模块。二分查找 / 解法 / 递归。",
+      "fileName": "0057-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-57",
+      "text": "思路 57。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0057-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-58",
+      "text": "问题 58。算法 模块。二分查找 / 解法 / 非递归。",
+      "fileName": "0058-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-58",
+      "text": "思路 58。这道题的思路是：定义当前的左，右下标，result；计算中间下标；普通：const midIndex = Math.floor((minIndex + maxIndex) /2)；右移：const midIndex = Number(minIndex + ((maxIndex - minIndex) >> 1))；循环/递归条件是：minIndex<=maxIndex。",
+      "fileName": "0058-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-59",
+      "text": "问题 59。算法 模块。双指针 / 适用场景。",
+      "fileName": "0059-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-59",
+      "text": "思路 59。这道题的思路是：有序数组，答案在两侧（如有序数组平方后排序）；维持原顺序，位移类型；全部位移：定义移动前和移动后的索引；部分位移：定义位移完成和未完成的索引（冒泡排序的特殊变种？）；反转字符串：前后指针交换位置。",
+      "fileName": "0059-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-60",
+      "text": "问题 60。算法 模块。双指针 / 思路。",
+      "fileName": "0060-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-60",
+      "text": "思路 60。这道题的思路是：定义左右指针；使用循环，条件是左指针≤右指针。；分情况讨论；左指针=右指针，那么结束循环；左指针的数>右指针的数，移动右/左指针。",
+      "fileName": "0060-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-61",
+      "text": "问题 61。算法 模块。双指针 / 相关题目。",
+      "fileName": "0061-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-61",
+      "text": "思路 61。这道题的思路是：有序数组的平方；轮转数组：左右指针分别指向位移前和位移后的位置，额外使用map来记录被覆盖的索引的原值实现原地位移；移动零到末尾：左右指针分别指向位移完全（连续非0的索引）和待评估的索引，当待评估指针遇到非零数的时候，将非0数往位移完全的下一位交换。；两数之和；解法1：使用双指针，一首一尾。如果和>target，则尾部左移；否则头部右移。",
+      "fileName": "0061-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-62",
+      "text": "问题 62。算法 模块。BFS/DFS / 解题模版。",
+      "fileName": "0062-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-62",
+      "text": "思路 62。这道题的思路是：DFS：先序遍历；BFS：本质是一个队列；普通；需要层：增加一个level的信息，同时在遍历queue的时候，记录一下每层的size。",
+      "fileName": "0062-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-63",
+      "text": "问题 63。算法 模块。BFS/DFS / 适用场景。",
+      "fileName": "0063-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-63",
+      "text": "思路 63。这道题的思路是：图的遍历；DFS（先序遍历）：一般是计算最远/最大面积；BFS层遍历：一般是统计最近的路径/上下左右相关；树的遍历。",
+      "fileName": "0063-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-64",
+      "text": "问题 64。算法 模块。BFS/DFS / 题目。",
+      "fileName": "0064-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-64",
+      "text": "思路 64。这道题的思路是：图像渲染：非常简单的图遍历（DFS）；岛屿的最大面积：图的遍历，需要防止重复计算；合并二叉树：简单的先序遍历；填充每个节点的下一个右侧节点指针：BFS层遍历；01 矩阵: 图BFS层遍历，初始把所有0入列，然后开始层遍历。当遇到1的时候，这一层就是这个1最近的0的距离。。",
+      "fileName": "0064-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-65",
+      "text": "问题 65。ts 模块。类型递归：把一个object的所有字段都变成可选。",
+      "fileName": "0065-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-65",
+      "text": "思路 65。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0065-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-66",
+      "text": "问题 66。ts 模块。手写获取函数返回类型的工具类型ReturnType。",
+      "fileName": "0066-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-66",
+      "text": "思路 66。这道题的思路是：先明确输入输出，再拆成关键步骤实现，最后处理边界条件和异常情况。",
+      "fileName": "0066-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-67",
+      "text": "问题 67。node 模块。如何同步获取用户的输入？。",
+      "fileName": "0067-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-67",
+      "text": "思路 67。这道题的思路是：核心思路：获取stdin的file descriptor，然后调用readSync。；同步获取用户的输入：读取 Node.js 进程中的输入流 (即 process.stdin 这个 stream) 的数据 [参考]。",
+      "fileName": "0067-answer.mp3"
+    }
+  ],
+  "scriptTextFile": "script/code.txt",
+  "scriptMarkdownFile": "script/code.md",
+  "finalAudioFile": "audio/code.mp3"
+}

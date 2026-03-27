@@ -1,0 +1,1479 @@
+{
+  "theme": "performance",
+  "title": "性能优化",
+  "description": "性能指标、白屏、长列表、渲染和加载优化。",
+  "cardCount": 49,
+  "audioPattern": "question -> 5s pause -> answer -> 5s pause",
+  "cards": [
+    {
+      "cardId": "c3d4e5f6-0000-4000-8000-000000000003#01",
+      "title": "白屏问题怎么排查",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/白屏排查--c3d4e5f6/01.md",
+      "curated": true
+    },
+    {
+      "cardId": "3bfe8990-b338-4e69-872c-8abbd4640c44#06",
+      "title": "从交互层面说说性能优化的方法 / 交互阶段 / ⁉️题目：如何渲染几万条数据并不卡住界面",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从交互层面说说性能优化的方法--3bfe8990/06.md",
+      "curated": false
+    },
+    {
+      "cardId": "3bfe8990-b338-4e69-872c-8abbd4640c44#04",
+      "title": "从交互层面说说性能优化的方法 / 交互阶段 / 避免布局抖动",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从交互层面说说性能优化的方法--3bfe8990/04.md",
+      "curated": false
+    },
+    {
+      "cardId": "3bfe8990-b338-4e69-872c-8abbd4640c44#03",
+      "title": "从交互层面说说性能优化的方法 / 交互阶段 / 避免强制同步布局 / 不正常的情况",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从交互层面说说性能优化的方法--3bfe8990/03.md",
+      "curated": false
+    },
+    {
+      "cardId": "3bfe8990-b338-4e69-872c-8abbd4640c44#02",
+      "title": "从交互层面说说性能优化的方法 / 交互阶段 / 避免强制同步布局 / 正常情况下，重排重绘都是在另外的任务中异步完成的，这样做是为了避免当前的任务占用太长...",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从交互层面说说性能优化的方法--3bfe8990/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "3bfe8990-b338-4e69-872c-8abbd4640c44#01",
+      "title": "从交互层面说说性能优化的方法 / 交互阶段 / 减少 JavaScript 脚本执行时间",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从交互层面说说性能优化的方法--3bfe8990/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "3bfe8990-b338-4e69-872c-8abbd4640c44#05",
+      "title": "从交互层面说说性能优化的方法 / 交互阶段 / 使用CSS动画替代JS动画，利用[分层原理](/ec45f2bca5e4446a80...",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从交互层面说说性能优化的方法--3bfe8990/05.md",
+      "curated": false
+    },
+    {
+      "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#15",
+      "title": "从网络层面说下性能优化的方法 / 网络层面 / 缓存 / 尽可能用CDN",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/15.md",
+      "curated": false
+    },
+    {
+      "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#14",
+      "title": "从网络层面说下性能优化的方法 / 网络层面 / 缓存 / 可以使用 Memcache、Redis、Varnish 等专门的缓存服务，把计算的中...",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/14.md",
+      "curated": false
+    },
+    {
+      "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#19",
+      "title": "从网络层面说下性能优化的方法 / 网络层面 / 缓存 / 使用其他缓存",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/19.md",
+      "curated": false
+    },
+    {
+      "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#16",
+      "title": "从网络层面说下性能优化的方法 / 网络层面 / 缓存 / 使用web storage",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/16.md",
+      "curated": false
+    },
+    {
+      "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#18",
+      "title": "从网络层面说下性能优化的方法 / 网络层面 / 缓存 / 正确设置缓存头",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/18.md",
+      "curated": false
+    },
+    {
+      "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#17",
+      "title": "从网络层面说下性能优化的方法 / 网络层面 / 缓存 / DNS 预解析",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/17.md",
+      "curated": false
+    },
+    {
+      "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#12",
+      "title": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的大小",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/12.md",
+      "curated": false
+    },
+    {
+      "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#09",
+      "title": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / **lazy-load / 把真实的地址放在data-src",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/09.md",
+      "curated": false
+    },
+    {
+      "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#11",
+      "title": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / **lazy-load / 每次滚动的时候，计算图片是否已经移入视窗，如果已经进入就加载 / 获取元素离视窗顶端距离",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/11.md",
+      "curated": false
+    },
+    {
+      "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#10",
+      "title": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / **lazy-load / 每次滚动的时候，计算图片是否已经移入视窗，如果已经进入就加载 / 计算视窗高度：window.innerHeight",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/10.md",
+      "curated": false
+    },
+    {
+      "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#07",
+      "title": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / 对于 CSS，如果不是在构建页面之前加载的，则可以添加媒体取消阻止显现的标志",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/07.md",
+      "curated": false
+    },
+    {
+      "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#06",
+      "title": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / 如果 JavaScript 代码没有 DOM 或者 CSSOM 的操作，使用`asy...",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/06.md",
+      "curated": false
+    },
+    {
+      "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#05",
+      "title": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / 使用内联",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/05.md",
+      "curated": false
+    },
+    {
+      "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#08",
+      "title": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / 资源合并：类似sprite",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/08.md",
+      "curated": false
+    },
+    {
+      "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#13",
+      "title": "从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少RTT次数",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/13.md",
+      "curated": false
+    },
+    {
+      "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#02",
+      "title": "从网络层面说下性能优化的方法 / 网络层面 / 开源 / 对于 HTTP 协议一定要启用长连接",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#01",
+      "title": "从网络层面说下性能优化的方法 / 网络层面 / 开源 / 我们应该选用高性能的 Web 服务器，最佳选择当然就是 Nginx/OpenRest...",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#03",
+      "title": "从网络层面说下性能优化的方法 / 网络层面 / 开源 / 在现代操作系统上都已经支持 TCP 的新特性“TCP Fast Open”",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/03.md",
+      "curated": false
+    },
+    {
+      "cardId": "73811372-06f0-41ab-9df4-a9e167ac4103#04",
+      "title": "从网络层面说下性能优化的方法 / 网络层面 / 开源 / HTTP/2：尽可能使用",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/从网络层面说下性能优化的方法--73811372/04.md",
+      "curated": false
+    },
+    {
+      "cardId": "0dbfa53e-2b28-4d96-abea-10b74614d4ce#05",
+      "title": "度量工具 / 度量工具 / 可编程性能上报方案",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/度量工具--0dbfa53e/05.md",
+      "curated": false
+    },
+    {
+      "cardId": "0dbfa53e-2b28-4d96-abea-10b74614d4ce#04",
+      "title": "度量工具 / 度量工具 / 可视化方案 / LightHouse：直接给出评分和建议",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/度量工具--0dbfa53e/04.md",
+      "curated": false
+    },
+    {
+      "cardId": "0dbfa53e-2b28-4d96-abea-10b74614d4ce#02",
+      "title": "度量工具 / 度量工具 / 可视化方案 / Performance / 概览面板",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/度量工具--0dbfa53e/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "0dbfa53e-2b28-4d96-abea-10b74614d4ce#01",
+      "title": "度量工具 / 度量工具 / 可视化方案 / Performance / 使用 Performance 工具时，为了规避其它 Chrome 插件对页面的性能影...",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/度量工具--0dbfa53e/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "0dbfa53e-2b28-4d96-abea-10b74614d4ce#03",
+      "title": "度量工具 / 度量工具 / 可视化方案 / Performance / 挖掘瓶颈：查看Main的火焰图和饼状图",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/度量工具--0dbfa53e/03.md",
+      "curated": false
+    },
+    {
+      "cardId": "f5b6cf47-c1c2-4034-92fd-d10d760f0ace#01",
+      "title": "性能指标类型 / 度量指标类型 / **基数度量标准**（ Quantity-based metrics ）主要是用来衡...",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/性能指标类型--f5b6cf47/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "f5b6cf47-c1c2-4034-92fd-d10d760f0ace#02",
+      "title": "性能指标类型 / 度量指标类型 / **里程碑度量标准**（Milestone metrics ）指的是项目在加载过程中...",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/性能指标类型--f5b6cf47/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "f5b6cf47-c1c2-4034-92fd-d10d760f0ace#03",
+      "title": "性能指标类型 / 度量指标类型 / **渲染度量标准**（ Rendering metrics ）**是用来预估页面内容...",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/性能指标类型--f5b6cf47/03.md",
+      "curated": false
+    },
+    {
+      "cardId": "f5b6cf47-c1c2-4034-92fd-d10d760f0ace#04",
+      "title": "性能指标类型 / 度量指标类型 / **自定义度量标准**（ Custom metrics ） 是用来衡量项目的特定自定...",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/性能指标类型--f5b6cf47/04.md",
+      "curated": false
+    },
+    {
+      "cardId": "e5f6a7b8-0000-4000-8000-000000000005#01",
+      "title": "页面渲染卡顿、掉帧怎么排查",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/渲染卡顿排查--e5f6a7b8/01.md",
+      "curated": true
+    },
+    {
+      "cardId": "d4e5f6a7-0000-4000-8000-000000000004#01",
+      "title": "长列表优化有哪些方案，怎么取舍",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/长列表优化--d4e5f6a7/01.md",
+      "curated": true
+    },
+    {
+      "cardId": "a1b2c3d4-0000-4000-8000-000000000001#01",
+      "title": "Core Web Vitals：LCP/CLS/INP/FCP/TTFB 说明",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/LCP-CLS-INP-FCP-TTFB--a1b2c3d4/01.md",
+      "curated": true
+    },
+    {
+      "cardId": "b2c3d4e5-0000-4000-8000-000000000002#01",
+      "title": "白屏、首屏、可交互时间怎么理解",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/白屏-首屏-可交互--b2c3d4e5/01.md",
+      "curated": true
+    },
+    {
+      "cardId": "aa0c5f7a-56eb-4c77-b5d4-9ef4cd01e4a9#01",
+      "title": "如何设置性能优化目标 / 建立性能优化意识",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/如何设置性能优化目标--aa0c5f7a/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "aa0c5f7a-56eb-4c77-b5d4-9ef4cd01e4a9#04",
+      "title": "如何设置性能优化目标 / 设置目标：比竞争对手快20% / 建立性能仪表板，并且在CI中加入各种工具，让每一次构建都可以在仪表板上看到成效",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/如何设置性能优化目标--aa0c5f7a/04.md",
+      "curated": false
+    },
+    {
+      "cardId": "aa0c5f7a-56eb-4c77-b5d4-9ef4cd01e4a9#03",
+      "title": "如何设置性能优化目标 / 设置目标：比竞争对手快20% / 建立性能指标，以及性能预算",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/如何设置性能优化目标--aa0c5f7a/03.md",
+      "curated": false
+    },
+    {
+      "cardId": "aa0c5f7a-56eb-4c77-b5d4-9ef4cd01e4a9#02",
+      "title": "如何设置性能优化目标 / 设置目标：比竞争对手快20% / 先评估主要竞争对手的性能表现",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/如何设置性能优化目标--aa0c5f7a/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "h8c9d0e1-0000-4000-8000-000000000008#01",
+      "title": "content-visibility 和 contain 做什么",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/content-visibility--h8c9d0e1/01.md",
+      "curated": true
+    },
+    {
+      "cardId": "f6a7b8c9-0000-4000-8000-000000000006#01",
+      "title": "preload、prefetch、preconnect 区别",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/preload-prefetch-preconnect--f6a7b8c9/01.md",
+      "curated": true
+    },
+    {
+      "cardId": "g7b8c9d0-0000-4000-8000-000000000007#01",
+      "title": "requestIdleCallback 适合做什么，有何局限",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/requestIdleCallback--g7b8c9d0/01.md",
+      "curated": true
+    },
+    {
+      "cardId": "cb60eab9-baa0-4b23-9a83-1c45ab33a4a1#01",
+      "title": "多久的延时会对用户体验产生影响",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/多久的延时会对用户体验产生影响--cb60eab9/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "3759c904-6027-48c0-adaa-534232416434#01",
+      "title": "简单说说RAIL模型",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/简单说说rail模型--3759c904/01.md",
+      "curated": true
+    },
+    {
+      "cardId": "ed3597a0-fbac-41bd-82b7-99de58f36167#01",
+      "title": "常用的性能指标 / 常用的指标[[web.dev](https://web.dev/user-centric-performance-metrics/)]",
+      "module": "性能优化",
+      "knowledgeType": "记忆",
+      "relativePath": "性能优化/常用的性能指标--ed3597a0/01.md",
+      "curated": false
+    }
+  ],
+  "segments": [
+    {
+      "kind": "speech",
+      "label": "question-1",
+      "text": "问题 1。白屏问题怎么排查。",
+      "fileName": "0001-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-1",
+      "text": "答案 1。白屏排查步骤；打开 DevTools，在 Network 面板看关键资源（HTML/CSS/JS）是否延迟或卡在 pending。；检查 Performance → filmstrip，确认是否有长时间没绘制的几帧；若在 render-blocking 前卡住，说明 CSS/字体/同步 JS 拦截。；查看 Console 是否有 JavaScript 错误导致脚本中断；unhandled rejection 或 ReferenceError 可以阻塞渲染链。；用 Coverage 或 Lighthouse 找出引导期的冗余资源（过多 polyfill、未压缩）。；如果使用 SSR/SPA，确认 HTML 是否带有首屏内容；缺少预渲染可能造成白屏直到 JS 执行完。。",
+      "fileName": "0001-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-2",
+      "text": "问题 2。从交互层面说说性能优化的方法 / 交互阶段 / ⁉️题目：如何渲染几万条数据并不卡住界面。",
+      "fileName": "0002-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-2",
+      "text": "答案 2。不能一次性将几万条都渲染出来，而应该一次渲染部分 DOM，那么就可以通过 requestAnimationFrame 来分批渲染。。",
+      "fileName": "0002-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-3",
+      "text": "问题 3。从交互层面说说性能优化的方法 / 交互阶段 / 避免布局抖动。",
+      "fileName": "0003-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-3",
+      "text": "答案 3。避免布局抖动：所谓布局抖动，是指在一次 JavaScript 执行过程中，多次执行强制布局和抖动操作；图片资源需从 Notion 本地导出补回。",
+      "fileName": "0003-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-4",
+      "text": "问题 4。从交互层面说说性能优化的方法 / 交互阶段 / 避免强制同步布局 / 不正常的情况。",
+      "fileName": "0004-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-4",
+      "text": "答案 4。图片资源需从 Notion 本地导出补回。",
+      "fileName": "0004-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-5",
+      "text": "问题 5。从交互层面说说性能优化的方法 / 交互阶段 / 避免强制同步布局 / 正常情况下，重排重绘都是在另外的任务中异步完成的，这样做是为了避免当前的任务占用太长...。",
+      "fileName": "0005-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-5",
+      "text": "答案 5。避免强制同步布局：指 JavaScript 强制将计算样式和布局操作提前到当前的任务中；正常情况下，重排重绘都是在另外的任务中异步完成的，这样做是为了避免当前的任务占用太长的主线程时间。；图片资源需从 Notion 本地导出补回。",
+      "fileName": "0005-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-6",
+      "text": "问题 6。从交互层面说说性能优化的方法 / 交互阶段 / 减少 JavaScript 脚本执行时间。",
+      "fileName": "0006-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-6",
+      "text": "答案 6。将一次执行的函数分解为多个任务，使得每次的执行时间不要过久。；采用 Web Workers。",
+      "fileName": "0006-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-7",
+      "text": "问题 7。从交互层面说说性能优化的方法 / 交互阶段 / 使用CSS动画替代JS动画，利用[分层原理](/ec45f2bca5e4446a80...。",
+      "fileName": "0007-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-7",
+      "text": "答案 7。使用CSS动画替代JS动画，利用分层原理提高性能：提前告诉渲染引擎 box 元素将要做几何变换和透明度变换操作，这时候渲染引擎会将该元素单独实现一层，等这些变换发生时，只会触发直接合成。渲染引擎会通过合成线程直接去处理变换，这些变换并没有涉及到主线程，这样就大大提升了渲染的效率。。",
+      "fileName": "0007-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-8",
+      "text": "问题 8。从网络层面说下性能优化的方法 / 网络层面 / 缓存 / 尽可能用CDN。",
+      "fileName": "0008-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-8",
+      "text": "答案 8。尽可能用CDN。",
+      "fileName": "0008-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-9",
+      "text": "问题 9。从网络层面说下性能优化的方法 / 网络层面 / 缓存 / 可以使用 Memcache、Redis、Varnish 等专门的缓存服务，把计算的中...。",
+      "fileName": "0009-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-9",
+      "text": "答案 9。可以使用 Memcache、Redis、Varnish 等专门的缓存服务，把计算的中间结果和资源存储在内存或者硬盘里，Web 服务器首先检查缓存系统，如果有数据就立即返回给客户端，省去了访问后台服务的时间。。",
+      "fileName": "0009-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-10",
+      "text": "问题 10。从网络层面说下性能优化的方法 / 网络层面 / 缓存 / 使用其他缓存。",
+      "fileName": "0010-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-10",
+      "text": "答案 10。MemoryCache：浏览器会把不大的资源文件放进内存；Service Worker Cache：对协议有要求的，必须以 https 协议为前提；图片资源需从 Notion 本地导出补回；Push Cache：HTTP/2 使用的缓存策略；Push Cache 是缓存的最后一道防线。浏览器只有在 Memory Cache、HTTP Cache 和 Service Worker Cache 均未命中的情况下才会去询问 Push Cache。；Push Cache 是一种存在于会话阶段的缓存，当 session 终止时，缓存也随之释放。；不同的页面只要共享了同一个 HTTP2 连接，那么它们就可以共享同一个 Push Cache。。",
+      "fileName": "0010-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-11",
+      "text": "问题 11。从网络层面说下性能优化的方法 / 网络层面 / 缓存 / 使用web storage。",
+      "fileName": "0011-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-11",
+      "text": "答案 11。local storage：存储一些内容稳定的资源。比如图片内容丰富的电商网站会用它来存储 Base64 格式的图片字符串。；Index DB：运行在浏览器上的非关系型数据库，是local storage的升级形态。。",
+      "fileName": "0011-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-12",
+      "text": "问题 12。从网络层面说下性能优化的方法 / 网络层面 / 缓存 / 正确设置缓存头。",
+      "fileName": "0012-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-12",
+      "text": "答案 12。外部链接。",
+      "fileName": "0012-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-13",
+      "text": "问题 13。从网络层面说下性能优化的方法 / 网络层面 / 缓存 / DNS 预解析。",
+      "fileName": "0013-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-13",
+      "text": "答案 13。DNS 预解析：可以通过预解析的方式来预先获得域名所对应的 IP。",
+      "fileName": "0013-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-14",
+      "text": "问题 14。从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的大小。",
+      "fileName": "0014-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-14",
+      "text": "答案 14。压缩：gzip、Brotli、代码编译；gzip的原理：是在一个文本文件中找出一些重复出现的字符串、临时替换它们，从而使整个文件变小；Brotli：2015年谷歌推出的新一代压缩算法；图片格式：尽量选择高压缩率的格式，有损格式应该用 JPEG，无损格式应该用 Webp 格式。；可以使用blurhash作为图片占位；webpack优化；对于 Webpack4，打包项目使用 production 模式，这样会自动开启代码压缩；使用 ES6 模块来开启 tree shaking，这个技术可以移除没有使用的代码。",
+      "fileName": "0014-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-15",
+      "text": "问题 15。从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / **lazy-load / 把真实的地址放在data-src。",
+      "fileName": "0015-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-15",
+      "text": "答案 15。lazy-load：*一开始只显示占位的div，滚动到可示区域才加载并展示。。",
+      "fileName": "0015-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-16",
+      "text": "问题 16。从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / **lazy-load / 每次滚动的时候，计算图片是否已经移入视窗，如果已经进入就加载 / 获取元素离视窗顶端距离。",
+      "fileName": "0016-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-16",
+      "text": "答案 16。获取元素离视窗顶端距离：dom.getBoundingClientRect().top。",
+      "fileName": "0016-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-17",
+      "text": "问题 17。从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / **lazy-load / 每次滚动的时候，计算图片是否已经移入视窗，如果已经进入就加载 / 计算视窗高度：window.innerHeight。",
+      "fileName": "0017-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-17",
+      "text": "答案 17。计算视窗高度：window.innerHeight。",
+      "fileName": "0017-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-18",
+      "text": "问题 18。从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / 对于 CSS，如果不是在构建页面之前加载的，则可以添加媒体取消阻止显现的标志。",
+      "fileName": "0018-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-18",
+      "text": "答案 18。对于 CSS，如果不是在构建页面之前加载的，则可以添加媒体取消阻止显现的标志。",
+      "fileName": "0018-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-19",
+      "text": "问题 19。从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / 如果 JavaScript 代码没有 DOM 或者 CSSOM 的操作，使用`asy...。",
+      "fileName": "0019-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-19",
+      "text": "答案 19。如果 JavaScript 代码没有 DOM 或者 CSSOM 的操作，使用async和defer。",
+      "fileName": "0019-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-20",
+      "text": "问题 20。从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / 使用内联。",
+      "fileName": "0020-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-20",
+      "text": "答案 20。总的优化原则就是减少关键资源个数，降低关键资源大小，降低关键资源的 RTT 次数。；使用内联。",
+      "fileName": "0020-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-21",
+      "text": "问题 21。从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少资源的个数 / 资源合并：类似sprite。",
+      "fileName": "0021-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-21",
+      "text": "答案 21。资源合并：类似sprite。",
+      "fileName": "0021-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-22",
+      "text": "问题 22。从网络层面说下性能优化的方法 / 网络层面 / 节流 / 减少RTT次数。",
+      "fileName": "0022-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-22",
+      "text": "答案 22。收缩域名，降低DNS解析的时间；减少重定向，或者使用内部重定向。",
+      "fileName": "0022-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-23",
+      "text": "问题 23。从网络层面说下性能优化的方法 / 网络层面 / 开源 / 对于 HTTP 协议一定要启用长连接。",
+      "fileName": "0023-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-23",
+      "text": "答案 23。这张卡内容较短，复习时可以重点回忆它的定义、适用场景和常见追问。",
+      "fileName": "0023-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-24",
+      "text": "问题 24。从网络层面说下性能优化的方法 / 网络层面 / 开源 / 我们应该选用高性能的 Web 服务器，最佳选择当然就是 Nginx/OpenRest...。",
+      "fileName": "0024-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-24",
+      "text": "答案 24。我们应该选用高性能的 Web 服务器，最佳选择当然就是 Nginx/OpenResty 了。",
+      "fileName": "0024-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-25",
+      "text": "问题 25。从网络层面说下性能优化的方法 / 网络层面 / 开源 / 在现代操作系统上都已经支持 TCP 的新特性“TCP Fast Open”。",
+      "fileName": "0025-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-25",
+      "text": "答案 25。在现代操作系统上都已经支持 TCP 的新特性“TCP Fast Open”。",
+      "fileName": "0025-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-26",
+      "text": "问题 26。从网络层面说下性能优化的方法 / 网络层面 / 开源 / HTTP/2：尽可能使用。",
+      "fileName": "0026-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-26",
+      "text": "答案 26。HTTP/2：尽可能使用。",
+      "fileName": "0026-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-27",
+      "text": "问题 27。度量工具 / 度量工具 / 可编程性能上报方案。",
+      "fileName": "0027-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-27",
+      "text": "答案 27。可编程性能上报方案：window.performance可以获取一些关键的指标。",
+      "fileName": "0027-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-28",
+      "text": "问题 28。度量工具 / 度量工具 / 可视化方案 / LightHouse：直接给出评分和建议。",
+      "fileName": "0028-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-28",
+      "text": "答案 28。LightHouse：直接给出评分和建议。",
+      "fileName": "0028-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-29",
+      "text": "问题 29。度量工具 / 度量工具 / 可视化方案 / Performance / 概览面板。",
+      "fileName": "0029-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-29",
+      "text": "答案 29。图片资源需从 Notion 本地导出补回；FPS：帧率；CPU：不同颜色代表小号CPU资源的不同事件；NET：网络的先后顺序。",
+      "fileName": "0029-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-30",
+      "text": "问题 30。度量工具 / 度量工具 / 可视化方案 / Performance / 使用 Performance 工具时，为了规避其它 Chrome 插件对页面的性能影...。",
+      "fileName": "0030-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-30",
+      "text": "答案 30。使用 Performance 工具时，为了规避其它 Chrome 插件对页面的性能影响，我们最好在无痕模式下打开页面。",
+      "fileName": "0030-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-31",
+      "text": "问题 31。度量工具 / 度量工具 / 可视化方案 / Performance / 挖掘瓶颈：查看Main的火焰图和饼状图。",
+      "fileName": "0031-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-31",
+      "text": "答案 31。图片资源需从 Notion 本地导出补回；Summary 饼图：则以一种直观的方式告诉了我们，哪个类型的任务最耗时（从本例来看是脚本执行过程）。这样我们在优化的时候，就可以抓到“主要矛盾”，；Main 火焰图：则将粒度细化到了每一个函数的调用。到底是从哪个过程开始出问题、是哪个函数拖了后腿、又是哪个事件触发了这个函数，这些具体的、细致的问题都将在 Main 火焰图中得到解答。。",
+      "fileName": "0031-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-32",
+      "text": "问题 32。性能指标类型 / 度量指标类型 / 基数度量标准（ Quantity-based metrics ）主要是用来衡...。",
+      "fileName": "0032-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-32",
+      "text": "答案 32。基数度量标准*（ Quantity-based metrics ）主要是用来衡量请求数量，权重和性能的得分。适用于业务告警，但是对于了解用户体验不是很友好。。",
+      "fileName": "0032-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-33",
+      "text": "问题 33。性能指标类型 / 度量指标类型 / 里程碑度量标准（Milestone metrics ）指的是项目在加载过程中...。",
+      "fileName": "0033-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-33",
+      "text": "答案 33。里程碑度量标准（Milestone metrics ）指的是项目在加载过程中，项目在某个生命周期中一个使用状态，例如：Time To First Byte and Time To Interactive。虽然这个度量标准不会记录两个不同生命周期之间发生的事情，但是却适合用来监控和描述用户的体验。*。",
+      "fileName": "0033-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-34",
+      "text": "问题 34。性能指标类型 / 度量指标类型 / 渲染度量标准（ Rendering metrics ）**是用来预估页面内容...。",
+      "fileName": "0034-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-34",
+      "text": "答案 34。渲染度量标准（ Rendering metrics ）是用来预估页面内容呈现的速度*。适合用于测量和调整渲染性能，但不适合用来测量重要内容在什么时间节点出现并可与之进行交互。。",
+      "fileName": "0034-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-35",
+      "text": "问题 35。性能指标类型 / 度量指标类型 / 自定义度量标准（ Custom metrics ） 是用来衡量项目的特定自定...。",
+      "fileName": "0035-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-35",
+      "text": "答案 35。自定义度量标准*（ Custom metrics ） 是用来衡量项目的特定自定义事件。例如 Twitter 的 Time To First Tweet 和 Pinterest 的 PinnerWaitTime。适合用于精确的描述用户的体验，不太适合根据这个标准来和对手进行比较。。",
+      "fileName": "0035-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-36",
+      "text": "问题 36。页面渲染卡顿、掉帧怎么排查。",
+      "fileName": "0036-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-36",
+      "text": "答案 36。渲染卡顿/掉帧排查步骤；开启 Performance recording，查看 Main 线程是否出现长任务（>50ms），如 JS 运行、Layout、Style Recalc。；如果长任务出现在 Paint，检查是否有大量元素、CSS 动画或频繁的 repaint。；使用 Timeline 的 FPS 曲线定位掉帧时刻，对照 Network 看是否资源或 Web Worker 抢占。；查 Layers 里是否有过多层（特别是 will-change/sticky/transform导致），减少 GPU 图层开销。；通过 requestAnimationFrame 对关键动画做节流，避免在同一帧内处理大量更新。；重点是先确认瓶颈在 JS、Layout 还是 Paint，再对应减少 JS 计算、批量修改样式、减少层数。。",
+      "fileName": "0036-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-37",
+      "text": "问题 37。长列表优化有哪些方案，怎么取舍。",
+      "fileName": "0037-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-37",
+      "text": "答案 37。长列表优化手段与取舍；虚拟化（windowing）：只渲染 viewport 可见范围，典型库 React Window/Virtualized，适合行高度固定或可估算的场景，代价是滚动和可达性要特殊处理。；分页/无限滚动：服务器按页加载，适合数据量巨大但不要求一次全部呈现；需要处理好加载提示、状态回退、fetch 重入。；按需渲染/Intersection Observer：元素进入视口后再挂载，适用于卡片列表中图文混排，避免初始渲染挂载所有节点。；压缩 DOM/节点复用：尽量复用 DOM（key 稳定），避免每次 key 改变造成节点销毁；可以配合 CSS animation 使切换更平滑。。",
+      "fileName": "0037-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-38",
+      "text": "问题 38。Core Web Vitals：LCP/CLS/INP/FCP/TTFB 说明。",
+      "fileName": "0038-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-38",
+      "text": "答案 38。Core Web Vitals 指标解释；LCP（Largest Contentful Paint）：衡量视口内最大内容块从开始加载到渲染完成，一般目标 ≤ 2.5s，常见落后原因是首屏图片或字体阻塞。；CLS（Cumulative Layout Shift）：累计布局偏移得分，记录可见区域由于资源加载、字体替换、广告等引起的内容抖动，目标 ≤ 0.1。；INP（Interaction to Next Paint）：交互延迟，从事件触发到下次帧开始渲染，反映响应性，目标 ≤ 200ms。；FCP（First Contentful Paint）：浏览器渲染第一个 DOM 内容如文本或图片的时间，说明页面开始「有内容」。理想值 ≤ 1s。。",
+      "fileName": "0038-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-39",
+      "text": "问题 39。白屏、首屏、可交互时间怎么理解。",
+      "fileName": "0039-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-39",
+      "text": "答案 39。白屏/首屏/可交互 定义；白屏时间：浏览器加载页面后还未绘制任何内容的时间，通常测量第一帧前的空白；高白屏说明资源下载受阻或关键 render-blocking 很慢。；首屏时间：首屏区域（通常是第一屏视口）首次渲染出内容的时间，受 CSS/JS/图片加载顺序影响。；可交互时间：页面既显示并且可以响应用户输入的时间，意味着 JS 任务结束、事件监听器就绪、排队任务处理完毕。；优化方式：提前加载关键 CSS/字体、延迟非关键 JS、拆分首屏资源，确保白屏短、首屏快、可交互前没有长任务。。",
+      "fileName": "0039-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-40",
+      "text": "问题 40。如何设置性能优化目标 / 建立性能优化意识。",
+      "fileName": "0040-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-40",
+      "text": "答案 40。建立性能与业务表现之间的关系；性能优化案例网站：WPO stats；Etsy 建立性能优化的全面案例研究。",
+      "fileName": "0040-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-41",
+      "text": "问题 41。如何设置性能优化目标 / 设置目标：比竞争对手快20% / 建立性能仪表板，并且在CI中加入各种工具，让每一次构建都可以在仪表板上看到成效。",
+      "fileName": "0041-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-41",
+      "text": "答案 41。使用 Webpack Performance Hints 和 Bundlesize，Lightouse CI，PWMetrics 或 Sitespeed CI 将它们合并到构建过程中，以强制执行拉取请求的预算并在PR注释中提供分数历史记录。如果你需要自定义的东西，你可以使用 webpagetest-charts-api，一个端点 API 来自 WebPagetest 结果构建图表。。",
+      "fileName": "0041-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-42",
+      "text": "问题 42。如何设置性能优化目标 / 设置目标：比竞争对手快20% / 建立性能指标，以及性能预算。",
+      "fileName": "0042-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-42",
+      "text": "答案 42。建立性能指标，以及性能预算：Performance Budget Calculator；设置并讨论 关键操作的 可接受 时间阈值，并建立整个组织已达成一致的 UX就绪 用户时间标记。。",
+      "fileName": "0042-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-43",
+      "text": "问题 43。如何设置性能优化目标 / 设置目标：比竞争对手快20% / 先评估主要竞争对手的性能表现。",
+      "fileName": "0043-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-43",
+      "text": "答案 43。先评估主要竞争对手的性能表现。",
+      "fileName": "0043-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-44",
+      "text": "问题 44。content-visibility 和 contain 做什么。",
+      "fileName": "0044-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-44",
+      "text": "答案 44。CSS 列表优化属性说明；content-visibility: auto：浏览器延迟渲染未滚动到的大片容器，只有在即将进入视口时才开始 layout，显著减少初始 DOM 计算。；contain：定义元素的 layout/paint/size 是否独立，contain: layout paint 可以束缚 layout 影响范围，减少浏览器回流。；使用建议：content-visibility 适合高度可复用的长列表或滚动容器；contain 适合复杂组件，确保内部样式、动画不会触发外层重绘。。",
+      "fileName": "0044-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-45",
+      "text": "问题 45。preload、prefetch、preconnect 区别。",
+      "fileName": "0045-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-45",
+      "text": "答案 45。资源调度 hints 区分；preload：用于关键资源（字体、首屏 CSS/JS/图片），浏览器会立即下载并插入优先队列，适合当前导航一定要用的资源。；prefetch：浏览器认为未来可能会需要，低优先级下载，适合下一个页面或未来交互；在当前导航并非必须。；preconnect：提前建立 DNS、TCP、TLS 连接，加速跨域资源的首次请求；不下载内容，只建立连接。；总结：关键资源用 preload，未来可能用 prefetch，跨域握手用 preconnect。。",
+      "fileName": "0045-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-46",
+      "text": "问题 46。requestIdleCallback 适合做什么，有何局限。",
+      "fileName": "0046-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-46",
+      "text": "答案 46。requestIdleCallback 使用场景；作用：在浏览器空闲时执行低优先任务（非关键 JS、埋点、预加载），不会卡住首屏。；典型用法：requestIdleCallback(() => { sendAnalytics(); })，服务器请求/日志写入等无需立即完成。；局限：回调可能在长时间任务中被推迟或根本不触发（例如页面持续繁忙或后台标签），且某些浏览器不支持（需要 polyfill）。；小心点：不要在回调中执行与 UI 相关的 DOM 操作，因为空闲时间窗口非常短；也别依赖于精确执行时间。。",
+      "fileName": "0046-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-47",
+      "text": "问题 47。多久的延时会对用户体验产生影响。",
+      "fileName": "0047-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-47",
+      "text": "答案 47。延时对用户的影响；<100ms: 用户都会认为是立刻的；<1000ms：用户认为等待是正常的；>1000ms:用户的注意力退减；>10s: 用户很可能会放弃任务。",
+      "fileName": "0047-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-48",
+      "text": "问题 48。简单说说RAIL模型。",
+      "fileName": "0048-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-48",
+      "text": "答案 48。RAIL 是 Google 提出的用户感知性能模型，强调四个阶段的目标时间。；Response（响应）；目标：< 100ms；用户输入（点击、键入）应在 100ms 内获得反馈。；实现方法：使用事件节流、避免主线程长任务、把核心逻辑从主线程移到 worker。；Animation（动画）；目标：< 16ms；每帧 60fps，动画、滚动必须在一帧内完成计算。；实现方法：使用 CSS 动画、requestAnimationFrame、减少布局抖动、避免在滚动事件里做 DOM 读写。；Idle（空闲）。",
+      "fileName": "0048-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-49",
+      "text": "问题 49。常用的性能指标 / 常用的指标[web.dev]。",
+      "fileName": "0049-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-49",
+      "text": "答案 49。First contentful paint (FCP): measures the time from when the page starts loading to when any part of the page's content is rendered on the screen. (lab, field)；Largest contentful paint (LCP): measures the time from when the page starts loading to when the largest text block or image element is rendered on the screen. (lab, field)。",
+      "fileName": "0049-answer.mp3"
+    }
+  ],
+  "scriptTextFile": "script/performance.txt",
+  "scriptMarkdownFile": "script/performance.md",
+  "finalAudioFile": "audio/performance.mp3"
+}

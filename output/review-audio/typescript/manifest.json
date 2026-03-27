@@ -1,0 +1,759 @@
+{
+  "theme": "typescript",
+  "title": "TypeScript",
+  "description": "TS 核心概念题，不包含编程题。",
+  "cardCount": 25,
+  "audioPattern": "question -> 5s pause -> answer -> 5s pause",
+  "cards": [
+    {
+      "cardId": "f6473ee0-5059-4783-bea0-ab0a5b11b7bb#01",
+      "title": "如何拓展外部模块的声明信息？",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/如何拓展外部模块的声明信息--f6473ee0/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "ce59ca56-e4a8-40f2-a17d-d75f8a887b9d#01",
+      "title": "说一下类型守护的方法",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/说一下类型守护的方法--ce59ca56/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "4c5b69f5-5c76-4c1e-8d40-6a0b48992f8b#01",
+      "title": "any、unknown、never 的区别",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/any-unknown-never--01.md",
+      "curated": true
+    },
+    {
+      "cardId": "ef0a6b15-a7dd-4c54-b952-6142f5d6cfb5#01",
+      "title": "infer 的最核心用法",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/infer--01.md",
+      "curated": true
+    },
+    {
+      "cardId": "0807a31b-845d-4fc5-9e90-35987eed773d#01",
+      "title": "`unknown` 类型的作用",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/unkown的作用--0807a31b/01.md",
+      "curated": true
+    },
+    {
+      "cardId": "c3eb7aa5-73f9-47f1-83a7-f392765f83b7#01",
+      "title": "范型的应用",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/范型的应用--c3eb7aa5/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "c1a00df7-a0c9-48a5-b39a-539cea46c32a#01",
+      "title": "回答以下类型兼容性的问题",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/回答以下类型兼容性的问题--c1a00df7/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "1a7a9792-d3a3-4d67-829e-886fb42d09fb#01",
+      "title": "类型别名与interface的区别",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/类型别名与interface的区别--1a7a9792/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "1d1a87eb-aa2f-4326-9ef1-aca06c389107#01",
+      "title": "命名空间的本质",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/命名空间的本质--1d1a87eb/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "5a3e3463-8118-4d48-aba0-711b5c3c9121#01",
+      "title": "什么是抽象类",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/什么是抽象类--5a3e3463/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "abe3d81a-a402-4881-98ad-040227f78e87#01",
+      "title": "什么是字面量类型？什么是类型字面量？",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/什么是字面量类型-什么是类型字面量--abe3d81a/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "0b785822-e487-4aaf-a0e7-88188d514506#01",
+      "title": "什么是TS",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/什么是ts--0b785822/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "b3c18ae6-d21a-4f2e-b5f1-13fdc9050a3c#01",
+      "title": "说一下下面的计算结果",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/说一下下面的计算结果--b3c18ae6/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "934654bb-5518-4e14-afb0-78224e52d48b#01",
+      "title": "说一下ts有哪些独特的类型",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/说一下ts有哪些独特的类型--934654bb/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "53a8fc4e-74d0-4db8-8a34-59282ec8f43e#01",
+      "title": "never的作用",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/never的作用--53a8fc4e/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "dc7eed54-576e-42eb-89fb-bba166005a3b#01",
+      "title": "空间别名的作用",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/空间别名的作用--dc7eed54/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "ad8f72cc-f46c-4114-be45-00409c0017b6#01",
+      "title": "枚举的本质",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/枚举的本质--ad8f72cc/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "e541ade3-d53c-490c-94d8-ba888dd6de8c#01",
+      "title": "如何为枚举添加方法？",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/如何为枚举添加方法--e541ade3/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "baa8c367-6ca2-4735-96d9-b67db5340c2c#01",
+      "title": "如何约束范型？如何约束为构造函数？",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/如何约束范型-如何约束为构造函数--baa8c367/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "f090db8f-f197-490e-8010-ccb0a1d55422#01",
+      "title": "什么是函数重载",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/什么是函数重载--f090db8f/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "3b62c5dc-e609-4819-a1a0-89f3b1756d3d#01",
+      "title": "is关键字的用法",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/is关键字的用法--3b62c5dc/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "b030fb2c-cef7-43ed-bfb0-8620a2dbf015#01",
+      "title": "protected和private的区别",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/protected和private的区别--b030fb2c/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "cc76f2e0-3307-4028-a456-c8854585b813#01",
+      "title": "Reflect Metadata的基本使用",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/reflect-metadata的基本使用--cc76f2e0/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "a96f4039-d0fb-4034-81cb-c80912892d58#01",
+      "title": "TS的组成部分",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/ts的组成部分--a96f4039/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "464da2a6-182d-42ad-afb0-77d8d43c1af6#01",
+      "title": "解析+? 和 -?",
+      "module": "ts",
+      "knowledgeType": "记忆",
+      "relativePath": "ts/解析-和--464da2a6/01.md",
+      "curated": false
+    }
+  ],
+  "segments": [
+    {
+      "kind": "speech",
+      "label": "question-1",
+      "text": "问题 1。如何拓展外部模块的声明信息？。",
+      "fileName": "0001-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-1",
+      "text": "答案 1。通过三道杠指向原本的类型。",
+      "fileName": "0001-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-2",
+      "text": "问题 2。说一下类型守护的方法。",
+      "fileName": "0002-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-2",
+      "text": "答案 2。instanceof；in：key in obj；字面量守护；假设obj的type可以是a或者b，if (obj.type === ‘a’) {}。",
+      "fileName": "0002-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-3",
+      "text": "问题 3。any、unknown、never 的区别。",
+      "fileName": "0003-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-3",
+      "text": "答案 3。any 关闭类型检查，可以赋值给任何类型，最好只在逐步迁移 legacy 代码时临时使用。；unknown 表示“类型未知”，不能直接访问属性或调用，必须先做类型守卫；可以安全地赋值给别的类型。；never 表示永远不返回（抛错或无限循环）或不可能赋值的类型，常用于 default 分支的 assertNever。；归纳：从逃避检查（any）→ 安全转交（unknown）→ 表示无法发生（never）。。",
+      "fileName": "0003-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-4",
+      "text": "问题 4。infer 的最核心用法。",
+      "fileName": "0004-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-4",
+      "text": "答案 4。infer 用在条件类型内部，当匹配到某种模式时可以“提取”中间的类型变量，例如 T extends Promise ? U : T。；最常见场景是从函数类型、数组、对象类型中抽出参数/返回或元素类型，赋值给后续逻辑。；infer 只能用在 extends 的条件类型中，推导失败时会走 never 分支，因此必须加默认值。。",
+      "fileName": "0004-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-5",
+      "text": "问题 5。unknown 类型的作用。",
+      "fileName": "0005-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-5",
+      "text": "答案 5。语义和定位；unknown 表示“仍未知”的类型，只能赋值给 any 和 unknown，但不能直接当成其它类型使用。；它比 any 安全，因为编译器会阻止你在没有类型保护的情况下直接访问属性或调用方法。；与 any 的区别；const a: any = value 之后可以直接写 a.foo().bar，编译器不会干涉。；const b: unknown = value 需要先缩小类型（type guard、typeof、instanceof、in 等）才能继续操作。；常见处理方式；使用 typeof：。",
+      "fileName": "0005-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-6",
+      "text": "问题 6。范型的应用。",
+      "fileName": "0006-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-6",
+      "text": "答案 6。范型变量：作为类型的一部分使用；范型类：既可以作为类的本身，也可以作为类的成员函数。",
+      "fileName": "0006-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-7",
+      "text": "问题 7。回答以下类型兼容性的问题。",
+      "fileName": "0007-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-7",
+      "text": "答案 7。函数：少参数可以赋值给多参数；图片资源需从 Notion 本地导出补回；类：实例成员与方法会相比较，构造函数和静态成员不会被检查；私有和受保护的成员必须来自于相同的类；泛型：取决于泛型（T）有没有被成员使用，一旦使用了就不能互相赋值。",
+      "fileName": "0007-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-8",
+      "text": "问题 8。类型别名与interface的区别。",
+      "fileName": "0008-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-8",
+      "text": "答案 8。type：定义更广泛，interface只能定义对象类型；interface：可以实现接口的extends与implements；可以实现接口合并声明。",
+      "fileName": "0008-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-9",
+      "text": "问题 9。命名空间的本质。",
+      "fileName": "0009-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-9",
+      "text": "答案 9。本质是对象，通过立即执行函数定义。。",
+      "fileName": "0009-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-10",
+      "text": "问题 10。什么是抽象类。",
+      "fileName": "0010-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-10",
+      "text": "答案 10。一种必须要继承才能被实例化的类，可以包含部分实现细节。。",
+      "fileName": "0010-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-11",
+      "text": "问题 11。什么是字面量类型？什么是类型字面量？。",
+      "fileName": "0011-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-11",
+      "text": "答案 11。字面量类型（Literal Type）：使用值作为类型；类型字面量 (Type Literal）：用字面量来声明类型；图片资源需从 Notion 本地导出补回。",
+      "fileName": "0011-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-12",
+      "text": "问题 12。什么是TS。",
+      "fileName": "0012-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-12",
+      "text": "答案 12。特点；是微软开发与维护的编程语言；是JS的超集；具有静态（只有编译时候报错）弱类型（容忍隐式转换）的特点；优点；类型提示功能；编译时报错，减少缺陷；缺点。",
+      "fileName": "0012-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-13",
+      "text": "问题 13。说一下下面的计算结果。",
+      "fileName": "0013-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-13",
+      "text": "答案 13。答案；{x: never; y: string}。",
+      "fileName": "0013-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-14",
+      "text": "问题 14。说一下ts有哪些独特的类型。",
+      "fileName": "0014-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-14",
+      "text": "答案 14。object；tuple；never；any；unknown；void；enum。",
+      "fileName": "0014-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-15",
+      "text": "问题 15。never的作用。",
+      "fileName": "0015-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-15",
+      "text": "答案 15。表示的是那些永不存在的值的类型，比如那些总是会抛出异常或根本就不会有返回值的函数。",
+      "fileName": "0015-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-16",
+      "text": "问题 16。空间别名的作用。",
+      "fileName": "0016-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-16",
+      "text": "答案 16。用于简单namespace嵌套过深的代码。",
+      "fileName": "0016-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-17",
+      "text": "问题 17。枚举的本质。",
+      "fileName": "0017-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-17",
+      "text": "答案 17。本质就是一个对象。",
+      "fileName": "0017-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-18",
+      "text": "问题 18。如何为枚举添加方法？。",
+      "fileName": "0018-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-18",
+      "text": "答案 18。使用namespace。",
+      "fileName": "0018-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-19",
+      "text": "问题 19。如何约束范型？如何约束为构造函数？。",
+      "fileName": "0019-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-19",
+      "text": "答案 19。约束方式：；约束为构造函数。",
+      "fileName": "0019-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-20",
+      "text": "问题 20。什么是函数重载。",
+      "fileName": "0020-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-20",
+      "text": "答案 20。可以基于不同的类型签名，给同名函数赋予不同的定义。",
+      "fileName": "0020-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-21",
+      "text": "问题 21。is关键字的用法。",
+      "fileName": "0021-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-21",
+      "text": "答案 21。用于类型守卫。",
+      "fileName": "0021-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-22",
+      "text": "问题 22。protected和private的区别。",
+      "fileName": "0022-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-22",
+      "text": "答案 22。private：只可以被类的内部访问；protected：只可以被类的内部以及类的⼦类访问。",
+      "fileName": "0022-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-23",
+      "text": "问题 23。Reflect Metadata的基本使用。",
+      "fileName": "0023-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-23",
+      "text": "答案 23。定义元数据；读取元数据。",
+      "fileName": "0023-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-24",
+      "text": "问题 24。TS的组成部分。",
+      "fileName": "0024-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-24",
+      "text": "答案 24。language: 语法、关键字、类型注释等；compiler；language service: 如自动重构和智能感知。",
+      "fileName": "0024-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-25",
+      "text": "问题 25。解析+? 和 -?。",
+      "fileName": "0025-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-25",
+      "text": "答案 25。作为映射类型的修饰符，看下面的例子。。",
+      "fileName": "0025-answer.mp3"
+    }
+  ],
+  "scriptTextFile": "script/typescript.txt",
+  "scriptMarkdownFile": "script/typescript.md",
+  "finalAudioFile": "audio/typescript.mp3"
+}

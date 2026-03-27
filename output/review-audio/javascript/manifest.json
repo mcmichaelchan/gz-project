@@ -1,0 +1,2079 @@
+{
+  "theme": "javascript",
+  "title": "JavaScript",
+  "description": "JS 概念题，不包含编程题。",
+  "cardCount": 69,
+  "audioPattern": "question -> 5s pause -> answer -> 5s pause",
+  "cards": [
+    {
+      "cardId": "7c928d7f-8c2e-4b25-8106-fbf0fe734ae4#01",
+      "title": "闭包 / 闭包=能够访问自由变量的函数",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/闭包--7c928d7f/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "7c928d7f-8c2e-4b25-8106-fbf0fe734ae4#03",
+      "title": "闭包 / 解析",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/闭包--7c928d7f/03.md",
+      "curated": false
+    },
+    {
+      "cardId": "7c928d7f-8c2e-4b25-8106-fbf0fe734ae4#02",
+      "title": "闭包 / 例子",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/闭包--7c928d7f/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "f4077970-22e8-4ab8-a0a7-368c81507f28#01",
+      "title": "创建对象的方法",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/创建对象的方法--f4077970/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "0b8d835f-35ca-430f-9b3d-010b083d5450#01",
+      "title": "服务端有哪些模块化方案？",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/服务端有哪些模块化方案--0b8d835f/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "4aa2fb5f-13f3-4c31-97e1-46ee2cb41ec1#01",
+      "title": "浏览器事件循环与回调队列要点",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/浏览器中的事件循环与回调队列--4aa2fb5f/01.md",
+      "curated": true
+    },
+    {
+      "cardId": "87df5b5d-40c0-4eac-87ea-c3ff25d818c2#01",
+      "title": "浏览器有哪些模块化的方法？",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/浏览器有哪些模块化的方法--87df5b5d/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "2de174a3-5475-4c63-91ff-e1532df1a27c#01",
+      "title": "数据类型与判断方法",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/数据类型与判断方法--2de174a3/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "355b470e-c46d-4bfe-b64e-83ffe945bc89#02",
+      "title": "异步编程的四种方案 / 什么是Generator？",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/异步编程的四种方案--355b470e/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "355b470e-c46d-4bfe-b64e-83ffe945bc89#01",
+      "title": "异步编程的四种方案 / 四种方案",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/异步编程的四种方案--355b470e/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "8ed6e867-ca21-49f6-aa39-1c75a82237a9#01",
+      "title": "原型链",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/原型链--8ed6e867/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "49487d54-85f1-4e46-8d97-63f77ba4a5c5#01",
+      "title": "正则表达式 / 基本用法",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/正则表达式--49487d54/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "49487d54-85f1-4e46-8d97-63f77ba4a5c5#02",
+      "title": "正则表达式 / 经典题目 / 反向引用：匹配字符串最多的字母",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/正则表达式--49487d54/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "49487d54-85f1-4e46-8d97-63f77ba4a5c5#03",
+      "title": "正则表达式 / 经典题目 / 字符串与数字之间的转换问题：将一串包含数字的字符串转换成数字",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/正则表达式--49487d54/03.md",
+      "curated": false
+    },
+    {
+      "cardId": "1456f47d-659b-4fec-b27e-a8069f5f29ae#01",
+      "title": "执行上下文 / 基础",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/执行上下文--1456f47d/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "1456f47d-659b-4fec-b27e-a8069f5f29ae#02",
+      "title": "执行上下文 / 执行的过程",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/执行上下文--1456f47d/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "63c5118c-4f6d-44b2-85e4-b18cef8c7c4b#01",
+      "title": "作用域与变量提升",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/作用域与变量提升--63c5118c/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "db7c937c-865f-4043-8e04-ac4dea37e9c7#01",
+      "title": "JavaScript 的类型转换逻辑",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/类型转换--db7c937c/01.md",
+      "curated": true
+    },
+    {
+      "cardId": "6cbd6531-1a3c-4fc8-a6c2-761d1ce72db9#01",
+      "title": "常见 JS 操作符与类型交互",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/各种操作符针对不同类型数据的计算--6cbd6531/01.md",
+      "curated": true
+    },
+    {
+      "cardId": "3ecb5064-b308-4981-9266-bbf51d27f9c4#01",
+      "title": "堆和栈的区别",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/堆和栈的区别--3ecb5064/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "6e83216d-fe7d-4662-bf58-e290f325889e#01",
+      "title": "函数声明与函数表达式",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/函数声明与函数表达式--6e83216d/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "93b43aee-64c1-4f85-9204-607d21cb9d09#01",
+      "title": "基本包装类型",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/基本包装类型--93b43aee/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "7741a19b-5201-4f8b-9d15-7b14ab173ddf#01",
+      "title": "箭头函数与普通函数的区别",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/箭头函数与普通函数的区别--7741a19b/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "580e85d8-28bc-4890-beda-9fea3d9e5443#01",
+      "title": "离线存储的方法有哪些？",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/离线存储的方法有哪些--580e85d8/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "13216ff7-633b-46d5-8345-65df6f31828b#01",
+      "title": "判断相等",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/判断相等--13216ff7/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "36e909ed-71bf-4412-912f-af6e80465fd5#01",
+      "title": "什么是跨域，解决方案",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/什么是跨域-解决方案--36e909ed/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "d900e6bf-10b9-41d5-b7e9-f30506d4bfcc#01",
+      "title": "什么是weakmap？有什么作用",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/什么是weakmap-有什么作用--d900e6bf/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "ed50b3e2-18a4-406a-b215-b570826a2ba8#01",
+      "title": "手写let经过babel转换为es5的写法",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/手写let经过babel转换为es5的写法--ed50b3e2/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "8f866f90-fec7-4c3b-bd7a-67c3b777b91d#01",
+      "title": "属性类型",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/属性类型--8f866f90/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "62c49912-41e5-4189-ad73-e4c72e14c03a#01",
+      "title": "数据类型常用的方法",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/数据类型常用的方法--62c49912/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "5c07389a-2a15-48f5-bd4d-f4fed74fe65d#02",
+      "title": "位操作符的识别与计算 / 位操作符 / `&`：按位与",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/位操作符的识别与计算--5c07389a/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "5c07389a-2a15-48f5-bd4d-f4fed74fe65d#04",
+      "title": "位操作符的识别与计算 / 位操作符 / `^`：XOR，不一样才是一",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/位操作符的识别与计算--5c07389a/04.md",
+      "curated": false
+    },
+    {
+      "cardId": "5c07389a-2a15-48f5-bd4d-f4fed74fe65d#07",
+      "title": "位操作符的识别与计算 / 位操作符 / `>>>`",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/位操作符的识别与计算--5c07389a/07.md",
+      "curated": false
+    },
+    {
+      "cardId": "5c07389a-2a15-48f5-bd4d-f4fed74fe65d#03",
+      "title": "位操作符的识别与计算 / 位操作符 / `|` ：按位或",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/位操作符的识别与计算--5c07389a/03.md",
+      "curated": false
+    },
+    {
+      "cardId": "5c07389a-2a15-48f5-bd4d-f4fed74fe65d#01",
+      "title": "位操作符的识别与计算 / 位操作符 / `～`：按位取非",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/位操作符的识别与计算--5c07389a/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "5c07389a-2a15-48f5-bd4d-f4fed74fe65d#08",
+      "title": "位操作符的识别与计算 / 位操作符 / 负数位移",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/位操作符的识别与计算--5c07389a/08.md",
+      "curated": false
+    },
+    {
+      "cardId": "5c07389a-2a15-48f5-bd4d-f4fed74fe65d#06",
+      "title": "位操作符的识别与计算 / 位操作符 / 算术右移`>>`",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/位操作符的识别与计算--5c07389a/06.md",
+      "curated": false
+    },
+    {
+      "cardId": "5c07389a-2a15-48f5-bd4d-f4fed74fe65d#05",
+      "title": "位操作符的识别与计算 / 位操作符 / 左移`<<`",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/位操作符的识别与计算--5c07389a/05.md",
+      "curated": false
+    },
+    {
+      "cardId": "8bd66f99-2187-440a-ab90-e9d6747e23ed#01",
+      "title": "在循环场景使用let与const的原理",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/在循环场景使用let与const的原理--8bd66f99/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "d604ad90-d545-46b7-b081-a3f20f91c1ca#01",
+      "title": "arguments",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/arguments--d604ad90/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "7baa0f2f-e07f-4cc0-9ea3-20d64ff60aed#01",
+      "title": "BOM是什么？有哪些对象？",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/bom是什么-有哪些对象--7baa0f2f/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "0f3704e0-cb25-4180-b883-2282258403d3#01",
+      "title": "commonjs的加载原理",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/commonjs的加载原理--0f3704e0/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "0bb88762-0e0e-4b44-9a19-46c798156101#01",
+      "title": "commonjs与es6有什么区别？",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/commonjs与es6有什么区别--0bb88762/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "c193ae88-3dbd-4fd7-bb74-6a7d9d46ead7#01",
+      "title": "DOM常见的节点类型，与他们的方法",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/dom常见的节点类型-与他们的方法--c193ae88/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "041f8876-922c-490d-9d12-bea8cfa361b6#01",
+      "title": "DOM事件的分类与三个阶段",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/dom事件的分类与三个阶段--041f8876/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "06d2c057-7d73-4a07-acee-87e6c43e4381#01",
+      "title": "encodeURI vs encodeURIComponent",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/encodeURI和encodeURIComponent的区别--06d2c057/01.md",
+      "curated": true
+    },
+    {
+      "cardId": "74e67c09-9710-4472-b575-20521d211ae4#01",
+      "title": "es6会存在循环加载吗",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/es6会存在循环加载吗--74e67c09/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "d945f2cd-7ed4-4b59-9be7-ae089189f935#01",
+      "title": "ES6内置的迭代器有哪些？",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/es6内置的迭代器有哪些--d945f2cd/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "e0ead43b-f820-48cb-8190-97fb30cfb9c7#01",
+      "title": "HTML中的引入",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/html中的引入--e0ead43b/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "84e71fdb-83ff-4305-9224-d702b54d1a63#01",
+      "title": "JS变量命名规则",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/js变量命名规则--84e71fdb/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "170c643f-0e65-4434-9716-3c702c877dd8#01",
+      "title": "JS垃圾回收机制",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/js垃圾回收机制--170c643f/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "727da676-8f21-46c9-b8e9-7f73e3e7a904#02",
+      "title": "JS内存泄漏场景与优化策略 / 技巧",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/js内存泄漏场景与优化策略--727da676/02.md",
+      "curated": false
+    },
+    {
+      "cardId": "727da676-8f21-46c9-b8e9-7f73e3e7a904#01",
+      "title": "JS内存泄漏场景与优化策略 / 内存泄漏的场景",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/js内存泄漏场景与优化策略--727da676/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "aa6cbb5e-ea5c-493f-aa1b-6d5ccaf5ce5d#01",
+      "title": "let和const与var的区别",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/let和const与var的区别--aa6cbb5e/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "3c7d43d7-9092-4891-b9f8-898fdb09f9a2#01",
+      "title": "module.exports 与 exports 的关系",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/module-exports-与-exports-的关系--3c7d43d7/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "8a485bd1-bbd8-43ef-a526-b257bade4878#01",
+      "title": "NodeJS运行原理",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/nodejs运行原理--8a485bd1/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "30460757-74ec-4a97-9238-c31cc808208f#01",
+      "title": "Promise.resolve的作用",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/promise-resolve的作用--30460757/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "81658351-e5e0-434a-b98a-0a4cd914115f#01",
+      "title": "set与map有哪些遍历的方法？",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/set与map有哪些遍历的方法--81658351/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "f145006b-5ef9-4949-8035-29a69c40f0e9#01",
+      "title": "symbol的使用场景",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/symbol的使用场景--f145006b/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "ce0b567b-8c4f-48a0-acc6-aa2bad4b9b47#01",
+      "title": "then第二个参数和catch的区别",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/then第二个参数和catch的区别--ce0b567b/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "710d7200-ff5a-4f80-a40b-21d00c724a4e#01",
+      "title": "then里面的三种情况",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/then里面的三种情况--710d7200/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "79c40e8a-cc5e-46e3-91e2-76925bfd3e7e#01",
+      "title": "除了ajax外的即时通讯方法",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/除了ajax外的即时通讯方法--79c40e8a/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "b171095e-84c6-400e-ac1f-f98c41f3f2e0#01",
+      "title": "跨页通信的方案",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/跨页通信的方案--b171095e/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "421ef801-ee17-493a-944f-42f3699f903a#01",
+      "title": "如何让不支持es6的浏览器支持import",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/如何让不支持es6的浏览器支持import--421ef801/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "bde48fbf-1144-4e8a-9b53-cd348e233eed#01",
+      "title": "如何在webpack实现按需加载",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/如何在webpack实现按需加载--bde48fbf/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "3f143827-c88b-45c3-b287-431bf416921e#01",
+      "title": "什么是标签模板？",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/什么是标签模板--3f143827/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "5311ab9f-3917-4b03-95b5-6f7116b4ae35#01",
+      "title": "DOM常用的获取大小的方法",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/dom常用的获取大小的方法--5311ab9f/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "a8a5a4ac-4602-4463-8a05-a1fe0f6f380b#01",
+      "title": "JS从代码开始执行的过程",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/js从代码开始执行的过程--a8a5a4ac/01.md",
+      "curated": false
+    },
+    {
+      "cardId": "cdb9acab-456b-4000-9941-bf67d3568b38#01",
+      "title": "V8的内存限制",
+      "module": "JS",
+      "knowledgeType": "记忆",
+      "relativePath": "js/v8的内存限制--cdb9acab/01.md",
+      "curated": false
+    }
+  ],
+  "segments": [
+    {
+      "kind": "speech",
+      "label": "question-1",
+      "text": "问题 1。闭包 / 闭包=能够访问自由变量的函数。",
+      "fileName": "0001-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-1",
+      "text": "答案 1。自由变量：既不是函数内部变量也不是参数的变量；一般定义：上述定义下，所有的函数都是闭包。一般定义的闭包是创建他的上下文已经销毁（比如父亲函数返回儿子函数），它仍然存在。。",
+      "fileName": "0001-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-2",
+      "text": "问题 2。闭包 / 解析。",
+      "fileName": "0002-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-2",
+      "text": "答案 2。为什么IIFE可以保存循环中的值？；没有使用IIFE，函数的作用域链条：[AO, global.VO]；使用了IIFE，函数的作用域链条：[AO, anonymousFunc.AO, VO]。其中新增的匿名函数AO如下。",
+      "fileName": "0002-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-3",
+      "text": "问题 3。闭包 / 例子。",
+      "fileName": "0003-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-3",
+      "text": "答案 3。创建全局执行上下文，压入ECS；初始化全局执行上下文（scope、vo/ao、this）；创建checkscope执行上下文，压入ECS；初始化checkscope执行上下文（scope、vo/ao、this）；checkscope执行完毕，其执行上下文从ECS出栈；执行创建f函数上下文，压入ECS，初始化f的执行上下文。；完成执行。",
+      "fileName": "0003-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-4",
+      "text": "问题 4。创建对象的方法。",
+      "fileName": "0004-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-4",
+      "text": "答案 4。构造函数+原型链；Object.create；工厂模式；es6 clas。",
+      "fileName": "0004-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-5",
+      "text": "问题 5。服务端有哪些模块化方案？。",
+      "fileName": "0005-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-5",
+      "text": "答案 5。CommonJS；同步的；定义：往对象中写东西。exports = modules.exports = {}；引入：通过require；本质。",
+      "fileName": "0005-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-6",
+      "text": "问题 6。浏览器事件循环与回调队列要点。",
+      "fileName": "0006-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-6",
+      "text": "答案 6。关键运行时部件；调用栈 (call stack)：同步函数按顺序执行，只要栈不空，就不会处理其它任务。；Web API：浏览器提供的定时器、事件、XHR 等，当 JS 发起异步调用时，它们在 Web API 线程完成后把回调投递到队列。；任务队列：宏任务队列（Callback Queue）和微任务队列（Microtask Queue）保持待处理函数列表。；事件循环：不断检查调用栈，只有栈空了才会把队列里的任务弹入栈，且微任务优先于宏任务。；执行流程示例；同步代码运行：上述计时器/DOM 操作直接压入调用栈。；如果代码调用 setTimeout/fetch，浏览器在 Web API 线程完成后把回调放进宏任务队列。。",
+      "fileName": "0006-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-7",
+      "text": "问题 7。浏览器有哪些模块化的方法？。",
+      "fileName": "0007-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-7",
+      "text": "答案 7。AMD（The Asynchronous Module Definition）：requireJS推出的规范；引用使用define；引入使用require；CMD：SeaJS 在推广过程中对模块定义的规范化产出；所有的东西都包在define函数中，提供require、exports、module三个方法；用法和commonJS非常类似；AMD vs CMD；AMD需要提前引入用到的模块，CMD则推崇就近引入。",
+      "fileName": "0007-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-8",
+      "text": "问题 8。数据类型与判断方法。",
+      "fileName": "0008-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-8",
+      "text": "答案 8。基本类型：7种；包含的类型；undefined；null；boolean；number；string；Symbol。",
+      "fileName": "0008-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-9",
+      "text": "问题 9。异步编程的四种方案 / 什么是Generator？。",
+      "fileName": "0009-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-9",
+      "text": "答案 9。协程：多个线程互相协作，完成异步任务。yield相当于把控制权交给外部的线程或者函数。；自动执行函数：本质想就是一个递归。",
+      "fileName": "0009-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-10",
+      "text": "问题 10。异步编程的四种方案 / 四种方案。",
+      "fileName": "0010-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-10",
+      "text": "答案 10。回调函数：缺点是callback hell，控制反转（回调控制权交给别人了）；Promise：解决了控制反转（有契约确保回调的次数与时间），解决了callback hell（只是纵向扩展）；生成器Generator：写起来像同步代码，通过next来步进，缺点是执行不方便（但是也有自动运行函数）。；Async/Await：generator的语法糖。。",
+      "fileName": "0010-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-11",
+      "text": "问题 11。原型链。",
+      "fileName": "0011-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-11",
+      "text": "答案 11。基础概念；proto: 对象的属性，指向原型。；prototype: 函数的属性，指向调用该函数创建的实例的原型（默认是一个空对象）；关系（默写）；图片资源需从 Notion 本地导出补回。",
+      "fileName": "0011-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-12",
+      "text": "问题 12。正则表达式 / 基本用法。",
+      "fileName": "0012-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-12",
+      "text": "答案 12。创建；new RegExp(pattern, flags)；/pattern/flags；常用转义；\\d：数字；\\s：空格；\\S：空格外的所有字符；\\b：单词边界。",
+      "fileName": "0012-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-13",
+      "text": "问题 13。正则表达式 / 经典题目 / 反向引用：匹配字符串最多的字母。",
+      "fileName": "0013-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-13",
+      "text": "答案 13。这张卡内容较短，复习时可以重点回忆它的定义、适用场景和常见追问。",
+      "fileName": "0013-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-14",
+      "text": "问题 14。正则表达式 / 经典题目 / 字符串与数字之间的转换问题：将一串包含数字的字符串转换成数字。",
+      "fileName": "0014-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-14",
+      "text": "答案 14。这张卡内容较短，复习时可以重点回忆它的定义、适用场景和常见追问。",
+      "fileName": "0014-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-15",
+      "text": "问题 15。执行上下文 / 基础。",
+      "fileName": "0015-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-15",
+      "text": "答案 15。函数执行，就会创建执行上下文；使用ECS来管理上下文栈：当函数开始执行，就入栈；结束执行就出栈；包含的内容*；VO：在执行的时候会转换为AO；函数的所有形参；函数声明：因此可以在函数定义前调用函数；变量声明；Scope chain：当前VO的依赖链条数组，基于词法作用域。",
+      "fileName": "0015-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-16",
+      "text": "问题 16。执行上下文 / 执行的过程。",
+      "fileName": "0016-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-16",
+      "text": "答案 16。挂载静态作用域链到函数：checkscope函数创建，保存静态作用域链；上下文入栈：执行checkscope函数，创建上下文，压入ECS；复制作用域链到函数执行上下文；创建AO，压入scope最前：形参、函数声明、变量声明；从context中找到scope2的值；销毁context，并且从ECS中出栈。",
+      "fileName": "0016-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-17",
+      "text": "问题 17。作用域与变量提升。",
+      "fileName": "0017-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-17",
+      "text": "答案 17。块级作用域；出现的条件：函数，或者let和const在{}内；循环的每次执行都是一个新的块；词法作用域：定义的时候的作用域；词法=静态，定义的时候；变量提升：函数与变量的声明都会被提升到作用域的最顶部；严格模式下不会提升；const和let不会提升。",
+      "fileName": "0017-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-18",
+      "text": "问题 18。JavaScript 的类型转换逻辑。",
+      "fileName": "0018-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-18",
+      "text": "答案 18。两类转换；显式：使用 String(...)、Number(...)、Boolean(...) 或 JSON.stringify 明确告诉 JS 想转换成哪种类型。；隐式：运算符自动调用抽象操作 ToString/ToNumber/ToBoolean，典型场景是 +、-、== 和逻辑运算。；常见陷阱；\"\" + 1 → \"1\"（+ 触发 ToString）；\"\" - 1 → -1（- 触发 ToNumber）。；null == undefined 为 true，是因为两个值都在 ToNumber 时成为 0。；false == \"0\" 为 true（\"0\" 先 ToNumber），但 false === \"0\" 为 false。；数组或对象会先调用 .valueOf()，如果不是基本类型再走 .toString()。。",
+      "fileName": "0018-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-19",
+      "text": "问题 19。常见 JS 操作符与类型交互。",
+      "fileName": "0019-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-19",
+      "text": "答案 19。加法、减法、乘除以；+：如果任一操作数是字符串，结果为字符串拼接（先对非字符串 ToString）；否则进行数字加法。；-, *, /、%：总会触发 ToNumber。\"\" - 1 会把 \"\" 先转换成 0。；小技巧：用 Number(value) 代替 +value，避免 \"\" 变成 0 造成困扰。；比较运算符；==：会发生类型转换，字符串和数字会先转为数字（比如 \"4\" == 4 为 true)，null == undefined 为 true。；===：不做转换，只有类型和值都匹配才为 true。；> / <：先尝试 ToNumber；字符串会按字典顺序比较（例如 \"2\" < \"10\" 为 false）。。",
+      "fileName": "0019-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-20",
+      "text": "问题 20。堆和栈的区别。",
+      "fileName": "0020-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-20",
+      "text": "答案 20。图片资源需从 Notion 本地导出补回；stack：值类型(primitives原始类型)和(函数)局部变量；执行上下文就是一种栈；heap：引用类型，如果不及时释放会内存泄漏。",
+      "fileName": "0020-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-21",
+      "text": "问题 21。函数声明与函数表达式。",
+      "fileName": "0021-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-21",
+      "text": "答案 21。这两者的定义；声明：function(){}；表达式：a = function() {}；区别；函数声明会加入到VO中，因此可以在函数声明前使用函数。函数表达式不可以。。",
+      "fileName": "0021-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-22",
+      "text": "问题 22。基本包装类型。",
+      "fileName": "0022-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-22",
+      "text": "答案 22。是什么：为了方便操作基本类型，后台会自动帮我们创建基本包装类型；特点：每行执行完会马上销毁。",
+      "fileName": "0022-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-23",
+      "text": "问题 23。箭头函数与普通函数的区别。",
+      "fileName": "0023-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-23",
+      "text": "答案 23。在编译成es5的时候是会被转换为闭包的：；没有（自己的）this；没有（自己的）arguments；没有（自己的）prototype、super，也不能通过new关键字调用。",
+      "fileName": "0023-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-24",
+      "text": "问题 24。离线存储的方法有哪些？。",
+      "fileName": "0024-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-24",
+      "text": "答案 24。应用数据；cookie；localstorage与sessionstorage；indexedDB；网络数据；service worker：是一个可编程的网络接口，因此可以指定如何缓存网络资源。但是对客户端的要求比较高。；manifest：在html中声明，可以告诉浏览器如何缓存网络资源。",
+      "fileName": "0024-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-25",
+      "text": "问题 25。判断相等。",
+      "fileName": "0025-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-25",
+      "text": "答案 25。区分+0与-0：利用1/+0 ≠ 1/-0的特性；判断NaN相等：利用自身不等性，即a≠a && b≠b；区分字面量与包装类型：使用隐式类型转换。",
+      "fileName": "0025-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-26",
+      "text": "问题 26。什么是跨域，解决方案。",
+      "fileName": "0026-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-26",
+      "text": "答案 26。什么是跨域：浏览器因为同源策略因此无法做某些操作。；同源策略：端口协议域名三者任意不一样，都算跨域；限制；无法读取本地存储；无法获取DOM与JS对象；Ajax请求发送不出去；解决跨域；后端支持：CORS。",
+      "fileName": "0026-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-27",
+      "text": "问题 27。什么是weakmap？有什么作用。",
+      "fileName": "0027-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-27",
+      "text": "答案 27。定义：只接受对象为 key 的 Map；如果这个键值丢失了其他除了wm中的引用，那么这个键值会自动被垃圾回收；作用；以对象作为键值的数据缓存；私有属性。",
+      "fileName": "0027-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-28",
+      "text": "问题 28。手写let经过babel转换为es5的写法。",
+      "fileName": "0028-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-28",
+      "text": "答案 28。这张卡内容较短，复习时可以重点回忆它的定义、适用场景和常见追问。",
+      "fileName": "0028-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-29",
+      "text": "问题 29。属性类型。",
+      "fileName": "0029-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-29",
+      "text": "答案 29。数据属性：默认的属性类型；configurable / enumerable / writable / value；通过Object.defineProperty来定义；访问器属性；configurable / enumerable / get / set；获取属性描述符：Object.getOwnPropertyDescriptor。",
+      "fileName": "0029-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-30",
+      "text": "问题 30。数据类型常用的方法。",
+      "fileName": "0030-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-30",
+      "text": "答案 30。arr.push： 如果push一个数组，会直接把数字作为一项；slice，splice均可以使用负数下标，表示倒数第几位。",
+      "fileName": "0030-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-31",
+      "text": "问题 31。位操作符的识别与计算 / 位操作符 / &：按位与。",
+      "fileName": "0031-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-31",
+      "text": "答案 31。&：按位与。",
+      "fileName": "0031-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-32",
+      "text": "问题 32。位操作符的识别与计算 / 位操作符 / ^：XOR，不一样才是一。",
+      "fileName": "0032-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-32",
+      "text": "答案 32。^：XOR，不一样才是一。",
+      "fileName": "0032-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-33",
+      "text": "问题 33。位操作符的识别与计算 / 位操作符 / >>>。",
+      "fileName": "0033-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-33",
+      "text": "答案 33。变小，不保留符号；图片资源需从 Notion 本地导出补回。",
+      "fileName": "0033-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-34",
+      "text": "问题 34。位操作符的识别与计算 / 位操作符 / | ：按位或。",
+      "fileName": "0034-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-34",
+      "text": "答案 34。| ：按位或。",
+      "fileName": "0034-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-35",
+      "text": "问题 35。位操作符的识别与计算 / 位操作符 / ～：按位取非。",
+      "fileName": "0035-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-35",
+      "text": "答案 35。～：按位取非。",
+      "fileName": "0035-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-36",
+      "text": "问题 36。位操作符的识别与计算 / 位操作符 / 负数位移。",
+      "fileName": "0036-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-36",
+      "text": "答案 36。求补码再位移；各位取反再+1。",
+      "fileName": "0036-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-37",
+      "text": "问题 37。位操作符的识别与计算 / 位操作符 / 算术右移>>。",
+      "fileName": "0037-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-37",
+      "text": "答案 37。变小，有符号；图片资源需从 Notion 本地导出补回。",
+      "fileName": "0037-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-38",
+      "text": "问题 38。位操作符的识别与计算 / 位操作符 / 左移<<。",
+      "fileName": "0038-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-38",
+      "text": "答案 38。变大（不影响符号位）。",
+      "fileName": "0038-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-39",
+      "text": "问题 39。在循环场景使用let与const的原理。",
+      "fileName": "0039-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-39",
+      "text": "答案 39。每次循环的时候，中括号内与圆括号内都是一个新的块级作用域。",
+      "fileName": "0039-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-40",
+      "text": "问题 40。arguments。",
+      "fileName": "0040-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-40",
+      "text": "答案 40。是一个函数参数的类数组对象；图片资源需从 Notion 本地导出补回；包含的内容；callee：指向函数本身；参数与arguments的绑定：；传入的参数，实参和 arguments 的值会共享；当没有传入时，实参与 arguments 值不会共享；如果参数有默认值，那么argument和实参不再绑定。",
+      "fileName": "0040-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-41",
+      "text": "问题 41。BOM是什么？有哪些对象？。",
+      "fileName": "0041-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-41",
+      "text": "答案 41。BOM: 通过JS访问浏览器的接口；包含的对象；window；location；location.assign() = 修改window.location / location.href；history: 保存着用户的历史；go(step): 如果是0则相当于刷新。",
+      "fileName": "0041-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-42",
+      "text": "问题 42。commonjs的加载原理。",
+      "fileName": "0042-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-42",
+      "text": "答案 42。首次require会在内存生成一个cache；当遇到循环依赖的时候，会只加载当前内存已经存在的部分。；外部链接。",
+      "fileName": "0042-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-43",
+      "text": "问题 43。commonjs与es6有什么区别？。",
+      "fileName": "0043-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-43",
+      "text": "答案 43。cjs输出的是值的拷贝，ES6是只读引用（也就是说改了以后模块的值也会变）；图片资源需从 Notion 本地导出补回；cjs运行时加载（对象），而ES6的模块是静态的，在代码解析阶段完成。",
+      "fileName": "0043-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-44",
+      "text": "问题 44。DOM常见的节点类型，与他们的方法。",
+      "fileName": "0044-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-44",
+      "text": "答案 44。Node：DOM1的接口，可以通过.nodeType判断类型；Document类型；Element类型；创建方法：createElement/createDocumentDragment；操作：；getAttribute：style返回的是字符串，而dom.style返回的是对象；setAttribute；Text类型。",
+      "fileName": "0044-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-45",
+      "text": "问题 45。DOM事件的分类与三个阶段。",
+      "fileName": "0045-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-45",
+      "text": "答案 45。分类；DOM0：on的写法，是DOM的一个attribute；DOM2: 使用了更正式的写法（addEventListener / removeEventListener)；三个阶段；捕获阶段（Capturing phase）—— 事件（从 Window）向下走近元素。；目标阶段（Target phase）—— 事件到达目标元素。；冒泡阶段（Bubbling phase）—— 事件从元素上开始冒泡。。",
+      "fileName": "0045-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-46",
+      "text": "问题 46。encodeURI vs encodeURIComponent。",
+      "fileName": "0046-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-46",
+      "text": "答案 46。规则概览；encodeURI 只对不会破坏 URL 结构的字符（例如 : / ? # & =）保留原样，适合处理完整 URL。；encodeURIComponent 会对所有非字母数字字符进行转义，适合处理 query string/路径片段里的数据。；两者都将空格转为 %20，但前者不会把 ? 等符号转成 %3F。；典型用法；构造完整链接时，先用 encodeURIComponent 为参数编码，再拼接：const url = ${origin}?q=${encodeURIComponent(keyword)}``.；需要保持锚点、斜杠等结构时，只对部分组件使用 encodeURIComponent。；反之，解析 encodeURIComponent 产生的值请配合 decodeURIComponent。。",
+      "fileName": "0046-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-47",
+      "text": "问题 47。es6会存在循环加载吗。",
+      "fileName": "0047-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-47",
+      "text": "答案 47。不会，因为es6模块加载的时候，只是绑定引用，只有在使用的时候才会动态求值，因此循环加载也不会有任何问题。。",
+      "fileName": "0047-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-48",
+      "text": "问题 48。ES6内置的迭代器有哪些？。",
+      "fileName": "0048-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-48",
+      "text": "答案 48。什么是迭代器？；一个具有next()方法的对象；结构如下；内置的迭代器；for...of遍历：遍历的是对象的 Symbol.iterator 属性；可以遍历的对象：generator，数组，set，map，字符串。",
+      "fileName": "0048-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-49",
+      "text": "问题 49。HTML中的引入。",
+      "fileName": "0049-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-49",
+      "text": "答案 49。使用script标签；异步属性；async：异步加载；defer：文档解析后才执行。",
+      "fileName": "0049-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-50",
+      "text": "问题 50。JS变量命名规则。",
+      "fileName": "0050-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-50",
+      "text": "答案 50。第一个字符只能包含下列的东西；字母；_；$；其他字符还可以包含数字。",
+      "fileName": "0050-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-51",
+      "text": "问题 51。JS垃圾回收机制。",
+      "fileName": "0051-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-51",
+      "text": "答案 51。栈回收：ESP指针；图片资源需从 Notion 本地导出补回；某个函数执行中，ESP会指向其中；函数执行完成后，ESP会往栈底下移；ESP上的内存随时可以被覆盖；堆回收；基于代际假说设计（新的活很短，老的活很久），V8堆分为新生代与老生代两个区域，因此分代回收；主回收器负责老的：标记清除，会产生大量碎片，因此需要碎片整理。",
+      "fileName": "0051-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-52",
+      "text": "问题 52。JS内存泄漏场景与优化策略 / 技巧。",
+      "fileName": "0052-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-52",
+      "text": "答案 52。循环内定义的函数放在外面；对象尽量重复使用，不使用的尽快设置为nul。",
+      "fileName": "0052-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-53",
+      "text": "问题 53。JS内存泄漏场景与优化策略 / 内存泄漏的场景。",
+      "fileName": "0053-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-53",
+      "text": "答案 53。意外的全局变量（永远都不会被回收的）；闭包也永远不会被回收；事件监听；没有及时回收的缓存。",
+      "fileName": "0053-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-54",
+      "text": "问题 54。let和const与var的区别。",
+      "fileName": "0054-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-54",
+      "text": "答案 54。不会被提升；重复声明会报错；不会绑定到全局作用域。",
+      "fileName": "0054-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-55",
+      "text": "问题 55。module.exports 与 exports 的关系。",
+      "fileName": "0055-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-55",
+      "text": "答案 55。module.exports = exports = {}。",
+      "fileName": "0055-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-56",
+      "text": "问题 56。NodeJS运行原理。",
+      "fileName": "0056-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-56",
+      "text": "答案 56。使用libuv来和V8配合；libuv包含了worker thread（相当于web api)，事件循环与消息队列；使用V8作为JS的执行引擎；图片资源需从 Notion 本地导出补回。",
+      "fileName": "0056-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-57",
+      "text": "问题 57。Promise.resolve的作用。",
+      "fileName": "0057-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-57",
+      "text": "答案 57。返回一个promise，并且马上resolve。；如果参数是另外一个promise，那么返回这个promise。。",
+      "fileName": "0057-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-58",
+      "text": "问题 58。set与map有哪些遍历的方法？。",
+      "fileName": "0058-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-58",
+      "text": "答案 58。entries()、keys()、values()，均返回iterator；Object也有上述三种方法，均返回数组。",
+      "fileName": "0058-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-59",
+      "text": "问题 59。symbol的使用场景。",
+      "fileName": "0059-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-59",
+      "text": "答案 59。防止obj中的key冲突；模拟私有对象；使用Object.keys和Object.getOwnPropertyNames都不会返回symbol的key，但是可以使用Reflec.ownKeys检测到这些key；使用proxy的ownKeys方法可以做到完全屏蔽掉任何方法检测keys。",
+      "fileName": "0059-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-60",
+      "text": "问题 60。then第二个参数和catch的区别。",
+      "fileName": "0060-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-60",
+      "text": "答案 60。catch本质上是语法糖；同时存在的时候：就近原则，即如果then中包含第二个参数，catch不能重复捕获同一个错误。；catch可以捕获上一个then内的错误。",
+      "fileName": "0060-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-61",
+      "text": "问题 61。then里面的三种情况。",
+      "fileName": "0061-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-61",
+      "text": "答案 61。return another promise：等待promise，并且下一个then可以获取到promise的结果；return a sync value：相当于同步代码，then里面的内容和下一个then的内容会同步执行。；throw a sync error。",
+      "fileName": "0061-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-62",
+      "text": "问题 62。除了ajax外的即时通讯方法。",
+      "fileName": "0062-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-62",
+      "text": "答案 62。Comet: 比较原始的长链接；SSE（Sever Sent Events）：弱版的WS；WS。",
+      "fileName": "0062-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-63",
+      "text": "问题 63。跨页通信的方案。",
+      "fileName": "0063-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-63",
+      "text": "答案 63。广播模式:；Broadcast Channel（我们常用的postmessage）；Service Worker：结合自定义的事件手动实现；LocalStorage+ StorageEvent；共享存储模式；indexedDB/cookie；口口相传：window.open+window.opener+postmessage；基于服务端：ws/comet/sever-sent event。",
+      "fileName": "0063-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-64",
+      "text": "问题 64。如何让不支持es6的浏览器支持import。",
+      "fileName": "0064-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-64",
+      "text": "答案 64。babel会将ES6的import/export转换为CJS；webpack为了支持浏览器中使用CJS语法，模拟了module，exports与require的行为。",
+      "fileName": "0064-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-65",
+      "text": "问题 65。如何在webpack实现按需加载。",
+      "fileName": "0065-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-65",
+      "text": "答案 65。使用import()语法，还可以增加注释生成chunk。",
+      "fileName": "0065-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-66",
+      "text": "问题 66。什么是标签模板？。",
+      "fileName": "0066-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-66",
+      "text": "答案 66。模板字符串可以紧跟在一个函数名后面，该函数将被调用来处理这个模板字符串（类似jss)。",
+      "fileName": "0066-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-67",
+      "text": "问题 67。DOM常用的获取大小的方法。",
+      "fileName": "0067-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-67",
+      "text": "答案 67。元素位置；offsetParent：最近的父级元素，某些特殊的场景下是null；offsetLeft/offsetTop: 获取当前元素到其定位父级（offsetParent）的距离；scrollTop/scrollLeft: 元素滚动了多少；document位置；window.scrollX = window.pageXOffset = document.documentElement.scrollLeft；window.scrollY = window.pageYOffset = document.documentElement.scrollTop；元素大小的区别。",
+      "fileName": "0067-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-68",
+      "text": "问题 68。JS从代码开始执行的过程。",
+      "fileName": "0068-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-68",
+      "text": "答案 68。编译 vs 解析语言；编译型语言在程序执行之前，需要经过编译器的编译过程，并且编译之后会直接保留机器能读懂的二进制文件；解析语言通过解析器对程序动态解析与执行；图片资源需从 Notion 本地导出补回；完整流程；生成AST；分词（tokenizing）；parsing: 将上一步的token转换为AST。",
+      "fileName": "0068-answer.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "question-69",
+      "text": "问题 69。V8的内存限制。",
+      "fileName": "0069-question.mp3"
+    },
+    {
+      "kind": "pause",
+      "durationMs": 5000,
+      "fileName": "pause-5s.mp3"
+    },
+    {
+      "kind": "speech",
+      "label": "answer-69",
+      "text": "答案 69。V8的内存限制：64 位的机器大约 1.4GB，32 位机器大约为 0.7GB。",
+      "fileName": "0069-answer.mp3"
+    }
+  ],
+  "scriptTextFile": "script/javascript.txt",
+  "scriptMarkdownFile": "script/javascript.md",
+  "finalAudioFile": "audio/javascript.mp3"
+}
