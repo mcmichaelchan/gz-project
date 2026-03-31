@@ -5,8 +5,7 @@ import process from "node:process"
 import hljs from "highlight.js"
 import { marked, type Tokens } from "marked"
 
-const DEFAULT_CARDS_DIR = path.resolve(process.cwd(), "cards")
-const DEFAULT_CURATED_DIR = path.resolve(process.cwd(), "cards-curated")
+const DEFAULT_CARDS_DIR = path.resolve(process.cwd(), "cards-final")
 const DEFAULT_SUMMARY_FILE = path.resolve(
   process.cwd(),
   "output",
@@ -23,7 +22,6 @@ const HIGHLIGHT_THEME_PATH = require.resolve(
 
 type Args = {
   cardsDir: string
-  curatedDir: string
   deckName: string
   modelName: string
   summaryFile: string
@@ -89,7 +87,6 @@ marked.use({
 
 function parseArgs(argv: string[]): Args {
   let cardsDir = DEFAULT_CARDS_DIR
-  let curatedDir = DEFAULT_CURATED_DIR
   let deckName = STAGING_DECK
   let modelName = STAGING_MODEL
   let summaryFile = DEFAULT_SUMMARY_FILE
@@ -105,12 +102,6 @@ function parseArgs(argv: string[]): Args {
 
     if (token === "--cards-dir") {
       cardsDir = path.resolve(process.cwd(), argv[index + 1] ?? "")
-      index += 1
-      continue
-    }
-
-    if (token === "--curated-dir") {
-      curatedDir = path.resolve(process.cwd(), argv[index + 1] ?? "")
       index += 1
       continue
     }
@@ -148,7 +139,6 @@ function parseArgs(argv: string[]): Args {
 
   return {
     cardsDir,
-    curatedDir,
     deckName,
     modelName,
     summaryFile,
@@ -366,50 +356,26 @@ async function collectMarkdownFiles(rootDir: string): Promise<string[]> {
 
 async function loadCardSources(
   cardsDir: string,
-  curatedDir: string,
   limit: number | null
 ): Promise<CardSource[]> {
-  const baseFiles = await collectMarkdownFiles(cardsDir)
-  const curatedFiles = await collectMarkdownFiles(curatedDir)
-  const sources = new Map<string, CardSource>()
+  const files = await collectMarkdownFiles(cardsDir)
+  const sources: CardSource[] = []
 
-  function buildMergeKey(card: CardSource): string {
-    return card.frontmatter.cardId || card.relativePath
-  }
-
-  for (const absolutePath of baseFiles) {
+  for (const absolutePath of files) {
     const relativePath = path.relative(cardsDir, absolutePath)
     const rawMarkdown = await readFile(absolutePath, "utf8")
     const parsed = parseCardFile(rawMarkdown)
-    const card: CardSource = {
+    sources.push({
       absolutePath,
       relativePath,
       isCurated: false,
       frontmatter: parsed.frontmatter,
       rawMarkdown,
       bodyMarkdown: parsed.bodyMarkdown,
-    }
-
-    sources.set(buildMergeKey(card), card)
+    })
   }
 
-  for (const absolutePath of curatedFiles) {
-    const relativePath = path.relative(curatedDir, absolutePath)
-    const rawMarkdown = await readFile(absolutePath, "utf8")
-    const parsed = parseCardFile(rawMarkdown)
-    const card: CardSource = {
-      absolutePath,
-      relativePath,
-      isCurated: true,
-      frontmatter: parsed.frontmatter,
-      rawMarkdown,
-      bodyMarkdown: parsed.bodyMarkdown,
-    }
-
-    sources.set(buildMergeKey(card), card)
-  }
-
-  const allCards = [...sources.values()].sort((left, right) => {
+  const sorted = sources.sort((left, right) => {
     const moduleLeft = left.frontmatter.module ?? ""
     const moduleRight = right.frontmatter.module ?? ""
     return (
@@ -422,7 +388,7 @@ async function loadCardSources(
     )
   })
 
-  return limit === null ? allCards : allCards.slice(0, limit)
+  return limit === null ? sorted : sorted.slice(0, limit)
 }
 
 function highlightCode(code: string, language: string | null): string {
@@ -771,7 +737,7 @@ async function deleteExistingImportedNotes(): Promise<void> {
 
 async function main(): Promise<void> {
   const args = parseArgs(process.argv.slice(2))
-  const cards = await loadCardSources(args.cardsDir, args.curatedDir, args.limit)
+  const cards = await loadCardSources(args.cardsDir, args.limit)
 
   if (cards.length === 0) {
     throw new Error("No card markdown files found to import")
