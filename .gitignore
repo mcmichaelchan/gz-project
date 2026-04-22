@@ -12,3 +12,11 @@ output/review-audio/**/*.mp3
 # Upstream repositories kept as separate checkouts.
 anki-connect/
 notion-sdk-js/
+
+# Intermediate card directories (content merged into cards-final/)
+cards-curated/
+cards-new/
+
+# Raw scraped data (can be regenerated)
+output/ecool-raw/
+output/ecool-screenshot.png
