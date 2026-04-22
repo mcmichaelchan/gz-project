@@ -30,6 +30,296 @@
     "sourceUrl": ""
   },
   {
+    "noteId": 1776849400892,
+    "cardId": "5e25eac7-1970-4db7-8295-a7a4daa0357d",
+    "title": "\"怎么在 react 技术栈的低代码平台中，实现组件的脚本注入？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/怎么在_react_技术栈的低代码平台中_实现组件的脚本注入--bb716003/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400895,
+    "cardId": "16d2c743-8782-46c1-aa4a-fb2301633552",
+    "title": "当需要更改组件库中组件的主题时，有哪些常见的方法？请以你熟悉的组件库为例，说明如何实现主题定制。",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/当需要更改组件库中组件的主题时_有哪些常见的方法_请以你熟悉的组件库为例_说明如何实现主题定制--c878d3c2/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400897,
+    "cardId": "186c1392-c956-4a7b-a6c3-2137b7c438f7",
+    "title": "对于分页的列表，怎么解决快速翻页场景下的竞态问题？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/对于分页的列表_怎么解决快速翻页场景下的竞态问题--05964151/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400899,
+    "cardId": "b16dc32f-34dc-4827-8890-97e87cafae26",
+    "title": "多个项目共用组件时，如何保证版本一致性？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/多个项目共用组件时_如何保证版本一致性--83e26176/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400900,
+    "cardId": "57cd2a0e-6877-407a-823a-772eef9fabf1",
+    "title": "假如让你负责一个商城系统的开发，现在需要统计商品的点击量，你有什么样设计与实现的思路？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/假如让你负责一个商城系统的开发_现在需要统计商品的点击量_你有什么样设计与实现的思路--9ccba9eb/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400902,
+    "cardId": "6c440959-c7ab-4bfd-bf14-e1f02d35e89f",
+    "title": "前端实现的倒计时为什么会有误差？有什么减小误差的解决方案吗？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/前端实现的倒计时为什么会有误差_有什么减小误差的解决方案吗--b178d461/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400904,
+    "cardId": "0a7d7919-32dc-420b-9f40-357eaaef6a81",
+    "title": "前端应用上线后，怎么通知用户刷新当前页面？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/前端应用上线后_怎么通知用户刷新当前页面--f815f550/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400906,
+    "cardId": "8d1270fc-f6d5-4080-bd90-353cc5d328ec",
+    "title": "前端怎么做错误监控？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/前端怎么做错误监控--fac9701b/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400908,
+    "cardId": "710fe347-7d11-4170-a19b-d2c4ff79dafb",
+    "title": "如果你有一个业务组件库，希望打包输出为 esm + cjs + dts，有什么思路？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/如果你有一个业务组件库_希望打包输出为_esm_cjs_dts_有什么思路--35996816/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400910,
+    "cardId": "fb7d28e1-7057-4a41-9a47-3934f165dbe5",
+    "title": "如果让你实现一个前端日志埋点 SDK，你会有什么样的设计思路？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/如果让你实现一个前端日志埋点_SDK_你会有什么样的设计思路--c2b65646/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400912,
+    "cardId": "53934f80-2011-44b9-9054-a9fd8920cbae",
+    "title": "如果需要使用 JS 执行 100 万个任务，如何保证浏览器不卡顿？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/如果需要使用_JS_执行_100_万个任务_如何保证浏览器不卡顿--fb13c516/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400915,
+    "cardId": "7c5082bb-f2e9-4595-bd57-aa9afc1deb5a",
+    "title": "如果需要完成一个协同文档的系统，你会如何进行架构设计呢",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/如果需要完成一个协同文档的系统_你会如何进行架构设计呢--e4e723c1/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400917,
+    "cardId": "41a30438-f49a-4fd4-ac33-79b0fb8b95fe",
+    "title": "如果需要做图片懒加载，并且图片数量很多，你会怎么做呢？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/如果需要做图片懒加载_并且图片数量很多_你会怎么做呢--8b689a20/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400919,
+    "cardId": "c2076652-8878-423f-b11a-5a7f8beb32a1",
+    "title": "如果在项目中需要使用到动态表单，你会怎么实现？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/如果在项目中需要使用到动态表单_你会怎么实现--6e229410/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400921,
+    "cardId": "27a98726-de7c-4afd-9a17-cf64bed1bb56",
+    "title": "如何封装一个请求，让其多次调用的时候，实际只发起一个请求的时候，返回同一份结果？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/如何封装一个请求_让其多次调用的时候_实际只发起一个请求的时候_返回同一份结果--e902d336/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400924,
+    "cardId": "5023cfcc-1a15-4c54-bcea-95e49456c522",
+    "title": "如何检测网页空闲状态（即一定时间内无操作）？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/如何检测网页空闲状态_即一定时间内无操作--5b879336/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400926,
+    "cardId": "f169c394-c70a-4079-9c80-d5c3b6a9a6a4",
+    "title": "如何解决页面请求接口大规模并发问题",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/如何解决页面请求接口大规模并发问题--6230fdac/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400928,
+    "cardId": "34a850bc-f33f-4a4f-b46c-a55f2a79fb01",
+    "title": "如何设计一套统计全站请求耗时的工具",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/如何设计一套统计全站请求耗时的工具--d158ac72/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400931,
+    "cardId": "d442be9a-c229-419e-b2f9-474512f44e00",
+    "title": "如何做一个前端项目工程的自动化部署，有哪些规范和流程设计？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/如何做一个前端项目工程的自动化部署_有哪些规范和流程设计--030b9bad/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400933,
+    "cardId": "5b91d1a2-5574-4502-8eba-57457e37fb03",
+    "title": "实现 table header 吸顶， 有哪些实现方式？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/实现_table_header_吸顶_有哪些实现方式--3c436b0a/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400935,
+    "cardId": "f5d10a43-7953-41e7-b250-dcca5781e2cd",
+    "title": "现在要开发一个响应式的网站，怎么实现根据设备的尺寸和分辨率，加载不同尺寸的 banner？要求不使用 JavaScript",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/现在要开发一个响应式的网站_怎么实现根据设备的尺寸和分辨率_加载不同尺寸的_banner_要求不使用--d95319f5/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400938,
+    "cardId": "b1c54fe7-f0cb-448b-901d-ef16bfc74d0e",
+    "title": "有一个需要支持10万条数据渲染的表格组件，你会如何设计和优化？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/有一个需要支持10万条数据渲染的表格组件_你会如何设计和优化--93ace4ab/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400940,
+    "cardId": "e7213730-e461-48fa-b531-8569344c20a3",
+    "title": "在即时通讯场景中，在同步消息时，如果出现网络延迟或部分设备未在线，你会如何确保消息的最终一致性？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/在即时通讯场景中_在同步消息时_如果出现网络延迟或部分设备未在线_你会如何确保消息的最终一致性--3bfb36e7/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400943,
+    "cardId": "b63788c8-b43a-477f-af12-77de418399fb",
+    "title": "怎么分析页面加载慢的原因？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/怎么分析页面加载慢的原因--f9dc6afe/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400945,
+    "cardId": "57bcde65-f461-4818-8ecb-f1e69dae0b8f",
+    "title": "怎么根据当前滚动位置，实现目录中对应节点自动高亮？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/怎么根据当前滚动位置_实现目录中对应节点自动高亮--87822042/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400948,
+    "cardId": "32672de6-dcea-4f35-8f3b-9639fe654956",
+    "title": "怎么实现表单项间的联动？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/怎么实现表单项间的联动--fcc981b9/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400951,
+    "cardId": "1c2352a1-9b39-4f7b-8103-58b08d825e03",
+    "title": "react 中怎么实现下拉菜单场景，要求点击区域外能关闭下拉组件",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/react_中怎么实现下拉菜单场景_要求点击区域外能关闭下拉组件--6576edd9/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400953,
+    "cardId": "951cf234-45e2-47d9-8ce3-3a0c98682681",
+    "title": "token过期后，页面如何实现无感刷新？",
+    "module": "场景题",
+    "warnings": [],
+    "relativePath": "场景题/token过期后_页面如何实现无感刷新--352f435e/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400954,
+    "cardId": "e1e92668-d211-473d-96ea-4da238cc00a9",
+    "title": "从 yarn 迁移到 pnpm 的过程中，需要注意哪些问题？如何避免幽灵依赖？",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/从_yarn_迁移到_pnpm_的过程中_需要注意哪些问题_如何避免幽灵依赖--b17565a1/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
     "noteId": 1774978181902,
     "cardId": "df708192-7081-4293-8456-778899aabbcc#01",
     "title": "发版后白屏率突然升高，第一时间怎么止损和定位",
@@ -48,6 +338,16 @@
     "relativePath": "工程化/灰度发布-feature-flag-ab-test区别--ac4d5e6f/01.md",
     "curated": false,
     "sourceUrl": ""
+  },
+  {
+    "noteId": 1776849400956,
+    "cardId": "23db9749-5a10-4c70-9cb8-7ff546e74a1c",
+    "title": "你了解 rspack 吗？它与 Webpack 的区别是什么？",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/你了解_rspack_吗_它与_Webpack_的区别是什么--48c8253f/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
   },
   {
     "noteId": 1774978181905,
@@ -80,6 +380,96 @@
     "sourceUrl": ""
   },
   {
+    "noteId": 1776849400958,
+    "cardId": "d16dc148-34ee-440f-8f6c-b7ca521d79c5",
+    "title": "如何编写 Babel 插件？Babel 的工作流程是怎样的？不同预设的作用是什么？",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/如何编写_Babel_插件_Babel_的工作流程是怎样的_不同预设的作用是什么--1e53fe19/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400960,
+    "cardId": "65c178ef-774c-44c5-ab6a-a3261d2bfaa9",
+    "title": "如何检测模块之间的循环依赖？",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/如何检测模块之间的循环依赖--40ee0bf3/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400962,
+    "cardId": "6e94c991-d86c-4603-a69e-aefbb1c247d6",
+    "title": "如何优化打包后的 JS bundle 体积？",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/如何优化打包后的_JS_bundle_体积--4fded9a8/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400965,
+    "cardId": "b241e6b4-91c4-4f6d-ac08-bb982d03190c",
+    "title": "说说 package.json 中 dependencies、devDependencies、peerDependencies 有哪些不同，分别适合什么场景",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/说说_package_json_中_dependencies_devDependencies_pee--913ff070/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400967,
+    "cardId": "3b502256-6ba5-4d37-be77-ca977e45b0f9",
+    "title": "说说webpack proxy工作原理？为什么能解决跨域?",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/说说webpack_proxy工作原理_为什么能解决跨域--03d5dfc7/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400969,
+    "cardId": "36008cff-2532-4387-b47d-1056e36f63f7",
+    "title": "微前端中的路由加载流程是怎么样的？",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/微前端中的路由加载流程是怎么样的--cbe1b7e5/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400971,
+    "cardId": "b66c3ad0-96ba-4d05-aca6-d20aedda4040",
+    "title": "一个使用了 Webpack 的前端项目，该怎么配置，实现使用 babel-loader 来编译 tsx 文件？",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/一个使用了_Webpack_的前端项目_该怎么配置_实现使用_babel-loader_来编译_ts--e4b385fd/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400972,
+    "cardId": "0fdcb35c-a477-46f6-996c-5e4d3ca11194",
+    "title": "babel-runtime 有什么作用？",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/babel-runtime_有什么作用--ea5086ef/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400973,
+    "cardId": "7627b8c1-199c-441c-bc7f-5ccf2cbc8202",
+    "title": "ES6 代码转成 ES5 代码的实现思路是什么？",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/ES6_代码转成_ES5_代码的实现思路是什么--89bdfa55/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
     "noteId": 1774978181910,
     "cardId": "c2dca8be-2df5-4c2a-9f19-33e3f5d9b1c6#01",
     "title": "ESM 和 CJS 在 Node 与浏览器里的差异",
@@ -108,6 +498,16 @@
     "relativePath": "工程化/monorepo-pnpm--01.md",
     "curated": false,
     "sourceUrl": ""
+  },
+  {
+    "noteId": 1776849400975,
+    "cardId": "c5e3814c-9e7c-4093-b4ca-1f6fab01cfde",
+    "title": "package.json 里面 sideEffects 属性的作用是什么？",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/package_json_里面_sideEffects_属性的作用是什么--f672cd2e/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
   },
   {
     "noteId": 1774978181914,
@@ -150,6 +550,26 @@
     "sourceUrl": ""
   },
   {
+    "noteId": 1776849400977,
+    "cardId": "395e3f10-34a9-4b8c-babb-a0431fb964fe",
+    "title": "vite 和  webpack 在热更新的实现上有什么区别？",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/vite_和_webpack_在热更新的实现上有什么区别--499b7dea/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400979,
+    "cardId": "d8daf9b4-c7d7-43d8-bf50-cd993d119845",
+    "title": "Vite 开发服务器和浏览器之间是如何通信的（websocket + HTTP/1.1）？引入 HTTP/2 或 HTTP/3 会带来哪些改进？",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/Vite_开发服务器和浏览器之间是如何通信的_websocket_HTTP_1_1_引入_HT--4cd669bb/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
     "noteId": 1774978181920,
     "cardId": "e1a71712-60d3-4d42-b4d1-ffa92d552a4e#01",
     "title": "Vite 为什么比 webpack 冷启动更快",
@@ -160,6 +580,16 @@
     "sourceUrl": ""
   },
   {
+    "noteId": 1776849400982,
+    "cardId": "9eefc0ba-d8f4-4bf7-8347-69b75dbdba48",
+    "title": "Vite 预构建的原理和作用是什么？",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/Vite_预构建的原理和作用是什么--a07728c8/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
     "noteId": 1774978181922,
     "cardId": "326c8f25-759b-4f1f-99d0-7f56a9e3d05a#01",
     "title": "Vite、webpack、Rollup、esbuild、SWC、Babel 各自负责什么",
@@ -168,6 +598,36 @@
     "relativePath": "工程化/build-roles--01.md",
     "curated": false,
     "sourceUrl": ""
+  },
+  {
+    "noteId": 1776849400985,
+    "cardId": "222e47d3-e8f0-4da9-9d20-b8a5a2245c38",
+    "title": "webpack 5 的主要升级点有哪些？",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/webpack_5_的主要升级点有哪些--05452814/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400987,
+    "cardId": "a1c901e4-c5bf-4bc7-92cf-b4c4124df4d9",
+    "title": "webpack 分包的方式有哪些？",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/webpack_分包的方式有哪些--72ab3559/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400989,
+    "cardId": "99651680-d5b7-41a4-8bcc-f40b7663d9cf",
+    "title": "webpack 是如何给 web 应用注入环境变量的，说说它的原理",
+    "module": "工程化",
+    "warnings": [],
+    "relativePath": "工程化/webpack_是如何给_web_应用注入环境变量的_说说它的原理--cc4f1e33/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
   },
   {
     "noteId": 1774978181924,
@@ -1032,6 +1492,26 @@
     "sourceUrl": "https://www.notion.so/7381137206f041ab9df4a9e167ac4103"
   },
   {
+    "noteId": 1776849400991,
+    "cardId": "3cf2dc81-e806-4b4f-999f-2e792f814ee3",
+    "title": "后端一次性返回树形结构数据，数据量非常大, 前端该如何处理？",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/后端一次性返回树形结构数据_数据量非常大_前端该如何处理--fdfd1894/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400993,
+    "cardId": "36e40cf8-287c-4f79-8641-35032c93a48f",
+    "title": "浏览器为什么要请求并发数限制？",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/浏览器为什么要请求并发数限制--76e41377/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
     "noteId": 1774978182087,
     "cardId": "0dbfa53e-2b28-4d96-abea-10b74614d4ce#01",
     "title": "前端有哪些性能度量工具？各自适合什么场景？",
@@ -1042,6 +1522,26 @@
     "sourceUrl": "https://www.notion.so/0dbfa53e2b284d96abea10b74614d4ce"
   },
   {
+    "noteId": 1776849400996,
+    "cardId": "fdff696b-fdf9-4d3f-8c96-bbf1f3e64286",
+    "title": "如果某个页面有几百个函数需要执行，可以怎么优化页面的性能？",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/如果某个页面有几百个函数需要执行_可以怎么优化页面的性能--7ae57c4b/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849400998,
+    "cardId": "df534cc0-7751-4043-862e-75745c7f93fe",
+    "title": "如果想在图片这块做性能优化，你有哪些思路？",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/如果想在图片这块做性能优化_你有哪些思路--cca00a6f/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
     "noteId": 1774978182089,
     "cardId": "aa0c5f7a-56eb-4c77-b5d4-9ef4cd01e4a9#01",
     "title": "如何设定前端性能优化目标？",
@@ -1050,6 +1550,16 @@
     "relativePath": "性能优化/如何设置性能优化目标--aa0c5f7a/01.md",
     "curated": false,
     "sourceUrl": "https://www.notion.so/aa0c5f7a56eb4c77b5d49ef4cd01e4a9"
+  },
+  {
+    "noteId": 1776849401000,
+    "cardId": "c1a1d774-37f8-46d8-8b2b-c6d10f2350b4",
+    "title": "想要实现页面加载速度提升（性能优化），可以从哪些方向来尝试？",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/想要实现页面加载速度提升_性能优化_可以从哪些方向来尝试--0b161fbb/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
   },
   {
     "noteId": 1774978182091,
@@ -1072,6 +1582,26 @@
     "sourceUrl": ""
   },
   {
+    "noteId": 1776849401002,
+    "cardId": "e58fc30a-d14e-4519-9a04-014e8436e90b",
+    "title": "在 html 页面渲染过程中，哪些因素可能会影响页面的渲染性能？如何优化？",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/在_html_页面渲染过程中_哪些因素可能会影响页面的渲染性能_如何优化--abd67a8c/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401005,
+    "cardId": "8e1163d0-6a99-4f7e-bca3-38c7de326535",
+    "title": "在 JS 中， 如何解决递归导致栈溢出问题？",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/在_JS_中_如何解决递归导致栈溢出问题--421a8c8f/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
     "noteId": 1774978182094,
     "cardId": "d4e5f6a7-0000-4000-8000-000000000004#01",
     "title": "长列表优化有哪些方案，怎么取舍",
@@ -1080,6 +1610,26 @@
     "relativePath": "性能优化/长列表优化--d4e5f6a7/01.md",
     "curated": false,
     "sourceUrl": ""
+  },
+  {
+    "noteId": 1776849401008,
+    "cardId": "bb786463-0ce9-45ab-b2e2-3310ad93a046",
+    "title": "canvas 性能为何会比 html/css 好？",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/canvas_性能为何会比_html_css_好--1461ed4b/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401013,
+    "cardId": "56932160-8381-4989-a140-dbd27327597c",
+    "title": "canvas 有什么优化渲染性能的方案",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/canvas_有什么优化渲染性能的方案--e150e0ff/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
   },
   {
     "noteId": 1774978182096,
@@ -1100,6 +1650,16 @@
     "relativePath": "性能优化/LCP-CLS-INP-FCP-TTFB--a1b2c3d4/01.md",
     "curated": false,
     "sourceUrl": ""
+  },
+  {
+    "noteId": 1776849401015,
+    "cardId": "f1b67005-5134-42fd-bdbc-6dde679338a3",
+    "title": "JS 的加载是否会阻塞浏览器渲染？",
+    "module": "性能优化",
+    "warnings": [],
+    "relativePath": "性能优化/JS_的加载是否会阻塞浏览器渲染--3340a5a1/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
   },
   {
     "noteId": 1774978182099,
@@ -1132,6 +1692,86 @@
     "relativePath": "性能优化/requestIdleCallback--g7b8c9d0/01.md",
     "curated": false,
     "sourceUrl": ""
+  },
+  {
+    "noteId": 1776849401036,
+    "cardId": "07c5fd4f-7cb9-489e-ae7a-670b2aa1760b",
+    "title": "  如果让你设计一个支持AI功能（如智能对话）的前端应用架构，你会考虑哪些方面？",
+    "module": "ai",
+    "warnings": [],
+    "relativePath": "ai/如果让你设计一个支持AI功能_如智能对话_的前端应用架构_你会考虑哪些方面--0b920560/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401039,
+    "cardId": "70720740-8948-4ca2-b0cc-0b3188f4276f",
+    "title": "当前主流大模型 API（如 OpenAI、Claude、文心一言）在前端调用时需要注意哪些问题？如何做统一封装？",
+    "module": "ai",
+    "warnings": [],
+    "relativePath": "ai/当前主流大模型_API_如_OpenAI_Claude_文心一言_在前端调用时需要注意哪些问题_如何--3d7b1143/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401042,
+    "cardId": "a7c2b641-4659-4023-8a6c-1189a4959753",
+    "title": "假如要做一个类似 ChatGPT 的聊天 UI，前端如何处理流式响应？",
+    "module": "ai",
+    "warnings": [],
+    "relativePath": "ai/假如要做一个类似_ChatGPT_的聊天_UI_前端如何处理流式响应--4c58e87a/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401044,
+    "cardId": "0369895b-8b9f-47ad-8889-45bd2a234fa5",
+    "title": "假设要做一个 AI 语音生成工具（TTS），如何处理音频播放、缓存与断点续播？",
+    "module": "ai",
+    "warnings": [],
+    "relativePath": "ai/假设要做一个_AI_语音生成工具_TTS_如何处理音频播放_缓存与断点续播--34c5397b/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401046,
+    "cardId": "14308450-7a4c-456c-8ccb-7c4dc23c0a0e",
+    "title": "如何保障前端调用 AI 接口时的安全性与权限控制？你是否考虑过代理服务或签名机制？",
+    "module": "ai",
+    "warnings": [],
+    "relativePath": "ai/如何保障前端调用_AI_接口时的安全性与权限控制_你是否考虑过代理服务或签名机制--4b86cad9/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401048,
+    "cardId": "3951eda7-881a-407d-8b2c-f29344329200",
+    "title": "如何基于现有富文本编辑器（如 Slate、TipTap、Monaco）扩展支持 AIGC 插件？比如一键生成段落或续写？",
+    "module": "ai",
+    "warnings": [],
+    "relativePath": "ai/如何基于现有富文本编辑器_如_Slate_TipTap_Monaco_扩展支持_AIGC_插件_比如--e8fdf26b/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401050,
+    "cardId": "1975f0d9-9b73-4d59-afb2-13d1cbdb1d4e",
+    "title": "如何优化前端AI模型的推理性能，避免界面卡顿？",
+    "module": "ai",
+    "warnings": [],
+    "relativePath": "ai/如何优化前端AI模型的推理性能_避免界面卡顿--d36508b8/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401052,
+    "cardId": "f43fc2ce-bdc8-491e-8888-c868fbea49f7",
+    "title": "AI 工具中，经常提到的 mcp 是什么，有哪些与前端方向结合的场景？",
+    "module": "ai",
+    "warnings": [],
+    "relativePath": "ai/AI_工具中_经常提到的_mcp_是什么_有哪些与前端方向结合的场景--ab91b1c8/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
   },
   {
     "noteId": 1774978182105,
@@ -1510,7 +2150,7 @@
     "sourceUrl": "https://www.notion.so/CSS-f148a3b2c19e48c5819c1710841ccd7b"
   },
   {
-    "noteId": 1774978182167,
+    "noteId": 1776849401053,
     "cardId": "5e382b73-8429-41ce-aa12-d5de853399d7#01",
     "title": "CSS元素的层叠顺序",
     "module": "css",
@@ -1996,7 +2636,7 @@
     "sourceUrl": "https://www.notion.so/7690dbf1a78449fcab4c7760219ee938"
   },
   {
-    "noteId": 1774978182260,
+    "noteId": 1776849401055,
     "cardId": "bf06b911-05b7-40f0-ace8-dfffe4cef8dd#01",
     "title": "手写尾调用（递归）",
     "module": "JS",
@@ -2376,7 +3016,7 @@
     "sourceUrl": "https://www.notion.so/JS-170c643f0e65443497163c702c877dd8"
   },
   {
-    "noteId": 1774978182326,
+    "noteId": 1776849401056,
     "cardId": "727da676-8f21-46c9-b8e9-7f73e3e7a904#02",
     "title": "JS内存泄漏场景与优化策略 / 技巧",
     "module": "JS",
@@ -2542,7 +3182,7 @@
     "sourceUrl": "https://www.notion.so/de293a55aa284993b87a719b440d9ea1"
   },
   {
-    "noteId": 1774978182357,
+    "noteId": 1776849401057,
     "cardId": "d6e7d97a-05b8-4e45-9dc3-030ff8ed8ebe#01",
     "title": "如何预防缓存失效导致的雪崩",
     "module": "node",
@@ -2724,7 +3364,7 @@
     "sourceUrl": "https://www.notion.so/koa-express-172e8dff2cfd4c82acd60773115316eb"
   },
   {
-    "noteId": 1774978182391,
+    "noteId": 1776849401059,
     "cardId": "17a5eaf3-6e7b-48df-84d7-d1f7f21b5c1b#01",
     "title": "阻塞/非阻塞和同步/异步的区别是什么？",
     "module": "node",
@@ -2744,7 +3384,7 @@
     "sourceUrl": "https://www.notion.so/Buffer-7807520480c44a0d8ec2b202f005cbcb"
   },
   {
-    "noteId": 1774978182395,
+    "noteId": 1776849401060,
     "cardId": "b52e0752-2e60-4563-8bfa-1e6be330b36e#01",
     "title": "console.log 是异步还是同步？",
     "module": "node",
@@ -2966,6 +3606,146 @@
     "sourceUrl": "https://www.notion.so/StringDecoder-buf-toString-7e1ad934dcbf4109986513afed898b54"
   },
   {
+    "noteId": 1776849401062,
+    "cardId": "4c6a09d9-4ab2-4257-bbc6-518679c9504e",
+    "title": "\"React 的事件代理机制和原生事件绑定有什么区别？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/React_的事件代理机制和原生事件绑定有什么区别--116db48b/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401068,
+    "cardId": "92ab665f-49f9-4a22-ab10-9d4a6a9acbbc",
+    "title": "讲讲 React.memo 和 JS 的 memorize 函数的区别",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/讲讲_React_memo_和_JS_的_memorize_函数的区别--9491596e/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401070,
+    "cardId": "ef84554d-2ead-46be-bf9b-8a12761da143",
+    "title": "如何让 useEffect 支持 async/await？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/如何让_useEffect_支持_async_await--59d5a988/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401071,
+    "cardId": "14ec2d69-0b23-46cf-9266-0d0829b40260",
+    "title": "使用 React hooks 怎么实现类里面的所有生命周期？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/使用_React_hooks_怎么实现类里面的所有生命周期--460a9714/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401073,
+    "cardId": "41bfb5bb-9c96-470a-9c4c-d76bb81289d2",
+    "title": "使用 useState （const [test, setTest] = useState([])）时，为什么连续调用 setTest({...test, newValue}) 会出现值的丢失？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/使用_useState_const_test_setTest_useState--32a7006f/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401075,
+    "cardId": "f23c7333-6ca9-4cb3-a3d7-8000ab8aa5ca",
+    "title": "说说 Hooks 的依赖数组原理",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/说说_Hooks_的依赖数组原理--7e56d9a7/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401078,
+    "cardId": "ea7b4c0a-46db-4a1c-9eb8-a2dec26c2940",
+    "title": "说说 React 中，scheduler 的调度机制原理",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/说说_React_中_scheduler_的调度机制原理--d1296e0d/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401080,
+    "cardId": "d9df7198-c617-40bc-834f-ef7b81ffa9a0",
+    "title": "说说 React commit 阶段的执行过程",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/说说_React_commit_阶段的执行过程--adaef090/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401082,
+    "cardId": "2ea20ff0-4466-4c4e-8799-bfca507dc553",
+    "title": "说说 React render 阶段的执行过程",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/说说_React_render_阶段的执行过程--7969396f/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401084,
+    "cardId": "125f7430-2547-45cf-aa9a-b91f7de61920",
+    "title": "说说对 React 中Element、Component、Node、Instance 四个概念的理解",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/说说对_React_中Element_Component_Node_Instance_四个概念的理解--8555928b/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401087,
+    "cardId": "3eec5d92-8bf4-4ba1-aebe-6998fa4dab91",
+    "title": "说说对Redux中间件的理解？常用的中间件有哪些？实现原理？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/说说对Redux中间件的理解_常用的中间件有哪些_实现原理--025473a3/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401089,
+    "cardId": "ee6b5f2f-5b30-4833-824d-8101bb2ab920",
+    "title": "说说你对 React Hook的闭包陷阱的理解，有哪些解决方案？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/说说你对_React_Hook的闭包陷阱的理解_有哪些解决方案--f1a76998/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401091,
+    "cardId": "6098bb72-943a-414b-b145-3e872a00dfa6",
+    "title": "说说你对 useReducer 的理解",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/说说你对_useReducer_的理解--e2d6e9f5/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401093,
+    "cardId": "0d888be0-76f2-484b-a3f0-146841686ead",
+    "title": "说说React服务端渲染怎么做？原理是什么？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/说说React服务端渲染怎么做_原理是什么--190f1c7f/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
     "noteId": 1774978182426,
     "cardId": "d952bdc5-b1a2-4ab0-9d5d-ef0a3f5ccc14#01",
     "title": "为什么 Context 容易引发无效渲染？怎么优化？",
@@ -2996,6 +3776,16 @@
     "sourceUrl": ""
   },
   {
+    "noteId": 1776849401094,
+    "cardId": "874366f8-f9ef-43b2-b0a8-731d6b29417c",
+    "title": "为什么 useState 返回的是数组而不是对象？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/为什么_useState_返回的是数组而不是对象--d7dc9c83/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
     "noteId": 1774978182430,
     "cardId": "0a2b3c4d-0b1c-4d2e-8f90-a1b2c3d4e5f6#01",
     "title": "为什么有些 SSR/SSG 页面看起来已经出来了，但暂时点不动",
@@ -3004,6 +3794,46 @@
     "relativePath": "react/为什么页面出来了但点不动--0a2b3c4d/01.md",
     "curated": false,
     "sourceUrl": ""
+  },
+  {
+    "noteId": 1776849401096,
+    "cardId": "0d4faee9-7030-4c28-a84f-144abe89f7d4",
+    "title": "我们应该在什么场景下使用  useMemo 和 useCallback ？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/我们应该在什么场景下使用_useMemo_和_useCallback--f10c4b00/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401098,
+    "cardId": "89675402-24cc-4089-b83a-6a23d7c0e3b3",
+    "title": "在 React 中如何实现代码分割？有哪些常见方式？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/在_React_中如何实现代码分割_有哪些常见方式--eafdce6d/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401100,
+    "cardId": "0e59654a-7153-4d24-a3cd-9ac70c165b9b",
+    "title": "在react中怎么实现组件间的过渡动画？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/在react中怎么实现组件间的过渡动画--bc832a32/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401101,
+    "cardId": "0299dec8-c1d7-490e-b4b3-2148342537c5",
+    "title": "子组件是一个 Portal，发生点击事件能冒泡到父组件吗？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/子组件是一个_Portal_发生点击事件能冒泡到父组件吗--3db534b5/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
   },
   {
     "noteId": 1774978182432,
@@ -3076,6 +3906,16 @@
     "sourceUrl": "https://www.notion.so/MVVM-798910de5a614492b9a79ffe94ca1206"
   },
   {
+    "noteId": 1776849401103,
+    "cardId": "20cc055d-1408-4b0f-88af-d291b7e643a2",
+    "title": "Next.js 中的 AppRouter 和 PageRouter 有什么区别？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/Next_js_中的_AppRouter_和_PageRouter_有什么区别--96514019/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
     "noteId": 1774978182445,
     "cardId": "2ca11533-7737-43e8-a77e-ea9b761451e3#01",
     "title": "React 16.8+ 引入的新生命周期及其用途",
@@ -3096,6 +3936,16 @@
     "sourceUrl": ""
   },
   {
+    "noteId": 1776849401105,
+    "cardId": "8ff25d3c-c220-4b46-b8fd-b534d25ff6b0",
+    "title": "React 19 有哪些新特性？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/React_19_有哪些新特性--97c51cad/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
     "noteId": 1774978182449,
     "cardId": "f092fc99-9979-42e8-9566-bea4b4081dc0#01",
     "title": "React 的设计理念是什么？",
@@ -3104,6 +3954,16 @@
     "relativePath": "react/react的理念--f092fc99/01.md",
     "curated": false,
     "sourceUrl": "https://www.notion.so/React-f092fc99997942e89566bea4b4081dc0"
+  },
+  {
+    "noteId": 1776849401107,
+    "cardId": "1c9bffe0-eb94-4a44-b704-998ef6a46bfe",
+    "title": "React 的循环渲染中，为什么不推荐使用 index 作为元素的 key？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/React_的循环渲染中_为什么不推荐使用_index_作为元素的_key--c6307bf2/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
   },
   {
     "noteId": 1774978182451,
@@ -3126,6 +3986,16 @@
     "sourceUrl": "https://www.notion.so/react-cd6c992f32d749388eaec733d426841f"
   },
   {
+    "noteId": 1776849401110,
+    "cardId": "674b11fd-400c-4c66-990c-b7cbdb2bf43f",
+    "title": "React 为什么要废弃  componentWillMount、componentWillReceiveProps、componentWillUpdate 这三个生命周期钩子？它们有哪些问题呢？React 又是如何解决的呢？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/React_为什么要废弃_componentWillMount_componentWillRece--7ddb0505/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
     "noteId": 1774978182455,
     "cardId": "12866379-3bc7-481e-8cf3-80b8be2e0f72#01",
     "title": "React 有哪些性能优化手段？分别作用在哪个阶段？",
@@ -3134,6 +4004,86 @@
     "relativePath": "react/react有哪些性能优化的手段--12866379/01.md",
     "curated": false,
     "sourceUrl": "https://www.notion.so/React-128663793bc7481e8cf380b8be2e0f72"
+  },
+  {
+    "noteId": 1776849401112,
+    "cardId": "eda00c4c-079d-47b9-8677-a29580efca82",
+    "title": "React 中，如何实现类似于 Vue-router 提供的路由守卫？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/React_中_如何实现类似于_Vue-router_提供的路由守卫--0227182d/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401115,
+    "cardId": "47b12e90-8c06-4cab-8027-b78c0aae2dc3",
+    "title": "React 中，怎么给 children 添加额外的属性？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/React_中_怎么给_children_添加额外的属性--9f306b9d/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401118,
+    "cardId": "b378da1f-67a6-47cd-8268-6d019321d69b",
+    "title": "React 中，怎么实现父组件调用子组件中的方法？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/React_中_怎么实现父组件调用子组件中的方法--8fd9b84e/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401120,
+    "cardId": "eacedf03-2bed-46ec-8812-b5723a4667ba",
+    "title": "React 中的 createContext 和 useContext 分别有什么用？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/React_中的_createContext_和_useContext_分别有什么用--aca0e222/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401122,
+    "cardId": "15f036dd-72fd-494d-88dc-d73b9f03217c",
+    "title": "React 中的 forwardsRef，作用是什么， 有哪些使用场景？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/React_中的_forwardsRef_作用是什么_有哪些使用场景--514bc424/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401125,
+    "cardId": "4fb7f03f-fc45-481c-a550-6f58458d3b96",
+    "title": "React 中的 hooks 和 memorizedState 是什么关系?",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/React_中的_hooks_和_memorizedState_是什么关系--467f7aeb/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401128,
+    "cardId": "7b3d0256-f3f1-48d8-b5aa-5427b34f91a0",
+    "title": "React 中的 useRef 是如何实现的？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/React_中的_useRef_是如何实现的--c2535794/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401130,
+    "cardId": "d47f2524-cad3-4fba-acb9-c4ecadf950a9",
+    "title": "React 中怎么实现状态自动保存（KeepAlive）？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/React_中怎么实现状态自动保存_KeepAlive--321f6c36/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
   },
   {
     "noteId": 1774978182457,
@@ -3166,6 +4116,26 @@
     "sourceUrl": "https://www.notion.so/react-hooks-ecf8ded725414e9c9f9a52f3394dd5e9"
   },
   {
+    "noteId": 1776849401133,
+    "cardId": "5215f401-2d45-43a7-874a-8af849702933",
+    "title": "React Hooks 在使用上有哪些限制？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/React_Hooks_在使用上有哪些限制--559aab33/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401136,
+    "cardId": "294cbfe7-e23f-4cdf-8055-d953d93a306d",
+    "title": "React Hooks带来了什么便利？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/React_Hooks带来了什么便利--37ab3a5b/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
     "noteId": 1774978182462,
     "cardId": "11ca6fa9-0363-4692-b241-2c9ee551f2ec#01",
     "title": "React Portals 是什么？典型使用场景是什么？",
@@ -3196,6 +4166,16 @@
     "sourceUrl": "https://www.notion.so/react-router-6f265bb0418a438ca7d3dda1e364752d"
   },
   {
+    "noteId": 1776849401138,
+    "cardId": "8d8bfe7c-37b8-44a7-8113-33f5eac4f848",
+    "title": "React Router 中，HashRouter 和 BrowserRouter 的区别和原理？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/React_Router_中_HashRouter_和_BrowserRouter_的区别和原理--197d354c/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
     "noteId": 1774978182467,
     "cardId": "8c5d2e7f-bb9e-48cf-8fdf-1b58b5fc6f4a#01",
     "title": "React Server Components 解决了哪些痛点？",
@@ -3204,6 +4184,36 @@
     "relativePath": "react/server-components--8c5d2e7f/01.md",
     "curated": false,
     "sourceUrl": ""
+  },
+  {
+    "noteId": 1776849401141,
+    "cardId": "a5eae05e-2630-44ab-a942-f1b0b98163b8",
+    "title": "React有哪些性能优化的方法？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/React有哪些性能优化的方法--0e7888d9/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401144,
+    "cardId": "f7787fbc-f279-4a6a-b5a1-09bc25864ccf",
+    "title": "React中的路由懒加载是什么？原理是什么？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/React中的路由懒加载是什么_原理是什么--c8d54253/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401146,
+    "cardId": "4b9e2775-edc3-41e0-80f1-19adcb53407b",
+    "title": "react中懒加载的实现原理是什么？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/react中懒加载的实现原理是什么--de0467f1/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
   },
   {
     "noteId": 1774978182469,
@@ -3244,6 +4254,16 @@
     "relativePath": "react/说说redux中间件的原理--7b9d0020/01.md",
     "curated": false,
     "sourceUrl": "https://www.notion.so/redux-7b9d002020b5476baca8336371f82730"
+  },
+  {
+    "noteId": 1776849401148,
+    "cardId": "2ed43a9c-69b6-4312-a7b4-a61b1f87ce6d",
+    "title": "Redux中的connect有什么作用？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/Redux中的connect有什么作用--2476ee50/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
   },
   {
     "noteId": 1774978182476,
@@ -3294,6 +4314,26 @@
     "relativePath": "react/useeffect-vs-uselayouteffect--3b7f8a21/01.md",
     "curated": false,
     "sourceUrl": ""
+  },
+  {
+    "noteId": 1776849401150,
+    "cardId": "b17cc8a2-dc36-4971-be8a-2cd7d0aa5881",
+    "title": "useMemo 和 useCallback 有什么区别？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/useMemo_和_useCallback_有什么区别--94b843ea/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
+  },
+  {
+    "noteId": 1776849401151,
+    "cardId": "57e243be-dd2b-469c-998b-31ff18bb5cbd",
+    "title": "useState 是如何实现的？",
+    "module": "react",
+    "warnings": [],
+    "relativePath": "react/useState_是如何实现的--b8dde1bf/01.md",
+    "curated": false,
+    "sourceUrl": "https://fe.ecool.fun"
   },
   {
     "noteId": 1774978182486,

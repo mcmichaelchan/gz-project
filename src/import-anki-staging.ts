@@ -723,16 +723,28 @@ ${highlightThemeCss}
   })
 }
 
-async function deleteExistingImportedNotes(): Promise<void> {
+async function getExistingNotesByCardId(): Promise<Map<string, number>> {
   const noteIds = await invokeAnki<number[]>("findNotes", {
     query: `tag:${IMPORT_TAG}`,
   })
 
   if (noteIds.length === 0) {
-    return
+    return new Map()
   }
 
-  await invokeAnki("deleteNotes", { notes: noteIds })
+  const notesInfo = await invokeAnki<Array<{ noteId: number; fields: Record<string, { value: string }> }>>(
+    "notesInfo",
+    { notes: noteIds }
+  )
+
+  const map = new Map<string, number>()
+  for (const info of notesInfo) {
+    const cardId = info.fields["CardID"]?.value
+    if (cardId) {
+      map.set(cardId, info.noteId)
+    }
+  }
+  return map
 }
 
 async function main(): Promise<void> {
@@ -749,8 +761,42 @@ async function main(): Promise<void> {
   if (!args.dryRun) {
     await ensureDeck(args.deckName)
     await ensureModel(args.modelName)
-    await deleteExistingImportedNotes()
-    noteIds = await invokeAnki<Array<number | null>>("addNotes", { notes })
+
+    // 用 update+add 代替全删重建，保留复习进度
+    const existingMap = await getExistingNotesByCardId()
+
+    const toAdd: AnkiNote[] = []
+    const toAddIndices: number[] = []
+    const toUpdate: Array<{ noteId: number; index: number; note: AnkiNote }> = []
+
+    for (let i = 0; i < notes.length; i++) {
+      const cardId = notes[i].fields["CardID"]
+      const existingNoteId = existingMap.get(cardId)
+      if (existingNoteId != null) {
+        toUpdate.push({ noteId: existingNoteId, index: i, note: notes[i] })
+      } else {
+        toAdd.push(notes[i])
+        toAddIndices.push(i)
+      }
+    }
+
+    // 更新已有卡片（保留复习进度）
+    for (const { noteId, index, note } of toUpdate) {
+      await invokeAnki("updateNote", {
+        note: { id: noteId, fields: note.fields, tags: note.tags },
+      })
+      noteIds[index] = noteId
+    }
+
+    // 只新增真正新的卡片
+    if (toAdd.length > 0) {
+      const newIds = await invokeAnki<Array<number | null>>("addNotes", { notes: toAdd })
+      for (let i = 0; i < toAddIndices.length; i++) {
+        noteIds[toAddIndices[i]] = newIds[i]
+      }
+    }
+
+    console.error(`Updated: ${toUpdate.length}, Added: ${toAdd.length}`)
   }
 
   const summary: SummaryItem[] = cards.map((card, index) => ({
